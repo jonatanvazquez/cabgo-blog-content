@@ -1,0 +1,325 @@
+{
+  "slug": "cierre-de-ano-flota-taxi-revisar-numeros-planear",
+  "category": "strategy",
+  "title": {
+    "es": "Cierre de año para tu flota de taxi: cómo revisar los números y planear el primer trimestre",
+    "en": "Year-end review for your taxi fleet: how to check the numbers and plan the first quarter"
+  },
+  "excerpt": {
+    "es": "Cómo hacer una revisión de cierre de año en tu operación de taxi: qué datos reunir, cómo leerlos sin engañarte, qué preguntar a tus conductores y cómo convertirlo en un plan sencillo para el primer trimestre.",
+    "en": "How to run a year-end review of your taxi operation: what data to gather, how to read it without fooling yourself, what to ask your drivers and how to turn it into a simple plan for the first quarter."
+  },
+  "heroImage": "https://raw.githubusercontent.com/jonatanvazquez/cabgo-blog-content/main/images/cierre-de-ano-flota-taxi-revisar-numeros-planear.jpg",
+  "heroImageAlt": {
+    "es": "Ilustración isométrica de un escritorio con un calendario, una gráfica de barras y un taxi en miniatura.",
+    "en": "Isometric illustration of a desk with a calendar, a bar chart and a miniature taxi."
+  },
+  "heroImagePrompt": "Isometric scene on a deep violet floor grid: a small wooden desk holding a wall-style flip calendar with blank pages, a floating bar chart with five rising glowing bars beside it, and a miniature yellow taxi car parked on the desk next to a closed notebook. Soft indigo radial glow at the center. No people. No text, no captions, no labels, no letters, no numbers, no words anywhere in the image.",
+  "publishedAt": "2026-12-02",
+  "readingMinutes": 8,
+  "keywords": {
+    "es": [
+      "cierre de año flota de taxi",
+      "revisión anual empresa de taxi",
+      "plan anual operador de taxi",
+      "indicadores flota de taxi",
+      "planear primer trimestre taxi",
+      "números de una empresa de taxi"
+    ],
+    "en": [
+      "taxi fleet year-end review",
+      "annual review taxi company",
+      "taxi operator annual plan",
+      "taxi fleet indicators",
+      "plan first quarter taxi",
+      "taxi company numbers"
+    ]
+  },
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Diciembre llega con prisa para cualquier operador de taxi: posadas, viajes al aeropuerto, compras de última hora y conductores que piden días libres. Entre tanto movimiento es fácil que el año termine sin que nadie se siente a mirar qué pasó en los últimos doce meses. Y enero empieza igual que el anterior, con los mismos problemas y las mismas dudas.",
+        "en": "December arrives in a hurry for any taxi operator: holiday parties, airport trips, last-minute shopping and drivers asking for days off. With so much going on, it's easy for the year to end without anyone sitting down to look at what happened over the last twelve months. And January starts just like the previous one, with the same problems and the same doubts."
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "La tesis de este artículo es sencilla: una revisión de cierre de año, hecha con calma y con los datos que ya tienes, vale más que cualquier propósito de Año Nuevo. No hace falta un consultor ni un informe de cincuenta páginas. Basta con unas horas, el historial de tu operación y un orden claro de preguntas: qué funcionó, qué no, dónde se fue el dinero y qué vas a cambiar en el primer trimestre.",
+        "en": "The thesis of this article is simple: a year-end review, done calmly and with the data you already have, is worth more than any New Year's resolution. You don't need a consultant or a fifty-page report. A few hours, your operation's history and a clear order of questions are enough: what worked, what didn't, where the money went and what you'll change in the first quarter."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "por-que-hacerlo",
+      "text": {
+        "es": "Por qué vale la pena hacer un cierre de año",
+        "en": "Why a year-end review is worth doing"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Durante el año, las decisiones se toman con lo que tienes enfrente: un conductor que falta, una queja, una semana floja. Es normal, pero tiene un costo. Cuando sólo miras el día a día, los patrones grandes se te escapan: la zona que cada mes da menos viajes, el horario en que siempre faltan coches, el tipo de cliente que más vuelve. El cierre de año es el momento de alejarse un poco y ver la película completa.",
+        "en": "During the year, decisions are made with what's in front of you: a driver who doesn't show up, a complaint, a slow week. That's normal, but it has a cost. When you only look at the day to day, the big patterns escape you: the area that gives fewer trips every month, the time slot when cars are always missing, the type of customer who comes back most. The year-end review is the moment to step back a little and see the whole picture."
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Hay otra razón práctica. En enero llegan la cuesta, el pago de impuestos, las renovaciones de seguros y los ajustes de precios de los proveedores. Si llegas a esas decisiones con tus números ordenados, negocias mejor y te equivocas menos. Si llegas sin ellos, decides por intuición en el peor mes del año para equivocarse.",
+        "en": "There's another practical reason. January brings the post-holiday slump, tax payments, insurance renewals and supplier price adjustments. If you reach those decisions with your numbers in order, you negotiate better and make fewer mistakes. If you reach them without them, you decide on gut feeling in the worst month of the year to get it wrong."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "que-datos-reunir",
+      "text": {
+        "es": "Qué datos reunir antes de empezar",
+        "en": "What data to gather before you start"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "No intentes analizarlo todo. Elige un conjunto pequeño de datos que puedas comparar mes a mes y que tengan relación directa con el dinero que entra y sale. Si tu plataforma guarda el historial de viajes y pagos, ya tienes la mayor parte; lo demás suele estar en tus cuentas, tus facturas y la memoria de tu equipo.",
+        "en": "Don't try to analyze everything. Choose a small set of data you can compare month by month and that relates directly to the money coming in and going out. If your platform keeps the history of trips and payments, you already have most of it; the rest is usually in your accounts, your invoices and your team's memory."
+      }
+    },
+    {
+      "type": "list",
+      "style": "bullet",
+      "items": {
+        "es": [
+          "Viajes completados por mes y por zona de la ciudad.",
+          "Viajes cancelados y sus motivos más frecuentes.",
+          "Ingreso total y ingreso promedio por viaje.",
+          "Conductores activos al inicio y al final del año.",
+          "Gastos fijos: seguros, mantenimiento, oficina y herramientas.",
+          "Quejas y calificaciones de los pasajeros.",
+          "Clientes corporativos o convenios que se ganaron y se perdieron."
+        ],
+        "en": [
+          "Completed trips per month and per area of the city.",
+          "Cancelled trips and their most frequent reasons.",
+          "Total revenue and average revenue per trip.",
+          "Active drivers at the start and at the end of the year.",
+          "Fixed costs: insurance, maintenance, office and tools.",
+          "Passenger complaints and ratings.",
+          "Corporate clients or agreements won and lost."
+        ]
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Ponlo todo en una sola hoja, con los meses en columnas. No hace falta que sea bonita. Lo importante es que puedas ver de un vistazo cómo se movió cada número a lo largo del año y en qué meses hubo saltos que merecen una explicación.",
+        "en": "Put it all on a single sheet, with the months in columns. It doesn't need to be pretty. What matters is that you can see at a glance how each number moved throughout the year and in which months there were jumps that deserve an explanation."
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Si algún dato no existe, no lo inventes ni lo calcules a ojo para llenar la casilla. Déjalo en blanco y anótalo como algo que vas a empezar a registrar desde enero. Descubrir qué información te falta también es un resultado útil del cierre de año: muchas operaciones se dan cuenta en este paso de que no saben, por ejemplo, por qué se cancelan los viajes o cuánto les cuesta de verdad mantener cada vehículo en la calle.",
+        "en": "If some data doesn't exist, don't invent it or eyeball it just to fill the cell. Leave it blank and note it as something you'll start recording in January. Discovering what information you're missing is also a useful result of the year-end review: many operations realize at this step that they don't know, for example, why trips get cancelled or how much it really costs them to keep each vehicle on the street."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "leer-los-numeros",
+      "text": {
+        "es": "Cómo leer los números sin engañarte",
+        "en": "How to read the numbers without fooling yourself"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "El primer impulso es mirar el ingreso total y quedarse con eso. Pero un año con más ingresos puede ser peor que el anterior si para conseguirlos tuviste que pagar más incentivos, contratar más gente en la oficina o aceptar viajes que no te dejaban margen. Compara siempre el ingreso con lo que costó obtenerlo.",
+        "en": "The first impulse is to look at total revenue and stop there. But a year with more revenue can be worse than the previous one if, to get it, you had to pay more incentives, hire more office staff or accept trips that left you no margin. Always compare revenue with what it cost to get it."
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Después, busca las explicaciones detrás de cada cambio. Si junio fue flojo, ¿fue por las lluvias, por un competidor nuevo o porque perdiste a tres conductores? Si octubre fue bueno, ¿fue por un convenio nuevo o por un evento que no se va a repetir? Anota la causa junto al número. Un número sin explicación no sirve para decidir; con explicación, te dice qué repetir y qué evitar.",
+        "en": "Then look for the explanations behind each change. If June was slow, was it because of the rain, a new competitor or because you lost three drivers? If October was good, was it thanks to a new agreement or an event that won't happen again? Write the cause next to the number. A number without an explanation is useless for deciding; with one, it tells you what to repeat and what to avoid."
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Por último, ten cuidado con los promedios. Un promedio anual de tiempo de espera aceptable puede esconder dos o tres horarios en los que los pasajeros esperan demasiado y se van. Cuando algo te parezca bien en el promedio, revísalo también por zona y por franja horaria antes de darlo por resuelto.",
+        "en": "Finally, be careful with averages. An acceptable annual average waiting time can hide two or three time slots when passengers wait too long and leave. When something looks fine on average, also check it by area and by time slot before considering it solved."
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Un ejercicio útil es mirar a tus pasajeros frecuentes. Revisa quiénes viajaron más este año y si siguen pidiendo viajes en los últimos meses o dejaron de hacerlo. Un pasajero frecuente que desaparece sin quejarse suele haber encontrado otra opción. Saber cuántos se fueron, y en qué momento, te ayuda a entender si el problema fue el precio, el tiempo de espera o la calidad del servicio.",
+        "en": "A useful exercise is to look at your frequent passengers. Check who traveled the most this year and whether they're still requesting trips in recent months or have stopped. A frequent passenger who disappears without complaining has usually found another option. Knowing how many left, and when, helps you understand whether the problem was price, waiting time or service quality."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "hablar-con-el-equipo",
+      "text": {
+        "es": "Hablar con conductores y equipo",
+        "en": "Talking with drivers and your team"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Los números cuentan una parte de la historia; la otra la tienen las personas que operan todos los días. Dedica un rato a escuchar a tus conductores y a quien atiende la operación. No hace falta una gran reunión: unas conversaciones cortas, en persona o por mensaje, con preguntas concretas, dan mucha información.",
+        "en": "The numbers tell one part of the story; the other part is held by the people who operate every day. Spend some time listening to your drivers and to whoever runs the operation. You don't need a big meeting: a few short conversations, in person or by message, with concrete questions, give you a lot of information."
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Pregúntales qué les hizo perder tiempo este año, qué zonas evitan y por qué, qué quejas escuchan de los pasajeros y qué cambiarían si pudieran. Muchas veces los conductores saben antes que nadie que una colonia se volvió peligrosa de noche, que un convenio genera viajes que no conviene aceptar o que la app de un competidor está atrayendo a sus pasajeros frecuentes.",
+        "en": "Ask them what made them waste time this year, which areas they avoid and why, what complaints they hear from passengers and what they would change if they could. Drivers often know before anyone else that a neighborhood became dangerous at night, that an agreement generates trips not worth accepting or that a competitor's app is attracting their frequent passengers."
+      }
+    },
+    {
+      "type": "quote",
+      "text": {
+        "es": "Durante años cerramos diciembre sin mirar atrás. La primera vez que nos sentamos a revisar el año con los conductores descubrimos que casi todas las cancelaciones venían de dos zonas y de un mismo horario. Cambiamos dónde esperaban los coches esas noches y enero ya fue distinto.",
+        "en": "For years we closed December without looking back. The first time we sat down to review the year with the drivers, we discovered that almost all the cancellations came from two areas and the same time slot. We changed where the cars waited on those nights and January was already different."
+      },
+      "attribution": {
+        "es": "Dueña de una flota de taxis en una ciudad del occidente de México",
+        "en": "Owner of a taxi fleet in a city in western Mexico"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Escucha también a quien atiende a los clientes corporativos o los convenios. Esa persona sabe qué empresas pagan tarde, cuáles piden cosas que no estaban acordadas y cuáles estarían dispuestas a usar más el servicio si se lo ofrecieras. Esas conversaciones suelen dar ideas concretas para el próximo año.",
+        "en": "Also listen to whoever handles corporate clients or agreements. That person knows which companies pay late, which ask for things that weren't agreed upon and which would be willing to use the service more if you offered it to them. Those conversations often produce concrete ideas for next year."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "decidir-que-cambiar",
+      "text": {
+        "es": "Decidir qué cambiar (y qué no)",
+        "en": "Deciding what to change (and what not to)"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Con los números y las conversaciones en la mano, la tentación es querer cambiarlo todo. Resístela. Un operador pequeño o mediano no puede lanzar diez iniciativas a la vez sin descuidar la operación diaria. Elige como mucho tres cambios para el primer trimestre, y que cada uno ataque un problema que viste con claridad en los datos.",
+        "en": "With the numbers and the conversations in hand, the temptation is to want to change everything. Resist it. A small or mid-sized operator can't launch ten initiatives at once without neglecting daily operations. Choose at most three changes for the first quarter, and make sure each one tackles a problem you saw clearly in the data."
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Un buen cambio tiene un responsable, una fecha para empezar y una forma de saber si funcionó. «Mejorar el servicio» no es un cambio; «tener dos coches esperando en la zona norte los viernes de diez a una, y medir las cancelaciones de esa zona cada semana» sí lo es. Escríbelo así, con ese nivel de detalle, para que en marzo puedas comprobar si sirvió.",
+        "en": "A good change has someone in charge, a start date and a way to know whether it worked. «Improve the service» isn't a change; «have two cars waiting in the north area on Fridays from ten to one, and measure that area's cancellations every week» is. Write it like that, with that level of detail, so that in March you can check whether it helped."
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "También vale la pena decidir qué vas a dejar de hacer. Quizá un convenio que da mucho trabajo y poco margen, una promoción que nadie usa o un horario que nunca se llena. Quitar lo que no funciona libera tiempo y dinero para lo que sí, y suele ser la decisión más rentable del cierre de año.",
+        "en": "It's also worth deciding what you'll stop doing. Maybe an agreement that brings a lot of work and little margin, a promotion nobody uses or a time slot that never fills up. Removing what doesn't work frees time and money for what does, and it's often the most profitable decision of the year-end review."
+      }
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "text": {
+        "es": "Guarda la hoja del cierre de año junto con las causas que anotaste. El próximo diciembre, la primera pregunta será si los tres cambios que elegiste se cumplieron y qué efecto tuvieron. Comparar un año con otro es la forma más sencilla de saber si tu operación realmente está mejorando.",
+        "en": "Keep the year-end sheet together with the causes you wrote down. Next December, the first question will be whether the three changes you chose were carried out and what effect they had. Comparing one year with another is the simplest way to know whether your operation is really improving."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "plan-primer-trimestre",
+      "text": {
+        "es": "Un plan sencillo para el primer trimestre",
+        "en": "A simple plan for the first quarter"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "El plan no necesita ser largo. Una página basta: los tres cambios que elegiste, quién se encarga de cada uno, qué vas a medir y cuándo lo vas a revisar. Añade las fechas que ya conoces del primer trimestre, como la cuesta de enero, el regreso a clases o los puentes de febrero y marzo, para que la flota esté preparada antes y no después.",
+        "en": "The plan doesn't need to be long. One page is enough: the three changes you chose, who is in charge of each, what you'll measure and when you'll review it. Add the dates you already know for the first quarter, like the January slump, the return to school or the long weekends of February and March, so the fleet is ready before, not after."
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Compártelo con tu equipo y con tus conductores. Un plan que sólo vive en tu cabeza no cambia la forma en que trabaja la flota. Cuando todos saben qué se busca este trimestre y por qué, las pequeñas decisiones del día a día empiezan a ir en la misma dirección.",
+        "en": "Share it with your team and your drivers. A plan that only lives in your head doesn't change the way the fleet works. When everyone knows what you're aiming for this quarter and why, the small day-to-day decisions start going in the same direction."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "cerrar-el-ano",
+      "text": {
+        "es": "Cerrar el año con orden",
+        "en": "Closing the year in order"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Además de los números, hay pendientes administrativos que conviene dejar listos antes de las fiestas: revisar los documentos y seguros de los vehículos que vencen en el primer trimestre, confirmar los datos de facturación de los clientes corporativos y dejar claro quién cubre la operación los días de Navidad y Año Nuevo. Son tareas pequeñas, pero en enero se acumulan y cuestan más.",
+        "en": "Besides the numbers, there are administrative tasks worth finishing before the holidays: reviewing the documents and insurance of vehicles that expire in the first quarter, confirming the billing details of corporate clients and making clear who covers the operation on Christmas and New Year's Day. They're small tasks, but in January they pile up and cost more."
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "El cierre de año no es un trámite más de diciembre: es el momento en que una operación decide si el año que viene será una repetición del anterior o un paso adelante. Si esta semana sólo puedes hacer una cosa, abre el historial de viajes de tu flota, busca los tres meses más flojos del año y escribe al lado de cada uno por qué crees que lo fueron. Con eso ya tienes el comienzo de tu plan para enero.",
+        "en": "The year-end review isn't just another December chore: it's the moment when an operation decides whether next year will be a repeat of the previous one or a step forward. If you can only do one thing this week, open your fleet's trip history, find the three slowest months of the year and write next to each one why you think they were slow. With that, you already have the start of your plan for January."
+      }
+    }
+  ],
+  "cta": {
+    "heading": {
+      "es": "¿Listo para lanzar tu propia app de movilidad?",
+      "en": "Ready to launch your own mobility app?"
+    },
+    "body": {
+      "es": "Configura tu marca, tus tarifas y tus servicios en semanas, no en meses. Cabgo te entrega la plataforma; tú te quedas con la operación, los clientes y los ingresos.",
+      "en": "Set up your brand, pricing and services in weeks, not months. Cabgo ships the platform — you keep the operation, the customers and the revenue."
+    },
+    "buttonLabel": {
+      "es": "Comenzar con Cabgo",
+      "en": "Get started with Cabgo"
+    },
+    "buttonHref": "/empezar"
+  },
+  "seo": {
+    "metaTitle": {
+      "es": "Cierre de año de tu flota de taxi: números y plan | Cabgo",
+      "en": "Taxi fleet year-end review: numbers and plan | Cabgo"
+    },
+    "metaDescription": {
+      "es": "Cómo revisar el año de tu operación de taxi: qué datos reunir, cómo leerlos, qué preguntar a los conductores y cómo armar un plan para el primer trimestre.",
+      "en": "How to review your taxi operation's year: what data to gather, how to read it, what to ask drivers and how to build a plan for the first quarter."
+    }
+  },
+  "author": {
+    "name": "Equipo Cabgo",
+    "role": {
+      "es": "Plataforma de movilidad",
+      "en": "Mobility platform"
+    }
+  }
+}
