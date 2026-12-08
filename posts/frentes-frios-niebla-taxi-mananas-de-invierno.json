@@ -1,0 +1,288 @@
+{
+  "slug": "frentes-frios-niebla-taxi-mananas-de-invierno",
+  "category": "strategy",
+  "title": {
+    "es": "Frentes fríos y niebla: cómo operar tu flota de taxi en las mañanas de invierno",
+    "en": "Cold fronts and fog: how to run your taxi fleet on winter mornings"
+  },
+  "excerpt": {
+    "es": "Cómo preparar tu flota de taxi para los frentes fríos: el pico de la mañana, el pronóstico, coches listos la noche anterior, manejo con niebla y avisos a pasajeros.",
+    "en": "How to prepare your taxi fleet for cold fronts: the morning peak, the forecast, cars ready the night before, driving in fog and notices to passengers."
+  },
+  "heroImage": "https://raw.githubusercontent.com/jonatanvazquez/cabgo-blog-content/main/images/frentes-frios-niebla-taxi-mananas-de-invierno.jpg",
+  "heroImageAlt": {
+    "es": "Ilustración isométrica de una calle con niebla al amanecer, un taxi con los faros encendidos y un termómetro marcando frío.",
+    "en": "Isometric illustration of a foggy street at dawn, a taxi with its headlights on and a thermometer showing cold."
+  },
+  "heroImagePrompt": "Isometric scene on a deep violet floor grid: a quiet city street at dawn covered by soft layers of teal-tinted fog, a small taxi with glowing headlights and fog lights driving slowly, a large thermometer icon showing a low temperature next to a frosted bus stop shelter, tiny snowflake-like frost crystals on the curb. No text, no logos.",
+  "publishedAt": "2026-12-07",
+  "readingMinutes": 8,
+  "keywords": {
+    "es": [
+      "taxi frente frío",
+      "niebla taxi mañana",
+      "flota taxi invierno",
+      "heladas conductores taxi",
+      "demanda taxi frío",
+      "preparar coche para el frío"
+    ],
+    "en": [
+      "taxi cold front",
+      "fog taxi morning",
+      "taxi fleet winter",
+      "frost taxi drivers",
+      "taxi demand cold weather",
+      "prepare car for cold"
+    ]
+  },
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Entre diciembre y febrero, buena parte de México recibe frentes fríos uno tras otro. En el norte y en el altiplano hay mañanas bajo cero, heladas que congelan los parabrisas y bancos de niebla que reducen la visibilidad a unos cuantos metros. En la costa del Golfo llegan los nortes, con viento fuerte y llovizna fina. Para una flota de taxi, esas mañanas cambian todo: más gente pide un coche en lugar de esperar el camión al aire libre, pero los coches tardan más en salir, los trayectos son más lentos y el riesgo en la carretera sube.",
+        "en": "Between December and February, much of Mexico gets one cold front after another. In the north and the highlands there are mornings below freezing, frost that ices over windshields and fog banks that cut visibility to a few meters. On the Gulf coast the 'nortes' arrive, with strong wind and fine drizzle. For a taxi fleet, those mornings change everything: more people request a car instead of waiting for the bus outdoors, but cars take longer to get going, trips are slower and the risk on the road goes up."
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "La tesis de este artículo es que el frío no se improvisa la misma mañana. Las flotas que siguen el pronóstico, preparan los coches la noche anterior, ajustan los turnos al horario real de la demanda y le explican al pasajero por qué el viaje tarda unos minutos más atienden bien uno de los periodos más exigentes del año. Las que esperan a ver qué pasa terminan con conductores que no arrancan, pasajeros molestos y algún golpe que se pudo evitar.",
+        "en": "The thesis of this article is that cold weather can't be improvised the same morning. Fleets that follow the forecast, prepare cars the night before, adjust shifts to the real demand schedule and explain to passengers why the trip takes a few minutes longer handle one of the most demanding periods of the year well. Those that wait and see end up with drivers whose cars won't start, annoyed passengers and the occasional crash that could have been avoided."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "que-cambia-con-el-frio",
+      "text": {
+        "es": "Qué cambia en la demanda cuando entra un frente frío",
+        "en": "What changes in demand when a cold front comes in"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "El primer efecto es un pico más marcado temprano. Cuando a las seis de la mañana hace dos o tres grados, mucha gente que normalmente camina a la parada o espera el transporte público prefiere pedir un taxi: estudiantes que entran temprano, trabajadores de turno, personas mayores que van a una cita médica y padres que llevan a los niños a la escuela. La demanda se concentra en una ventana corta, más o menos entre las seis y las ocho y media, y después baja de golpe cuando sale el sol y la temperatura sube.",
+        "en": "The first effect is a sharper early peak. When it's two or three degrees at six in the morning, many people who normally walk to the stop or wait for public transport prefer to request a taxi: students with early classes, shift workers, older people going to a medical appointment and parents taking their children to school. Demand concentrates in a short window, roughly between six and eight-thirty, and then drops sharply once the sun comes up and the temperature rises."
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "El segundo efecto es que la noche también cambia. Con frío, menos gente sale a caminar y más gente pide un coche para volver a casa después del trabajo o de una reunión. Y el tercero es menos evidente: los viajes duran más. Con niebla o con el pavimento húmedo, todos manejan más despacio, los semáforos se acumulan y un trayecto que en otoño tomaba quince minutos puede llevar veinte o veinticinco. Eso reduce cuántos viajes puede hacer cada conductor por hora justo cuando más se le necesita.",
+        "en": "The second effect is that the night changes too. When it's cold, fewer people go out walking and more request a car to get home after work or a gathering. And the third is less obvious: trips take longer. With fog or damp pavement, everyone drives more slowly, traffic lights back up and a trip that took fifteen minutes in autumn can take twenty or twenty-five. That reduces how many trips each driver can complete per hour precisely when they're needed most."
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Si tu plataforma guarda el historial de viajes por fecha y hora, revisa las mañanas más frías del invierno pasado. Compara cuántos pedidos entraron entre las seis y las ocho con una mañana normal de noviembre, cuánto tardaron los conductores en llegar y cuántos viajes se cancelaron. Ese contraste te dice cuántos coches extra necesitas en esa ventana y si el problema real fue la falta de conductores o la lentitud del tráfico.",
+        "en": "If your platform stores trip history by date and time, review the coldest mornings of last winter. Compare how many requests came in between six and eight with a normal November morning, how long drivers took to arrive and how many trips were cancelled. That contrast tells you how many extra cars you need in that window and whether the real problem was a lack of drivers or slow traffic."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "seguir-el-pronostico",
+      "text": {
+        "es": "Sigue el pronóstico y avisa con un día de anticipación",
+        "en": "Follow the forecast and give a day's notice"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Los frentes fríos se anuncian con días de anticipación. El Servicio Meteorológico Nacional publica cada uno con un número, las zonas que afectará y las temperaturas mínimas esperadas, y Protección Civil de cada estado suele emitir alertas por heladas, niebla o viento. Asigna a una persona de tu equipo para revisar el pronóstico cada tarde durante la temporada y decidir si la mañana siguiente será normal o fuerte.",
+        "en": "Cold fronts are announced days in advance. Mexico's National Weather Service publishes each one with a number, the areas it will affect and the expected minimum temperatures, and each state's Civil Protection office usually issues alerts for frost, fog or wind. Assign someone on your team to check the forecast every afternoon during the season and decide whether the next morning will be normal or heavy."
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Cuando la mañana se anuncia fuerte, manda a tu flota un mensaje esa misma tarde, no a las cinco de la mañana. Que diga qué temperatura se espera, a qué hora conviene estar conectado, qué zonas suelen tener niebla y qué cuidados tomar con el coche. Un aviso a tiempo le permite al conductor dormir temprano, dejar el coche preparado y salir antes. Un aviso de último momento sólo genera estrés.",
+        "en": "When a heavy morning is forecast, send your fleet a message that same afternoon, not at five in the morning. It should say what temperature is expected, what time it's best to be online, which areas tend to have fog and what care to take with the car. A timely notice lets the driver go to bed early, leave the car ready and head out earlier. A last-minute notice only creates stress."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "coches-listos",
+      "text": {
+        "es": "Coches listos la noche anterior",
+        "en": "Cars ready the night before"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "La causa más común de un turno perdido en una mañana helada no es la falta de ganas del conductor, sino un coche que no arranca o que tarda veinte minutos en estar listo. La batería pierde capacidad con el frío, las llantas bajan de presión y un parabrisas escarchado no se limpia con la mano. Todo eso se puede prevenir con una revisión sencilla antes de que empiece la temporada y con algunos hábitos la noche anterior.",
+        "en": "The most common cause of a lost shift on a frosty morning isn't the driver's lack of willingness, but a car that won't start or takes twenty minutes to be ready. The battery loses capacity in the cold, tires lose pressure and a frosted windshield can't be cleared by hand. All of that can be prevented with a simple check before the season starts and a few habits the night before."
+      }
+    },
+    {
+      "type": "list",
+      "style": "bullet",
+      "items": {
+        "es": [
+          "Revisa la batería antes de diciembre y cambia la que ya esté débil.",
+          "Ajusta la presión de las llantas: con el frío baja varios puntos.",
+          "Comprueba que los faros, las direccionales y los antiniebla funcionen.",
+          "Cambia las plumas del limpiaparabrisas si ya dejan rayas.",
+          "Lleva un raspador o una franela seca para el vidrio escarchado.",
+          "Revisa que la calefacción y el desempañador funcionen bien.",
+          "Estaciona bajo techo o con una cubierta cuando sea posible."
+        ],
+        "en": [
+          "Check the battery before December and replace any that is already weak.",
+          "Adjust tire pressure: it drops several points in the cold.",
+          "Make sure headlights, turn signals and fog lights work.",
+          "Replace wiper blades if they already leave streaks.",
+          "Carry a scraper or a dry cloth for a frosted windshield.",
+          "Check that the heater and the defroster work properly.",
+          "Park under a roof or with a cover whenever possible."
+        ]
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Nunca le pidas a un conductor que eche agua caliente sobre el parabrisas congelado para ganar tiempo: el cambio brusco de temperatura puede cuartear el vidrio. Es mejor encender el coche unos minutos antes con el desempañador y quitar la escarcha con calma. Y conviene recordar algo serio: no se debe dejar el coche encendido dentro de una cochera cerrada para calentarlo, por el riesgo de intoxicación con monóxido de carbono.",
+        "en": "Never ask a driver to pour hot water on a frozen windshield to save time: the sudden change in temperature can crack the glass. It's better to start the car a few minutes early with the defroster on and remove the frost calmly. And it's worth remembering something serious: a car should never be left running inside a closed garage to warm it up, because of the risk of carbon monoxide poisoning."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "manejar-con-niebla",
+      "text": {
+        "es": "Manejar con niebla y pavimento húmedo",
+        "en": "Driving in fog and on damp pavement"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "La niebla es el riesgo más subestimado del invierno. En muchas ciudades del altiplano y en las carreteras que las conectan, los bancos de niebla aparecen de madrugada y se mantienen hasta media mañana. Con visibilidad de pocos metros, la regla es simple: bajar la velocidad, aumentar la distancia con el coche de adelante, usar las luces bajas y los antiniebla, nunca las altas, y evitar los rebases. Un pasajero que llega cinco minutos tarde se molesta un momento; un choque no tiene arreglo rápido.",
+        "en": "Fog is the most underestimated risk of winter. In many highland cities and on the highways that connect them, fog banks appear before dawn and linger until mid-morning. With visibility of a few meters, the rule is simple: slow down, increase the distance from the car ahead, use low beams and fog lights, never high beams, and avoid overtaking. A passenger who arrives five minutes late is annoyed for a moment; a crash has no quick fix."
+      }
+    },
+    {
+      "type": "quote",
+      "text": {
+        "es": "El primer invierno perdimos muchos viajes en las mañanas porque la mitad de los coches no arrancaba a tiempo. Ahora, cuando viene un frente frío, mandamos el aviso desde la tarde y le pedimos a cada conductor que deje el coche listo. Salen antes, llegan con calma y casi no hay cancelaciones.",
+        "en": "The first winter we lost a lot of morning trips because half the cars didn't start on time. Now, when a cold front is coming, we send the notice in the afternoon and ask every driver to leave their car ready. They head out earlier, arrive calmly and there are almost no cancellations."
+      },
+      "attribution": {
+        "es": "Coordinadora de una flota de taxis en una ciudad de Chihuahua",
+        "en": "Coordinator of a taxi fleet in a city in Chihuahua"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Para los viajes de carretera, como los traslados al aeropuerto o entre ciudades cercanas, conviene revisar antes de salir si hay cierres o alertas por niebla en el tramo. Si la visibilidad es muy mala, es preferible avisar al pasajero, salir un poco antes o esperar a que la niebla se levante, en lugar de manejar a ciegas para cumplir con la hora. El conductor debe sentirse respaldado para tomar esa decisión.",
+        "en": "For highway trips, such as airport transfers or trips between nearby cities, it's worth checking before leaving whether there are closures or fog alerts on the route. If visibility is very poor, it's better to notify the passenger, leave a little earlier or wait for the fog to lift, rather than drive blind to make the time. The driver should feel backed up in making that decision."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "turnos-y-conductores",
+      "text": {
+        "es": "Turnos que siguen al termómetro",
+        "en": "Shifts that follow the thermometer"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Si la demanda fuerte se concentra entre las seis y las ocho y media, lo lógico es tener más conductores conectados justo en esa ventana. Habla con tu flota antes de la temporada y pregunta quién puede empezar más temprano en las mañanas frías a cambio de terminar antes o de descansar a media mañana, cuando la demanda cae. Muchos conductores prefieren un turno partido en invierno que pasar horas esperando en la tarde.",
+        "en": "If heavy demand concentrates between six and eight-thirty, it makes sense to have more drivers online right in that window. Talk to your fleet before the season and ask who can start earlier on cold mornings in exchange for finishing earlier or resting mid-morning, when demand falls. Many drivers prefer a split shift in winter to spending hours waiting in the afternoon."
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Si tu plataforma permite ajustar tarifas por horario o por condiciones especiales, decide desde antes con qué criterio lo harás y comunícalo a los pasajeros con claridad. Un ajuste razonable y anunciado se entiende; uno que aparece de sorpresa en la mañana más fría del año se recuerda mal. También vale la pena cuidar al conductor: un café caliente en la base, un espacio para esperar bajo techo o un reconocimiento a quien cubrió las mañanas más duras ayudan a que siga contigo el resto de la temporada.",
+        "en": "If your platform lets you adjust fares by time of day or for special conditions, decide in advance what criteria you'll use and communicate it clearly to passengers. A reasonable, announced adjustment is understood; one that appears by surprise on the coldest morning of the year is remembered badly. It's also worth taking care of the driver: a hot coffee at the base, a covered place to wait or recognition for whoever covered the toughest mornings helps them stay with you for the rest of the season."
+      }
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "text": {
+        "es": "Las mañanas de frente frío suelen coincidir con los días de escuela y de trabajo más pesados de enero. Si tienes clientes recurrentes, como escuelas o empresas, confírmales un día antes que habrá coches a la hora acordada.",
+        "en": "Cold-front mornings often coincide with the heaviest school and work days of January. If you have recurring customers, such as schools or companies, confirm with them a day in advance that cars will be there at the agreed time."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "avisar-al-pasajero",
+      "text": {
+        "es": "Explicarle al pasajero antes de que se desespere",
+        "en": "Explaining to the passenger before they lose patience"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Un pasajero que espera en la banqueta a las seis y media de la mañana con dos grados de temperatura tiene muy poca paciencia. Si el coche va a tardar más de lo normal, es mucho mejor que lo sepa desde el principio. Un mensaje corto del conductor, como «voy en camino, hay niebla en la avenida y llego en unos ocho minutos», cambia por completo la experiencia. El pasajero puede esperar dentro de su casa en lugar de en la calle.",
+        "en": "A passenger waiting on the sidewalk at six-thirty in the morning at two degrees has very little patience. If the car is going to take longer than usual, it's much better that they know from the start. A short message from the driver, such as 'I'm on my way, there's fog on the avenue and I'll be there in about eight minutes', completely changes the experience. The passenger can wait inside their home instead of on the street."
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "A nivel de la flota, publica en tus redes o en tus canales de atención un aviso breve cuando se anuncie un frente frío fuerte: que en las mañanas los viajes pueden tardar un poco más y que conviene pedir el coche con unos minutos de anticipación. Ese mensaje reduce las cancelaciones, ordena la demanda y muestra que tu operación está pendiente de la ciudad.",
+        "en": "At the fleet level, post a brief notice on your social media or support channels when a strong cold front is forecast: that in the mornings trips may take a little longer and it's best to request the car a few minutes early. That message reduces cancellations, spreads out demand and shows that your operation is paying attention to the city."
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "El invierno no es una temporada que se resuelva con un esfuerzo heroico de un día. Son varias semanas de mañanas frías, niebla intermitente y demanda concentrada que ponen a prueba los coches, a los conductores y la paciencia de los pasajeros. Lo que marca la diferencia es la rutina: revisar el pronóstico cada tarde, avisar con tiempo, dejar los coches listos y ajustar los turnos a la hora en que la ciudad de verdad necesita el servicio.",
+        "en": "Winter isn't a season you can get through with one heroic day of effort. It's several weeks of cold mornings, intermittent fog and concentrated demand that test the cars, the drivers and the passengers' patience. What makes the difference is routine: checking the forecast every afternoon, giving notice in time, leaving cars ready and adjusting shifts to the hours when the city truly needs the service."
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Si este invierno tu flota sale cada mañana de frente frío con los coches preparados y los conductores avisados, los pasajeros lo van a notar. Y la persona que pidió un taxi a las seis de la mañana con la ciudad cubierta de niebla y llegó a tiempo y segura a su destino es justo la que va a volver a pedirlo el resto del año.",
+        "en": "If this winter your fleet heads out every cold-front morning with cars prepared and drivers informed, passengers will notice. And the person who requested a taxi at six in the morning with the city covered in fog and arrived on time and safely at their destination is exactly the one who will request it again for the rest of the year."
+      }
+    }
+  ],
+  "cta": {
+    "heading": {
+      "es": "¿Listo para lanzar tu propia app de movilidad?",
+      "en": "Ready to launch your own mobility app?"
+    },
+    "body": {
+      "es": "Configura tu marca, tus tarifas y tus servicios en semanas, no en meses. Cabgo te entrega la plataforma; tú te quedas con la operación, los clientes y los ingresos.",
+      "en": "Set up your brand, pricing and services in weeks, not months. Cabgo ships the platform — you keep the operation, the customers and the revenue."
+    },
+    "buttonLabel": {
+      "es": "Comenzar con Cabgo",
+      "en": "Get started with Cabgo"
+    },
+    "buttonHref": "/empezar"
+  },
+  "seo": {
+    "metaTitle": {
+      "es": "Frentes fríos y niebla: guía para flotas de taxi | Cabgo",
+      "en": "Cold fronts and fog: a taxi fleet guide | Cabgo"
+    },
+    "metaDescription": {
+      "es": "Cómo operar tu flota de taxi con frentes fríos: el pico de la mañana, el pronóstico, coches listos, manejo con niebla y avisos a pasajeros.",
+      "en": "How to run your taxi fleet during cold fronts: the morning peak, the forecast, ready cars, driving in fog and notices to passengers."
+    }
+  },
+  "author": {
+    "name": "Equipo Cabgo",
+    "role": {
+      "es": "Plataforma de movilidad",
+      "en": "Mobility platform"
+    }
+  }
+}
