@@ -1,0 +1,335 @@
+{
+  "slug": "taxi-se-descompone-en-viaje-que-hacer-pasajero",
+  "category": "strategy",
+  "title": {
+    "es": "Cuando el taxi se descompone en pleno viaje: qué hacer con el pasajero",
+    "en": "When a taxi breaks down mid-trip: what to do with the passenger"
+  },
+  "excerpt": {
+    "es": "Una llanta ponchada o una batería descargada con pasajero a bordo no tiene que costarte un cliente. El protocolo de relevo, cobro y grúa que conviene decidir antes.",
+    "en": "A flat tire or a dead battery with a passenger on board does not have to cost you a customer. The handover, fare and towing protocol worth deciding in advance."
+  },
+  "heroImage": "https://raw.githubusercontent.com/jonatanvazquez/cabgo-blog-content/main/images/taxi-se-descompone-en-viaje-que-hacer-pasajero.jpg",
+  "heroImageAlt": {
+    "es": "Ilustración isométrica de un taxi detenido con una llanta ponchada y un segundo taxi que llega por el pasajero",
+    "en": "Isometric illustration of a stopped taxi with a flat tire and a second taxi arriving for the passenger"
+  },
+  "heroImagePrompt": "Isometric street scene on a deep violet floor grid: a small taxi pulled over with hazard lights on, its hood open and a flat front tire with a warning triangle behind it, a second taxi arriving from the opposite direction, and a smartphone icon floating above showing a route line connecting both cars. No text, no logos.",
+  "publishedAt": "2026-12-14",
+  "readingMinutes": 8,
+  "keywords": {
+    "es": [
+      "taxi se descompone en viaje",
+      "llanta ponchada taxi pasajero",
+      "descompostura taxi qué hacer",
+      "protocolo falla mecánica flota taxi",
+      "cobrar viaje interrumpido taxi",
+      "grúa taxi flota"
+    ],
+    "en": [
+      "taxi breaks down mid trip",
+      "flat tire taxi passenger",
+      "taxi breakdown what to do",
+      "taxi fleet breakdown protocol",
+      "charging an interrupted taxi trip",
+      "tow truck taxi fleet"
+    ]
+  },
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Tarde o temprano, a todo taxi se le poncha una llanta, se le descarga la batería o se le calienta el motor con un pasajero a bordo. No es una emergencia como un choque, pero tampoco es un detalle: es el momento en que el pasajero decide si vuelve a pedir un viaje a tu flota. Lo que recuerda no es que el coche falló, sino cuánto tiempo se quedó parado en una banqueta sin saber qué iba a pasar.",
+        "en": "Sooner or later, every taxi gets a flat tire, a dead battery or an overheating engine with a passenger on board. It is not an emergency like a crash, but it is not a minor detail either: it is the moment the passenger decides whether to book your fleet again. What they remember is not that the car failed, but how long they stood on a sidewalk without knowing what would happen next."
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "La tesis de este artículo es que una descompostura en pleno viaje se resuelve con un protocolo corto y conocido por todos, no con la buena voluntad del conductor. Quién avisa, cómo sigue su camino el pasajero, cuánto se le cobra y qué pasa con el coche son cuatro decisiones que conviene tomar en frío, antes de que ocurran. Está pensado para dueños y coordinadores de flotas regionales de taxi, con conductores propios o afiliados.",
+        "en": "The thesis of this article is that a breakdown in the middle of a trip is solved with a short protocol everyone knows, not with the driver's goodwill. Who reports it, how the passenger continues, how much they are charged and what happens to the car are four decisions best made in advance, before they happen. It is written for owners and coordinators of regional taxi fleets, with their own or affiliated drivers."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "fallas-de-la-calle",
+      "text": {
+        "es": "Las fallas que de verdad pasan en la calle",
+        "en": "The failures that actually happen on the street"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "La mayoría de las descomposturas en servicio son pocas y se repiten. Conocerlas ayuda a preparar al conductor y a decidir qué herramientas debe llevar siempre en la cajuela. Casi ninguna exige grúa de inmediato, pero casi todas obligan a detener el viaje durante más tiempo del que un pasajero está dispuesto a esperar.",
+        "en": "Most in-service breakdowns are few and repeat themselves. Knowing them helps you prepare drivers and decide which tools should always be in the trunk. Almost none require a tow truck right away, but almost all of them force the trip to stop for longer than a passenger is willing to wait."
+      }
+    },
+    {
+      "type": "list",
+      "style": "bullet",
+      "items": {
+        "es": [
+          "Llanta ponchada o reventada, la más común en calles con baches.",
+          "Batería descargada después de muchas horas con el aire encendido.",
+          "Motor que se calienta en el tráfico lento o en subidas largas.",
+          "Falla eléctrica: luces, tablero o arranque que no responde.",
+          "Combustible o carga que se termina por no revisar el nivel.",
+          "Frenos o dirección con ruido o vibración que no conviene ignorar."
+        ],
+        "en": [
+          "A flat or blown tire, the most common on streets with potholes.",
+          "A dead battery after many hours with the air conditioning on.",
+          "An engine that overheats in slow traffic or on long climbs.",
+          "An electrical fault: lights, dashboard or starter not responding.",
+          "Running out of fuel or charge by not checking the level.",
+          "Brakes or steering with noise or vibration that should not be ignored."
+        ]
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Las dos últimas merecen una regla aparte: si el conductor siente algo raro en frenos o dirección, se detiene aunque el coche todavía avance. Un viaje interrumpido se olvida; un viaje que termina en accidente por no detenerse, no. Esa regla tiene que estar dicha y repetida, para que nadie sienta que pierde dinero por cuidar al pasajero.",
+        "en": "The last two deserve a separate rule: if the driver feels something odd in the brakes or steering, they stop even if the car still moves. An interrupted trip is forgotten; a trip that ends in a crash because the driver did not stop is not. That rule has to be stated and repeated, so nobody feels they lose money by looking after the passenger."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "primeros-minutos",
+      "text": {
+        "es": "Los primeros minutos: orillarse, explicar y avisar",
+        "en": "The first minutes: pull over, explain and report"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Lo primero es detener el coche en un lugar seguro, con intermitentes, lejos de una curva y, si es de noche, en una zona iluminada. Después viene algo que muchos conductores se saltan: explicarle al pasajero qué pasó, con calma y sin tecnicismos. «Se ponchó una llanta; ya aviso a la central para que venga otro coche por usted» tranquiliza más que cinco minutos de silencio con el cofre abierto.",
+        "en": "The first step is to stop the car in a safe place, with hazard lights on, away from a bend and, at night, in a well-lit area. Then comes something many drivers skip: explaining to the passenger what happened, calmly and without jargon. \"We have a flat tire; I am letting dispatch know so another car can pick you up\" reassures more than five minutes of silence with the hood up."
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "El aviso a la central o al coordinador tiene que salir en el primer minuto, no cuando el conductor ya intentó arreglarlo solo. Con la ubicación exacta, el tipo de falla y si el pasajero lleva prisa, equipaje o niños, quien coordina puede decidir rápido. Si tu operación usa una app, el viaje sigue registrado con su punto de partida y su destino, lo que ahorra preguntas y evita errores al mandar el segundo coche.",
+        "en": "The report to dispatch or the coordinator has to go out in the first minute, not after the driver has tried to fix it alone. With the exact location, the type of failure and whether the passenger is in a hurry, carrying luggage or traveling with children, whoever coordinates can decide quickly. If your operation uses an app, the trip stays recorded with its pickup point and destination, which saves questions and avoids mistakes when sending the second car."
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "De noche o en una zona que el conductor no conoce, la seguridad pesa más que la rapidez. Si el lugar no inspira confianza, es mejor avanzar despacio unos metros hasta una gasolinera, una tienda abierta o una calle iluminada, aunque la llanta se dañe un poco más. El pasajero no debe bajarse a esperar en la oscuridad: se queda dentro del coche, con las puertas cerradas, hasta que llegue el relevo.",
+        "en": "At night or in an area the driver does not know, safety matters more than speed. If the spot does not feel safe, it is better to drive slowly a few meters to a gas station, an open shop or a lit street, even if the tire gets a little more damaged. The passenger should not get out to wait in the dark: they stay inside the car, with the doors locked, until the relief car arrives."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "el-pasajero-sigue",
+      "text": {
+        "es": "El pasajero sigue su viaje: otro coche, no una disculpa",
+        "en": "The passenger continues: another car, not an apology"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "La regla más útil es simple: si la falla no se resuelve en diez minutos, el pasajero se va en otro coche de la flota. Cambiar una llanta puede tomar quince o veinte minutos con tráfico alrededor, y nadie que va a una cita, a la terminal o a su trabajo quiere verlo de cerca. Mandar a la unidad libre más cercana cuesta poco y es lo que el pasajero va a contar después.",
+        "en": "The most useful rule is simple: if the failure is not fixed in ten minutes, the passenger leaves in another fleet car. Changing a tire can take fifteen or twenty minutes with traffic around, and nobody heading to an appointment, the bus terminal or work wants to watch it up close. Sending the nearest free unit costs little and is what the passenger will talk about afterwards."
+      }
+    },
+    {
+      "type": "list",
+      "style": "number",
+      "items": {
+        "es": [
+          "El conductor avisa a la central con ubicación y tipo de falla.",
+          "La central busca la unidad libre más cercana y la manda con prioridad.",
+          "Se le dice al pasajero cuánto tardará el segundo coche.",
+          "El primer conductor se queda con el pasajero hasta que llegue el relevo.",
+          "Se pasa el equipaje de un coche a otro con cuidado.",
+          "El segundo conductor termina el viaje al destino original."
+        ],
+        "en": [
+          "The driver reports to dispatch with location and type of failure.",
+          "Dispatch finds the nearest free unit and sends it with priority.",
+          "The passenger is told how long the second car will take.",
+          "The first driver stays with the passenger until the relief arrives.",
+          "Luggage is moved carefully from one car to the other.",
+          "The second driver completes the trip to the original destination."
+        ]
+      },
+      "intro": {
+        "es": "El relevo, paso a paso:",
+        "en": "The handover, step by step:"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Si no hay unidades cerca, la central lo dice con honestidad y ofrece la mejor alternativa: esperar un tiempo concreto, o que el pasajero tome otro transporte sin pagar el tramo que ya recorrió. Lo que nunca funciona es prometer «ya va para allá» sin saber quién va. Un pasajero que espera sin respuesta en la calle es una reseña negativa que se escribe sola.",
+        "en": "If there are no units nearby, dispatch says so honestly and offers the best alternative: waiting a specific amount of time, or the passenger taking other transport without paying for the stretch already covered. What never works is promising \"it is on its way\" without knowing who is going. A passenger left waiting on the street without an answer is a negative review that writes itself."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "cuanto-se-cobra",
+      "text": {
+        "es": "Cuánto se cobra un viaje que no terminó",
+        "en": "How much to charge for a trip that did not finish"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Este es el punto que más discusiones genera, y conviene decidirlo antes. La opción más limpia es cobrar un solo viaje completo, del origen al destino, como si no hubiera pasado nada, y repartirlo entre los dos conductores según la distancia que recorrió cada uno. El pasajero paga lo que esperaba pagar y no siente que la falla del coche le cuesta a él.",
+        "en": "This is the point that causes the most arguments, and it is best decided in advance. The cleanest option is to charge a single full trip, from origin to destination, as if nothing had happened, and split it between the two drivers according to the distance each one covered. The passenger pays what they expected to pay and does not feel the car's failure is costing them."
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Algunas flotas van más lejos cuando la espera fue larga: descuentan el tramo del primer coche o regalan un cupón para el siguiente viaje. Funciona bien con pasajeros frecuentes, siempre que la regla sea la misma para todos y no dependa de quién se quejó más fuerte. Lo importante es que el conductor no negocie el precio en la banqueta: la tarifa la explica la central, con la regla ya escrita.",
+        "en": "Some fleets go further when the wait was long: they discount the first car's stretch or give a coupon for the next trip. It works well with frequent passengers, as long as the rule is the same for everyone and does not depend on who complained loudest. What matters is that the driver does not negotiate the price on the sidewalk: dispatch explains the fare, with the rule already written down."
+      }
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "text": {
+        "es": "Nunca le cobres al pasajero dos arranques ni dos tarifas mínimas por una sola descompostura. Es el error que más quejas genera después de una falla, y es fácil de evitar si la regla está escrita.",
+        "en": "Never charge the passenger two base fares or two minimum fares for a single breakdown. It is the mistake that generates the most complaints after a failure, and it is easy to avoid if the rule is written down."
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Para que el reparto entre conductores no se vuelva otra discusión, define también la regla interna: cuánto le toca al primero por el tramo recorrido y cuánto al segundo por terminar el viaje y desviarse a recogerlo. Una proporción fija por distancia, anotada junto al resto de las reglas de la flota, evita que cada caso se negocie por separado.",
+        "en": "So that splitting the fare between drivers does not become another argument, also define the internal rule: how much the first driver gets for the stretch covered and how much the second gets for finishing the trip and detouring to pick the passenger up. A fixed proportion by distance, written down with the rest of the fleet rules, keeps each case from being negotiated separately."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "coche-y-conductor",
+      "text": {
+        "es": "El coche, la grúa y el conductor que se queda parado",
+        "en": "The car, the tow truck and the driver left stranded"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Una vez que el pasajero sigue su camino, la prioridad pasa al coche. Si la falla se arregla en el lugar, como una llanta o una batería, el conductor vuelve a conectarse cuando esté seguro de que el coche responde bien. Si no, hace falta grúa o mecánico a domicilio, y conviene tener ya acordado con quién: una lista corta de talleres y grúas de confianza, con teléfono y horario, ahorra la búsqueda desesperada a medianoche.",
+        "en": "Once the passenger is on their way, the priority shifts to the car. If the failure can be fixed on the spot, like a tire or a battery, the driver reconnects once they are sure the car is working properly. If not, a tow truck or a mobile mechanic is needed, and it pays to have already agreed with whom: a short list of trusted workshops and tow services, with phone numbers and hours, saves a desperate search at midnight."
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "También hay que decidir quién paga. Depende del acuerdo con cada conductor: en una cuenta diaria, el dueño del coche suele cubrir la reparación mecánica y el conductor lo que se debe a descuido, como quedarse sin combustible; con conductores que ponen su propio auto, el costo es suyo. Lo que importa es que esté claro antes, y que el día perdido por una falla que no fue culpa del conductor no se le cobre como cuenta completa.",
+        "en": "You also need to decide who pays. It depends on the agreement with each driver: under a daily rent, the car owner usually covers the mechanical repair and the driver covers what comes from carelessness, such as running out of fuel; with drivers who bring their own car, the cost is theirs. What matters is that it is clear beforehand, and that a day lost to a failure that was not the driver's fault is not charged as a full rent."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "prevenir-al-salir",
+      "text": {
+        "es": "Lo que se previene antes de salir al turno",
+        "en": "What you prevent before the shift starts"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Muchas descomposturas en servicio avisan antes. Una revisión de dos minutos al iniciar el turno detecta buena parte de ellas: presión de llantas, nivel de combustible o de carga, testigos encendidos en el tablero y ruidos nuevos. No sustituye al mantenimiento preventivo, pero evita que el problema aparezca con un pasajero sentado atrás.",
+        "en": "Many in-service breakdowns give warning signs. A two-minute check at the start of the shift catches a good share of them: tire pressure, fuel or charge level, warning lights on the dashboard and new noises. It does not replace preventive maintenance, but it keeps the problem from showing up with a passenger sitting in the back."
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "La cajuela también cuenta. Llanta de refacción inflada, gato, llave de cruz, cables pasacorriente, triángulos y una lámpara convierten una falla de cuarenta minutos en una de quince. Revisa ese equipo en cada inspección del vehículo, porque la refacción ponchada se descubre siempre en el peor momento.",
+        "en": "The trunk matters too. An inflated spare tire, a jack, a lug wrench, jumper cables, warning triangles and a flashlight turn a forty-minute failure into a fifteen-minute one. Check that equipment at every vehicle inspection, because a flat spare is always discovered at the worst moment."
+      }
+    },
+    {
+      "type": "quote",
+      "text": {
+        "es": "Antes, cuando un coche se quedaba, el conductor se ponía a arreglarlo con el pasajero esperando. Ahora la regla es mandar otro coche si en diez minutos no sale. Nos cuesta un poco más ese viaje, pero dejamos de recibir quejas por descomposturas.",
+        "en": "It used to be that when a car broke down, the driver started fixing it with the passenger waiting. Now the rule is to send another car if it is not fixed in ten minutes. That trip costs us a little more, but we stopped getting complaints about breakdowns."
+      },
+      "attribution": {
+        "es": "Coordinador de una flota de taxis en una ciudad de Jalisco",
+        "en": "Coordinator of a taxi fleet in a city in Jalisco"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Lleva además un registro sencillo de cada falla: qué coche, qué pasó y cuánto tardó en resolverse. Al cabo de unos meses verás qué unidades se descomponen más, qué fallas se repiten y si alguna ruta castiga más a los coches. Con esos datos decides cuándo un vehículo debe ir al taller antes de que vuelva a dejar a alguien en la calle.",
+        "en": "Also keep a simple log of each failure: which car, what happened and how long it took to resolve. After a few months you will see which units break down most, which failures repeat and whether some route is harder on the cars. With that data you decide when a vehicle should go to the workshop before it leaves someone on the street again."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "una-falla-bien-atendida",
+      "text": {
+        "es": "Una falla bien atendida no se recuerda como falla",
+        "en": "A well-handled breakdown is not remembered as a breakdown"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Los coches se descomponen; eso no lo controla ninguna flota. Lo que sí se controla es cuánto dura la incertidumbre del pasajero, cuánto paga y qué tan rápido sigue su camino. Un protocolo corto, con un relevo en minutos, una tarifa única y un conductor que explica en lugar de improvisar, convierte el peor momento del viaje en una muestra de que la flota sabe lo que hace.",
+        "en": "Cars break down; no fleet controls that. What you do control is how long the passenger's uncertainty lasts, how much they pay and how quickly they continue on their way. A short protocol, with a handover in minutes, a single fare and a driver who explains instead of improvising, turns the worst moment of the trip into proof that the fleet knows what it is doing."
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Escríbelo esta semana, compártelo con tus conductores y repásalo en la siguiente reunión de flota. La próxima vez que se ponche una llanta con un pasajero a bordo, nadie tendrá que pensar qué hacer, y ese pasajero va a recordar que llegó a tiempo, no que el coche falló.",
+        "en": "Write it down this week, share it with your drivers and go over it at the next fleet meeting. The next time a tire goes flat with a passenger on board, nobody will have to think about what to do, and that passenger will remember arriving on time, not that the car failed."
+      }
+    }
+  ],
+  "cta": {
+    "heading": {
+      "es": "¿Listo para lanzar tu propia app de movilidad?",
+      "en": "Ready to launch your own mobility app?"
+    },
+    "body": {
+      "es": "Configura tu marca, tus tarifas y tus servicios en semanas, no en meses. Cabgo te entrega la plataforma; tú te quedas con la operación, los clientes y los ingresos.",
+      "en": "Set up your brand, pricing and services in weeks, not months. Cabgo ships the platform — you keep the operation, the customers and the revenue."
+    },
+    "buttonLabel": {
+      "es": "Comenzar con Cabgo",
+      "en": "Get started with Cabgo"
+    },
+    "buttonHref": "/empezar"
+  },
+  "seo": {
+    "metaTitle": {
+      "es": "Taxi descompuesto en pleno viaje: qué hacer | Cabgo",
+      "en": "Taxi breakdown mid-trip: what to do | Cabgo"
+    },
+    "metaDescription": {
+      "es": "Qué hacer cuando un taxi se descompone con pasajero a bordo: aviso a la central, relevo con otro coche, una sola tarifa, grúa y prevención al iniciar el turno.",
+      "en": "What to do when a taxi breaks down with a passenger on board: report to dispatch, handover to another car, a single fare, towing and pre-shift checks."
+    }
+  },
+  "author": {
+    "name": "Equipo Cabgo",
+    "role": {
+      "es": "Plataforma de movilidad",
+      "en": "Mobility platform"
+    }
+  }
+}
