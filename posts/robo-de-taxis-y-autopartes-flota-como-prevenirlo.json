@@ -1,0 +1,358 @@
+{
+  "slug": "robo-de-taxis-y-autopartes-flota-como-prevenirlo",
+  "category": "strategy",
+  "title": {
+    "es": "Robo de taxis y autopartes: cómo prevenirlo en tu flota",
+    "en": "Taxi and car parts theft: how to prevent it in your fleet"
+  },
+  "excerpt": {
+    "es": "La mayoría de los robos ocurren con el coche estacionado. Dónde guardar las unidades, qué protección vale la pena y qué hacer en las primeras horas después de un robo.",
+    "en": "Most thefts happen while the car is parked. Where to keep your vehicles, which protection is worth it and what to do in the first hours after a theft."
+  },
+  "heroImage": "https://raw.githubusercontent.com/jonatanvazquez/cabgo-blog-content/main/images/robo-de-taxis-y-autopartes-flota-como-prevenirlo.jpg",
+  "heroImageAlt": {
+    "es": "Ilustración isométrica de un taxi en un patio con portón, un candado de volante y un localizador GPS",
+    "en": "Isometric illustration of a taxi in a gated yard, a steering wheel lock and a GPS tracker"
+  },
+  "heroImagePrompt": "Isometric night scene: a taxi parked inside a small gated yard with a closed metal gate and a bright lamp post, a large steering wheel lock floating beside the car, a small GPS tracker device with a location pin above it, and a lug nut wrench with locking wheel nuts on the ground.",
+  "publishedAt": "2026-12-17",
+  "readingMinutes": 8,
+  "keywords": {
+    "es": [
+      "robo de taxis",
+      "robo de autopartes taxi",
+      "prevenir robo de vehículos flota",
+      "localizador GPS taxi",
+      "qué hacer si roban mi taxi",
+      "seguridad flota de taxis"
+    ],
+    "en": [
+      "taxi theft",
+      "taxi car parts theft",
+      "prevent fleet vehicle theft",
+      "GPS tracker taxi",
+      "what to do if my taxi is stolen",
+      "taxi fleet security"
+    ]
+  },
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "La mayoría de los robos que sufre una flota de taxis no ocurren en un viaje, sino con el coche estacionado. Una unidad que duerme en la calle, frente a la casa del conductor o en un terreno sin luz es el blanco más fácil: se llevan el vehículo completo o amanece sin llantas, sin espejos, sin batería o con la computadora arrancada. Cada uno de esos golpes cuesta dinero, pero lo que más cuesta son los días que el coche no trabaja.",
+        "en": "Most thefts a taxi fleet suffers do not happen during a trip, but while the car is parked. A vehicle that spends the night on the street, outside the driver's house or in an unlit lot is the easiest target: the whole car is taken, or it wakes up without tires, mirrors or battery, or with its computer ripped out. Each of those hits costs money, but what costs the most are the days the car does not work."
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Este artículo es para dueños de flotas de taxi y coordinadores de apps de movilidad en ciudades medianas. La tesis es sencilla: el robo de vehículos y autopartes se previene sobre todo en la operación, con reglas sobre dónde y cómo se guardan los coches, cómo se entregan entre turnos y qué papeles están al día, no con más miedo ni con desconfianza hacia los conductores.",
+        "en": "This article is for taxi fleet owners and mobility app coordinators in mid-sized cities. The thesis is simple: vehicle and parts theft is prevented mainly through operations, with rules about where and how cars are kept, how they are handed over between shifts and which paperwork is up to date, not with more fear or with distrust toward drivers."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "cuando-se-roban-un-taxi",
+      "text": {
+        "es": "Cuándo y dónde se roban un taxi",
+        "en": "When and where taxis get stolen"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Si revisas los incidentes de tu flota de los últimos dos o tres años, lo más probable es que veas un patrón: casi todos ocurrieron de madrugada, con la unidad estacionada y en lugares que se repiten. La calle frente a la casa del conductor, el estacionamiento de una plaza después del cierre, un terreno baldío que alguien usa como pensión improvisada. El robo con el conductor a bordo existe y es el más grave, pero el robo con el coche solo es el más frecuente.",
+        "en": "If you review your fleet's incidents over the last two or three years, you will most likely see a pattern: almost all happened in the early morning, with the car parked, and in places that repeat. The street outside the driver's house, a mall parking lot after closing time, a vacant lot someone uses as a makeshift garage. Theft with the driver on board exists and is the most serious, but theft of the unattended car is the most frequent."
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Diciembre agrava el problema. Hay más movimiento de noche, más coches estacionados en lugares desconocidos durante las fiestas y más conductores que se llevan la unidad a casa porque terminan tarde. Además, las autopartes tienen más demanda en temporada alta de reparaciones, y los taxis, por ser modelos comunes, tienen piezas que se venden rápido.",
+        "en": "December makes the problem worse. There is more movement at night, more cars parked in unfamiliar places during the holidays and more drivers taking the car home because they finish late. On top of that, parts are in higher demand during the busy repair season, and taxis, being common models, have parts that sell quickly."
+      }
+    },
+    {
+      "type": "list",
+      "style": "bullet",
+      "intro": {
+        "es": "Lo que más se roban de un taxi estacionado:",
+        "en": "What is most often stolen from a parked taxi:"
+      },
+      "items": {
+        "es": [
+          "Llantas y rines completos",
+          "Espejos laterales y calaveras",
+          "Batería y alternador",
+          "Computadora del motor y módulos",
+          "Convertidor catalítico",
+          "El vehículo completo"
+        ],
+        "en": [
+          "Complete tires and rims",
+          "Side mirrors and tail lights",
+          "Battery and alternator",
+          "Engine computer and modules",
+          "Catalytic converter",
+          "The entire vehicle"
+        ]
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "donde-duerme-la-unidad",
+      "text": {
+        "es": "Dónde duerme la unidad",
+        "en": "Where the car spends the night"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "La decisión que más reduce el riesgo es también la más aburrida: definir dónde se guarda cada coche cuando no trabaja. Una pensión con vigilancia, un patio propio con portón o un estacionamiento techado cuestan dinero cada mes, pero casi siempre menos que un solo robo de llantas, y mucho menos que perder una unidad. Si hoy cada conductor decide dónde deja el coche, tu flota tiene tantos niveles de riesgo como conductores.",
+        "en": "The decision that reduces risk the most is also the most boring one: defining where each car is kept when it is not working. A guarded garage, your own yard with a gate or a covered parking lot cost money every month, but almost always less than a single tire theft, and much less than losing a vehicle. If today each driver decides where to leave the car, your fleet has as many risk levels as it has drivers."
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "No siempre es posible juntar toda la flota en un solo lugar. En ese caso, la regla mínima es que cada unidad tenga un lugar de guarda registrado, que el dueño lo conozca y que no cambie sin avisar. Si un conductor se muda o deja de tener cochera, eso es un cambio operativo, no un asunto personal. Revisa también la iluminación y si hay cámaras de vecinos o del negocio de al lado: un lugar visible disuade más de lo que parece.",
+        "en": "It is not always possible to gather the whole fleet in one place. In that case, the minimum rule is that each vehicle has a registered overnight location, that the owner knows it and that it does not change without notice. If a driver moves or no longer has a garage, that is an operational change, not a personal matter. Also check the lighting and whether there are cameras from neighbors or the business next door: a visible spot deters more than it seems."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "proteccion-fisica",
+      "text": {
+        "es": "Protección física que sí vale la pena",
+        "en": "Physical protection that is worth it"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "No hace falta convertir cada taxi en una caja fuerte. Hay medidas baratas que frenan al ladrón de oportunidad, que es el más común: el que busca el coche que se puede abrir y vaciar en pocos minutos. Si tu unidad tarda más que la de junto, se lleva la de junto. El objetivo es ser el coche más incómodo de la calle, no el más blindado de la ciudad.",
+        "en": "There is no need to turn every taxi into a safe. There are cheap measures that stop the opportunistic thief, who is the most common: the one looking for the car that can be opened and stripped in a few minutes. If your car takes longer than the one next to it, they take the one next to it. The goal is to be the most inconvenient car on the street, not the most armored car in town."
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Un localizador GPS instalado en el vehículo, independiente del celular del conductor, es la inversión que más ayuda a recuperar una unidad robada. Recuerda que la ubicación que ves en una app de conductores depende del teléfono y de que el conductor esté conectado: con el coche estacionado y el celular en casa, no te dice nada. Por eso el localizador del vehículo y la app cumplen funciones distintas, y conviene tener los dos.",
+        "en": "A GPS tracker installed in the vehicle, independent of the driver's phone, is the investment that helps most to recover a stolen car. Remember that the location you see in a driver app depends on the phone and on the driver being online: with the car parked and the phone at home, it tells you nothing. That is why the vehicle tracker and the app serve different purposes, and it is worth having both."
+      }
+    },
+    {
+      "type": "list",
+      "style": "bullet",
+      "intro": {
+        "es": "Medidas de bajo costo que hacen la diferencia:",
+        "en": "Low-cost measures that make a difference:"
+      },
+      "items": {
+        "es": [
+          "Birlos de seguridad en las cuatro llantas",
+          "Bastón o candado de volante",
+          "Cortacorriente oculto",
+          "Grabado del número de serie en cristales",
+          "Localizador GPS independiente del celular",
+          "Nada de valor a la vista dentro del coche"
+        ],
+        "en": [
+          "Locking lug nuts on all four wheels",
+          "Steering wheel lock",
+          "Hidden kill switch",
+          "Serial number etched on the windows",
+          "GPS tracker independent of the phone",
+          "Nothing valuable visible inside the car"
+        ]
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Antes de comprar nada, pregunta a tus conductores qué les ha pasado a ellos o a compañeros de otras flotas. Casi siempre saben qué piezas se están robando en su colonia, a qué hora y cómo. Esa información vale más que cualquier catálogo de accesorios, porque te dice dónde está tu riesgo real y te evita gastar en protección contra robos que en tu ciudad casi no ocurren. Empieza por las unidades que duermen en la calle y por las piezas que más se llevan en tu zona.",
+        "en": "Before buying anything, ask your drivers what has happened to them or to colleagues in other fleets. They almost always know which parts are being stolen in their neighborhood, at what time and how. That information is worth more than any accessories catalog, because it tells you where your real risk is and keeps you from spending on protection against thefts that rarely happen in your city. Start with the cars that sleep on the street and with the parts most often taken in your area."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "entrega-entre-turnos",
+      "text": {
+        "es": "La entrega entre turnos y los papeles al día",
+        "en": "Shift handovers and up-to-date paperwork"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Muchos robos se facilitan en el cambio de turno: llaves que se dejan escondidas en la llanta, unidades que esperan media hora encendidas en la calle o duplicados de llaves que nadie sabe cuántos hay. Define cómo se entregan el coche y las llaves entre conductores, cuántos juegos existen y quién tiene cada uno. Si un conductor deja la flota, recupera su juego el mismo día.",
+        "en": "Many thefts are made easier at shift change: keys hidden on top of a tire, cars waiting half an hour with the engine running on the street, or spare keys nobody knows how many exist. Define how the car and keys are handed over between drivers, how many sets exist and who holds each one. If a driver leaves the fleet, get their set back the same day."
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "El otro frente son los papeles. Si te roban una unidad, lo primero que te pedirán la fiscalía y la aseguradora son la factura, la tarjeta de circulación, el número de serie y la póliza vigente. Tenlos digitalizados y en un lugar que no sea la guantera. Comprueba además que cada coche esté inscrito correctamente en el REPUVE, porque es una de las bases que se consultan al recuperar un vehículo.",
+        "en": "The other front is paperwork. If a vehicle is stolen, the first things the prosecutor's office and the insurer will ask for are the invoice, the registration card, the serial number and the current policy. Keep them digitized and somewhere other than the glove box. Also check that each car is correctly registered in REPUVE, Mexico's public vehicle registry, because it is one of the databases consulted when a vehicle is recovered."
+      }
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "text": {
+        "es": "Nunca intentes recuperar una unidad robada por tu cuenta aunque el localizador te muestre dónde está. Pasa la ubicación a la policía y deja que ellos actúen.",
+        "en": "Never try to recover a stolen vehicle yourself, even if the tracker shows where it is. Give the location to the police and let them act."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "las-primeras-horas",
+      "text": {
+        "es": "Qué hacer en las primeras horas después del robo",
+        "en": "What to do in the first hours after a theft"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Las primeras horas son las que más pesan para recuperar el coche. Si el conductor descubre el robo al llegar por la unidad en la mañana, la llamada al 911 y al dueño tiene que ser inmediata, antes de buscar por la colonia o preguntar a los vecinos. Con el localizador activo y el reporte hecho pronto, la probabilidad de recuperarla es mucho mayor que si pasan uno o dos días.",
+        "en": "The first hours matter most for getting the car back. If the driver discovers the theft when arriving to pick up the car in the morning, the call to 911 and to the owner must be immediate, before searching the neighborhood or asking neighbors. With an active tracker and an early report, the chance of recovering the car is much higher than if one or two days go by."
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Ten escrito el procedimiento y compártelo con todos los conductores, para que nadie tenga que improvisar a las seis de la mañana. Después del reporte viene la denuncia formal ante el Ministerio Público, el aviso a la aseguradora dentro del plazo que marque tu póliza y la revisión de qué falló: dónde estaba la unidad, a qué hora y qué medidas tenía.",
+        "en": "Have the procedure written down and share it with every driver, so nobody has to improvise at six in the morning. After the report comes the formal complaint with the public prosecutor, notice to the insurer within the deadline set by your policy, and a review of what failed: where the car was, at what time and what measures it had."
+      }
+    },
+    {
+      "type": "list",
+      "style": "number",
+      "intro": {
+        "es": "Procedimiento de las primeras horas:",
+        "en": "First-hours procedure:"
+      },
+      "items": {
+        "es": [
+          "Llamar al 911 con placas, color y número económico",
+          "Avisar al dueño o al coordinador de la flota",
+          "Pasar la ubicación del localizador a la policía",
+          "Levantar la denuncia ante el Ministerio Público",
+          "Avisar a la aseguradora dentro del plazo de la póliza",
+          "Registrar el incidente con lugar, hora y medidas"
+        ],
+        "en": [
+          "Call 911 with plates, color and fleet number",
+          "Notify the owner or the fleet coordinator",
+          "Give the tracker location to the police",
+          "File the complaint with the public prosecutor",
+          "Notify the insurer within the policy deadline",
+          "Log the incident with place, time and measures"
+        ]
+      }
+    },
+    {
+      "type": "quote",
+      "text": {
+        "es": "Perdimos dos unidades el mismo diciembre, las dos estacionadas en la calle. Al año siguiente rentamos un patio con portón para toda la flota. Cuesta menos de lo que nos costó una sola llanta robada por mes, y no hemos vuelto a perder un coche.",
+        "en": "We lost two cars in the same December, both parked on the street. The next year we rented a gated yard for the whole fleet. It costs less per month than a single stolen tire cost us, and we have not lost a car since."
+      },
+      "attribution": {
+        "es": "Dueño de una flota de taxis en una ciudad de Michoacán",
+        "en": "Owner of a taxi fleet in a city in Michoacán"
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "registrar-para-prevenir",
+      "text": {
+        "es": "Registrar cada robo para prevenir el siguiente",
+        "en": "Log every theft to prevent the next one"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Un robo que no se registra se repite. Lleva una bitácora sencilla con cada incidente: unidad, fecha, hora aproximada, lugar, qué se llevaron, qué medidas tenía el coche y si se recuperó. Con diez o quince registros empiezan a aparecer las calles, los horarios y los tipos de robo que se repiten en tu ciudad, y puedes decidir con datos en qué gastar primero.",
+        "en": "A theft that is not logged gets repeated. Keep a simple log of every incident: vehicle, date, approximate time, place, what was taken, what measures the car had and whether it was recovered. With ten or fifteen entries, the streets, times and types of theft that repeat in your city start to show, and you can decide with data where to spend first."
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Comparte lo que aprendas con los conductores. No como regaño, sino como información útil: «en esta colonia se llevaron dos baterías este mes» cambia más conductas que cualquier reglamento. Y si en tu ciudad hay otras flotas o un grupo de taxistas, intercambiar estos datos ayuda a todos, porque los ladrones de autopartes rara vez se quedan con una sola víctima.",
+        "en": "Share what you learn with drivers. Not as a scolding, but as useful information: \"two batteries were taken in this neighborhood this month\" changes more behavior than any rulebook. And if there are other fleets or a taxi drivers' group in your city, sharing this data helps everyone, because parts thieves rarely stop at a single victim."
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Mira también el costo completo de cada incidente, no solo la pieza. Una batería robada cuesta la batería, pero además el día sin trabajar, la grúa si hizo falta y los viajes que el conductor no hizo. Cuando sumas todo, la pensión vigilada o los birlos de seguridad dejan de parecer un gasto y se ven como lo que son: un seguro barato contra días perdidos.",
+        "en": "Also look at the full cost of each incident, not just the part. A stolen battery costs the battery, but also the day off the road, the tow truck if one was needed and the trips the driver did not make. When you add it all up, the guarded garage or the locking lug nuts stop looking like an expense and look like what they are: cheap insurance against lost days."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "una-flota-que-no-se-deja",
+      "text": {
+        "es": "Una flota que no se deja vaciar",
+        "en": "A fleet that does not get stripped"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "El robo de taxis y autopartes no se resuelve con un aparato ni con una regla aislada. Se resuelve con una operación en la que cada coche tiene un lugar seguro para dormir, unas llaves que se sabe quién tiene, unos papeles listos y un procedimiento que todos conocen. Ninguna de esas cosas es cara, pero todas requieren que alguien las decida y las revise.",
+        "en": "Taxi and parts theft is not solved with a gadget or an isolated rule. It is solved with an operation in which every car has a safe place to spend the night, keys whose holders are known, paperwork ready and a procedure everyone knows. None of those things are expensive, but all of them require someone to decide and review them."
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Esta semana, antes de las noches más movidas de diciembre, revisa dónde duerme cada unidad de tu flota, cuántos juegos de llaves hay y si la documentación está digitalizada. Si encuentras un coche que pasa la noche en la calle sin ninguna medida, ese es tu primer pendiente. Lo que inviertas ahí se paga solo el día que el ladrón elija el coche de junto.",
+        "en": "This week, before the busiest nights of December, check where each vehicle in your fleet spends the night, how many sets of keys exist and whether the paperwork is digitized. If you find a car that spends the night on the street with no protection at all, that is your first task. Whatever you invest there pays for itself the day the thief picks the car next to yours."
+      }
+    }
+  ],
+  "cta": {
+    "heading": {
+      "es": "¿Listo para lanzar tu propia app de movilidad?",
+      "en": "Ready to launch your own mobility app?"
+    },
+    "body": {
+      "es": "Configura tu marca, tus tarifas y tus servicios en semanas, no en meses. Cabgo te entrega la plataforma; tú te quedas con la operación, los clientes y los ingresos.",
+      "en": "Set up your brand, pricing and services in weeks, not months. Cabgo ships the platform — you keep the operation, the customers and the revenue."
+    },
+    "buttonLabel": {
+      "es": "Comenzar con Cabgo",
+      "en": "Get started with Cabgo"
+    },
+    "buttonHref": "/empezar"
+  },
+  "seo": {
+    "metaTitle": {
+      "es": "Robo de taxis y autopartes: cómo prevenirlo | Cabgo",
+      "en": "Taxi and car parts theft: how to prevent it | Cabgo"
+    },
+    "metaDescription": {
+      "es": "Casi todos los robos ocurren con el taxi estacionado. Dónde guardar las unidades, qué protección vale la pena y qué hacer en las primeras horas.",
+      "en": "Most taxi thefts happen while the car is parked. Where to keep vehicles, which protection is worth it and what to do in the first hours after a theft."
+    }
+  },
+  "author": {
+    "name": "Equipo Cabgo",
+    "role": {
+      "es": "Plataforma de movilidad",
+      "en": "Mobility platform"
+    }
+  }
+}
