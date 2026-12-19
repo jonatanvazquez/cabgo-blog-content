@@ -1,0 +1,337 @@
+{
+  "slug": "conductores-varias-apps-a-la-vez-flota-taxi",
+  "category": "strategy",
+  "title": {
+    "es": "Conductores en varias apps a la vez: cómo ganarte sus mejores horas",
+    "en": "Drivers on several apps at once: how to win their best hours"
+  },
+  "excerpt": {
+    "es": "Prohibir que tus conductores usen otras apps casi nunca funciona. Qué sí te afecta del multiapp y cómo lograr que, con dos viajes en pantalla, elijan el tuyo.",
+    "en": "Banning your drivers from using other apps rarely works. What actually hurts you about multi-apping and how to make them pick your trip when two are on screen."
+  },
+  "heroImage": "https://raw.githubusercontent.com/jonatanvazquez/cabgo-blog-content/main/images/conductores-varias-apps-a-la-vez-flota-taxi.jpg",
+  "heroImageAlt": {
+    "es": "Ilustración isométrica de un conductor en un taxi con dos celulares en el tablero y un calendario de viajes programados",
+    "en": "Isometric illustration of a driver in a taxi with two phones on the dashboard and a calendar of scheduled trips"
+  },
+  "heroImagePrompt": "Isometric scene: a taxi seen from above with its roof cut away, a driver seat with two smartphones mounted side by side on the dashboard showing different trip offer screens, a large floating calendar card beside the car with several scheduled trip markers, and a small clock tower showing morning hours in the background.",
+  "publishedAt": "2026-12-19",
+  "readingMinutes": 8,
+  "keywords": {
+    "es": [
+      "conductores en varias apps",
+      "conductor con dos apps",
+      "retener conductores de taxi",
+      "cancelaciones de conductores",
+      "exclusividad conductores app",
+      "flota de taxi conductores"
+    ],
+    "en": [
+      "drivers on multiple apps",
+      "driver with two apps",
+      "retain taxi drivers",
+      "driver cancellations",
+      "driver app exclusivity",
+      "taxi fleet drivers"
+    ]
+  },
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Una buena parte de tus conductores tiene más de una app abierta en el celular. Aceptan tus viajes, pero también los de otra plataforma, y eligen el que llegue primero o pague mejor. Muchas flotas reaccionan prohibiéndolo o castigando cada cancelación. Casi nunca funciona: el conductor que trabaja por su cuenta no se siente empleado, y si lo obligas a elegir, a menudo no te elige a ti.",
+        "en": "A good share of your drivers have more than one app open on their phone. They accept your trips, but also those of another platform, and pick whichever comes first or pays better. Many fleets react by banning it or punishing every cancellation. It almost never works: drivers who work for themselves do not feel like employees, and if you force them to choose, they often do not choose you."
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Este artículo es para dueños de flotas de taxi y operadores de apps de movilidad regionales que conviven con conductores en varias plataformas. La tesis es que no se trata de conseguir exclusividad, sino de ganarte las mejores horas del conductor: que cuando tenga dos viajes en pantalla, el tuyo sea el que le conviene tomar. Eso se logra con demanda confiable, pagos claros y reglas justas, no con amenazas.",
+        "en": "This article is for taxi fleet owners and regional mobility app operators who share drivers with other platforms. The thesis is that the goal is not exclusivity, but winning the driver's best hours: when they have two trips on screen, yours should be the one worth taking. That comes from reliable demand, clear payments and fair rules, not from threats."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "por-que-usan-varias-apps",
+      "text": {
+        "es": "Por qué los conductores usan varias apps",
+        "en": "Why drivers use several apps"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Para el conductor, tener varias apps abiertas es una forma de reducir el tiempo muerto. Cada minuto sin pasajero le cuesta gasolina, desgaste y dinero que no entra. Si tu plataforma le da un viaje cada veinte minutos y la otra cada quince, va a usar las dos para llenar los huecos. No es deslealtad: es aritmética de alguien que vive del volante.",
+        "en": "For drivers, keeping several apps open is a way to reduce idle time. Every minute without a passenger costs them fuel, wear and income that never arrives. If your platform gives them a trip every twenty minutes and the other one every fifteen, they will use both to fill the gaps. It is not disloyalty: it is the arithmetic of someone who makes a living behind the wheel."
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "También hay razones de confianza. Muchos conductores vivieron cambios de comisión, bloqueos sin explicación o pagos que tardaron semanas en otras plataformas, y aprendieron a no depender de una sola. Tenerte a ti y a otra app es su seguro. Entender eso cambia la conversación: no compites contra la otra app, compites por ser la que menos riesgo y más ingreso le da.",
+        "en": "There are also trust reasons. Many drivers lived through commission changes, unexplained blocks or payments that took weeks on other platforms, and learned not to depend on just one. Having you and another app is their insurance. Understanding that changes the conversation: you are not competing against the other app, you are competing to be the one that gives them the least risk and the most income."
+      }
+    },
+    {
+      "type": "list",
+      "style": "bullet",
+      "intro": {
+        "es": "Lo que el conductor compara entre una app y otra:",
+        "en": "What drivers compare between one app and another:"
+      },
+      "items": {
+        "es": [
+          "Cuánto tiempo pasa entre un viaje y el siguiente",
+          "Cuánto le queda limpio por viaje",
+          "Qué tan rápido y claro le llega el pago",
+          "Qué tan lejos está la recogida",
+          "Cómo lo tratan cuando hay un problema",
+          "Si las reglas cambian sin avisar"
+        ],
+        "en": [
+          "How long it takes between one trip and the next",
+          "How much they keep per trip after costs",
+          "How fast and clearly they get paid",
+          "How far away the pickup is",
+          "How they are treated when there is a problem",
+          "Whether the rules change without notice"
+        ]
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Pregúntales directamente qué los haría quedarse más tiempo contigo. Las respuestas suelen ser muy concretas: recogidas más cercanas, menos viajes cortos que no compensan, un pago que llegue el mismo día de la semana, alguien que conteste cuando un pasajero no paga. Ninguna de esas cosas exige exclusividad, y casi todas están dentro de lo que una operación regional puede mejorar en pocas semanas.",
+        "en": "Ask them directly what would make them stay longer with you. The answers are usually very concrete: closer pickups, fewer short trips that are not worth it, payment that arrives on the same day every week, someone who answers when a passenger does not pay. None of those things require exclusivity, and almost all of them are within what a regional operation can improve in a few weeks."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "lo-que-si-te-afecta",
+      "text": {
+        "es": "Lo que sí te afecta del multiapp",
+        "en": "What actually hurts you about multi-apping"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Que un conductor tenga otra app abierta no es en sí un problema. El problema aparece cuando eso se traduce en conductas que dañan tu servicio: acepta tu viaje, le sale uno mejor en la otra plataforma y cancela el tuyo; o tarda en aceptar porque está esperando a ver qué le ofrece la otra; o va de camino a tu pasajero con un pasajero ajeno todavía en el coche. Eso es lo que hay que medir y atender, no el hecho de que use varias apps.",
+        "en": "A driver having another app open is not a problem in itself. The problem appears when it turns into behavior that damages your service: they accept your trip, a better one shows up on the other platform and they cancel yours; or they take a long time to accept because they are waiting to see what the other one offers; or they head to your passenger with someone else's passenger still in the car. That is what you need to measure and address, not the fact that they use several apps."
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Separa los datos por conductor: tasa de cancelación después de aceptar, tiempo de aceptación y tiempo de llegada. Si un conductor cancela poco y llega a tiempo, que tenga otra app abierta no te cuesta nada. Si otro cancela uno de cada cinco viajes, ahí tienes una conversación pendiente, use una app o cinco.",
+        "en": "Break the data down by driver: cancellation rate after accepting, acceptance time and arrival time. If a driver rarely cancels and arrives on time, having another app open costs you nothing. If another cancels one in five trips, you have a conversation to have, whether they use one app or five."
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Ten cuidado también con leer cualquier rechazo como deslealtad. Un conductor que no acepta un viaje a veinte minutos de distancia puede estar haciendo lo correcto para su ingreso y para el pasajero, que esperaría demasiado. Si muchos conductores rechazan los mismos viajes, quizá el problema esté en cómo asignas o en tu radio de búsqueda, no en la otra app.",
+        "en": "Also be careful not to read every rejection as disloyalty. A driver who declines a trip twenty minutes away may be doing the right thing for their income and for the passenger, who would wait too long. If many drivers reject the same trips, the problem may lie in how you assign them or in your search radius, not in the other app."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "ganate-sus-mejores-horas",
+      "text": {
+        "es": "Gánate sus mejores horas",
+        "en": "Win their best hours"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "El conductor no reparte su tiempo por partes iguales entre las apps. Se concentra en la que le da más viajes en las horas que más le importan: la mañana temprano, la salida del trabajo, la noche del viernes. Si en esas franjas tu demanda es fuerte y constante, va a dejar tu app en primer plano, aunque tenga otras abiertas.",
+        "en": "Drivers do not split their time equally between apps. They focus on the one that gives them the most trips during the hours that matter most to them: early morning, the evening commute, Friday night. If your demand is strong and steady in those slots, they will keep your app in the foreground, even with others open."
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Eso significa que tu trabajo de crecimiento con pasajeros es, al mismo tiempo, trabajo de retención de conductores. Cada convenio con un hotel, cada empresa con viajes recurrentes y cada pasajero frecuente que programa sus viajes le da al conductor algo que la otra app no le asegura: viajes predecibles. Cuéntaselo. Un conductor que sabe que todos los lunes a las siete hay cuatro viajes de una empresa en su zona organiza su mañana alrededor de tu app.",
+        "en": "That means your passenger growth work is also driver retention work. Every agreement with a hotel, every company with recurring trips and every frequent passenger who schedules rides gives drivers something the other app does not guarantee: predictable trips. Tell them about it. A driver who knows that every Monday at seven there are four trips from a company in their area organizes their morning around your app."
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Otra palanca es la cercanía de las recogidas. Para el conductor, un viaje que empieza a tres minutos vale mucho más que uno que empieza a doce, aunque la tarifa sea parecida, porque los minutos de traslado sin pasajero no se cobran. Si tu forma de asignar viajes prioriza al conductor más cercano y tu flota está bien repartida por la ciudad, tus viajes van a resultar más atractivos sin que tengas que tocar la tarifa.",
+        "en": "Another lever is how close pickups are. For drivers, a trip that starts three minutes away is worth much more than one that starts twelve minutes away, even if the fare is similar, because the minutes driving without a passenger are not paid. If your assignment method prioritizes the nearest driver and your fleet is well spread across the city, your trips will be more attractive without touching the fare."
+      }
+    },
+    {
+      "type": "quote",
+      "text": {
+        "es": "Antes regañábamos a los que traían otra app. Ahora les enseñamos cuántos viajes programados tenemos para la mañana siguiente. Los que se quedan con nosotros en las horas buenas son los que ven que con nosotros no pierden el tiempo.",
+        "en": "We used to scold the ones who had another app. Now we show them how many scheduled trips we have for the next morning. The ones who stay with us during the good hours are the ones who see they do not waste time with us."
+      },
+      "attribution": {
+        "es": "Coordinadora de una flota de taxis en una ciudad de Sinaloa",
+        "en": "Coordinator of a taxi fleet in a city in Sinaloa"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Lleva la cuenta de cuántas horas pasa cada conductor conectado contigo en las franjas fuertes, y revísala cada mes. Si esas horas suben, vas por buen camino aunque el conductor siga teniendo otras apps abiertas.",
+        "en": "Keep track of how many hours each driver spends online with you during peak slots, and review it every month. If those hours go up, you are on the right track even if the driver still has other apps open."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "pagos-y-reglas",
+      "text": {
+        "es": "Pagos claros y reglas que no cambian",
+        "en": "Clear payments and rules that do not change"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Después del volumen de viajes, lo que más pesa en la decisión del conductor es la claridad del dinero. Que sepa cuánto ganó en cada viaje, qué se le descontó y cuándo le llega. Si para entender su liquidación tiene que llamar al coordinador, o si el pago llega un día distinto cada semana, la otra app empieza a verse más confiable aunque pague un poco menos.",
+        "en": "After trip volume, what weighs most in a driver's decision is clarity about money. That they know how much they earned on each trip, what was deducted and when they get paid. If they need to call the coordinator to understand their settlement, or if payment arrives on a different day every week, the other app starts to look more reliable even if it pays a little less."
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Lo mismo pasa con las reglas. Cambiar la comisión, la tarifa mínima o el criterio de asignación sin avisar con tiempo es la forma más rápida de mandar a un conductor a otra plataforma. Si tienes que cambiar algo, explícalo antes, di por qué y da fecha. La estabilidad es un argumento que pocas plataformas grandes pueden ofrecer y que una operación regional sí puede cumplir.",
+        "en": "The same goes for rules. Changing the commission, the minimum fare or the assignment criteria without advance notice is the fastest way to send a driver to another platform. If you need to change something, explain it beforehand, say why and give a date. Stability is an argument few large platforms can offer and that a regional operation can actually deliver."
+      }
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "text": {
+        "es": "Publica cada semana, en el mismo día, un resumen corto para tus conductores: viajes de la semana, horas con más demanda y cualquier cambio que venga. Es la forma más barata de ganar confianza.",
+        "en": "Publish a short weekly summary for your drivers on the same day each week: trips that week, peak hours and any upcoming change. It is the cheapest way to build trust."
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Cuida también el trato cuando algo sale mal. Un pasajero que se queja, un viaje que no se cobró o un accidente menor son momentos en los que el conductor compara a quién puede llamar y quién le contesta. La plataforma que responde rápido y escucha las dos versiones antes de decidir gana una lealtad que ningún bono consigue.",
+        "en": "Also take care of how you treat drivers when something goes wrong. A passenger complaint, an unpaid trip or a minor accident are moments when drivers compare who they can call and who answers. The platform that responds quickly and listens to both sides before deciding earns a loyalty no bonus can buy."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "cancelaciones-sin-castigos",
+      "text": {
+        "es": "Cancelaciones: reglas en vez de castigos",
+        "en": "Cancellations: rules instead of punishments"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Lo que sí necesitas es una regla clara sobre cancelar después de aceptar. No una amenaza genérica, sino un criterio que todos conozcan: cuántas cancelaciones son normales en una semana, qué pasa si se superan y qué cuenta como causa justificada, como un pasajero que no aparece o una emergencia. El conductor que cancela por un viaje mejor en otra app sabe perfectamente lo que está haciendo; la regla sólo hace visible que tiene un costo.",
+        "en": "What you do need is a clear rule about canceling after accepting. Not a generic threat, but a criterion everyone knows: how many cancellations are normal in a week, what happens if that number is exceeded and what counts as a justified reason, such as a no-show passenger or an emergency. A driver who cancels for a better trip on another app knows exactly what they are doing; the rule only makes it visible that it has a cost."
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Aplícala igual a todos y empieza por hablar antes de sancionar. Muchas veces el conductor que cancela mucho tiene un problema concreto: recogidas demasiado lejos, una zona que no conoce o viajes que no le cuadran con su horario. Resolver eso te devuelve un conductor confiable; castigarlo sin preguntar te deja con uno menos.",
+        "en": "Apply it equally to everyone and start by talking before sanctioning. Often the driver who cancels a lot has a specific problem: pickups too far away, an area they do not know or trips that do not fit their schedule. Fixing that gives you back a reliable driver; punishing them without asking leaves you with one fewer."
+      }
+    },
+    {
+      "type": "list",
+      "style": "number",
+      "intro": {
+        "es": "Una regla de cancelación justa incluye:",
+        "en": "A fair cancellation rule includes:"
+      },
+      "items": {
+        "es": [
+          "Un número de cancelaciones aceptable por semana",
+          "Causas que no cuentan, como un pasajero que no llega",
+          "Una conversación antes de cualquier sanción",
+          "Sanciones graduales y conocidas de antemano",
+          "La misma regla para todos los conductores",
+          "Una revisión periódica con datos"
+        ],
+        "en": [
+          "An acceptable number of cancellations per week",
+          "Reasons that do not count, like a no-show passenger",
+          "A conversation before any sanction",
+          "Gradual sanctions known in advance",
+          "The same rule for every driver",
+          "A periodic review with data"
+        ]
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Por último, recuerda que la regla también protege a los conductores cumplidos. Cuando otro cancela un viaje para tomar uno mejor fuera, el pasajero espera más y muchas veces termina cancelando también, y esa mala experiencia le quita viajes a toda la flota. Explicarlo así ayuda a que la regla se vea como una forma de cuidar el trabajo de todos y no como un control sobre la libertad de cada uno.",
+        "en": "Finally, remember that the rule also protects the drivers who play fair. When someone cancels a trip to take a better one elsewhere, the passenger waits longer and often ends up canceling too, and that bad experience takes trips away from the whole fleet. Explaining it this way helps the rule be seen as a way to protect everyone's work rather than as control over each driver's freedom."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "ser-la-primera-app",
+      "text": {
+        "es": "Ser la primera app, no la única",
+        "en": "Being the first app, not the only one"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "En las ciudades medianas, el conductor con varias apps es la norma y lo seguirá siendo. Pelear contra eso desgasta a tu equipo y aleja a buenos conductores. Lo que sí está en tus manos es que tu plataforma sea la primera que abren por la mañana y la última que cierran por la noche, porque ahí tienen viajes, cobran claro y las reglas no cambian de un día para otro.",
+        "en": "In mid-sized cities, drivers with several apps are the norm and will remain so. Fighting it wears out your team and drives away good drivers. What is in your hands is for your platform to be the first one they open in the morning and the last one they close at night, because that is where they get trips, get paid clearly and the rules do not change overnight."
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Esta semana, revisa la tasa de cancelación después de aceptar por conductor, identifica a los tres que más cancelan y habla con ellos para entender por qué. Después, comparte con toda la flota los viajes programados y las horas fuertes de la semana que viene. Esas dos acciones te dirán más sobre tu competencia por conductores que cualquier prohibición.",
+        "en": "This week, review the post-acceptance cancellation rate by driver, identify the three who cancel most and talk with them to understand why. Then share the scheduled trips and peak hours for the coming week with the whole fleet. Those two actions will tell you more about your competition for drivers than any ban."
+      }
+    }
+  ],
+  "cta": {
+    "heading": {
+      "es": "¿Listo para lanzar tu propia app de movilidad?",
+      "en": "Ready to launch your own mobility app?"
+    },
+    "body": {
+      "es": "Configura tu marca, tus tarifas y tus servicios en semanas, no en meses. Cabgo te entrega la plataforma; tú te quedas con la operación, los clientes y los ingresos.",
+      "en": "Set up your brand, pricing and services in weeks, not months. Cabgo ships the platform — you keep the operation, the customers and the revenue."
+    },
+    "buttonLabel": {
+      "es": "Comenzar con Cabgo",
+      "en": "Get started with Cabgo"
+    },
+    "buttonHref": "/empezar"
+  },
+  "seo": {
+    "metaTitle": {
+      "es": "Conductores en varias apps: cómo retenerlos | Cabgo",
+      "en": "Drivers on several apps: how to keep them | Cabgo"
+    },
+    "metaDescription": {
+      "es": "Prohibir otras apps casi nunca funciona. Qué sí te afecta del multiapp y cómo lograr que tus conductores elijan tus viajes en sus mejores horas.",
+      "en": "Banning other apps rarely works. What actually hurts you about multi-apping and how to make your drivers pick your trips during their best hours."
+    }
+  },
+  "author": {
+    "name": "Equipo Cabgo",
+    "role": {
+      "es": "Plataforma de movilidad",
+      "en": "Mobility platform"
+    }
+  }
+}
