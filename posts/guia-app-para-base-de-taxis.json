@@ -1,0 +1,252 @@
+{
+  "slug": "guia-app-para-base-de-taxis",
+  "category": "strategy",
+  "title": {
+    "es": "Cómo poner una app en tu base de taxis, paso a paso",
+    "en": "How to add an app to your taxi base, step by step"
+  },
+  "excerpt": {
+    "es": "Guía para una base o central que trabaja con radio, teléfono o WhatsApp: qué preparar, cómo empezar y qué medir.",
+    "en": "A guide for a taxi base or dispatch center that works by radio, phone or WhatsApp: what to prepare, how to start and what to measure."
+  },
+  "heroImage": "https://raw.githubusercontent.com/jonatanvazquez/cabgo-blog-content/main/images/guia-app-para-base-de-taxis.jpg",
+  "heroImageAlt": {
+    "es": "Ilustración isométrica de una base de taxis con un teléfono de escritorio, un celular con un mapa y dos taxis estacionados",
+    "en": "Isometric illustration of a taxi base with a desk phone, a smartphone showing a map and two parked taxis"
+  },
+  "heroImagePrompt": "Isometric scene: a small taxi dispatch booth with a classic desk telephone on its counter, a large smartphone standing beside it showing a simple city map with a route line, and two taxis parked in front of the booth. No readable text, no logos, no people.",
+  "publishedAt": "2026-12-22",
+  "readingMinutes": 2,
+  "keywords": {
+    "es": [
+      "app para base de taxis",
+      "app para central de taxis",
+      "cómo poner una app en mi base de taxis",
+      "digitalizar base de taxis",
+      "app de taxi para radio taxi",
+      "central de taxis WhatsApp"
+    ],
+    "en": [
+      "app for taxi base",
+      "taxi dispatch app",
+      "how to add an app to a taxi base",
+      "radio taxi app",
+      "taxi dispatch center app",
+      "taxi app step by step"
+    ]
+  },
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Respuesta corta: no apagues el teléfono. Empieza con pocos conductores y tus clientes de siempre, haz que la app y las llamadas convivan, y suma al resto cuando los viajes salgan bien. Lo difícil no es la app: es que conductores y clientes la usen.",
+        "en": "Short answer: do not switch off the phone. Start with a few drivers and your regular customers, let the app and the calls work side by side, and bring in everyone else once the trips are going well. The hard part is not the app: it is getting drivers and customers to use it."
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "CabGo hace apps para bases de taxi y es nuestro. Los pasos sirven con cualquier proveedor.",
+        "en": "CabGo makes apps for taxi bases, and it is ours. The steps work with any provider."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "apunta-como-trabajas",
+      "text": {
+        "es": "1. Apunta cómo trabajas hoy",
+        "en": "1. Write down how you work today"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Durante una semana, anota viajes por día, horas con más llamadas, viajes que no pudiste atender y zonas más pedidas. Sin estos números no sabrás si la app ayudó.",
+        "en": "For one week, note the trips per day, the hours with the most calls, the trips you could not cover and the areas people ask for most. Without these numbers you will not know whether the app helped."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "revisa-los-permisos",
+      "text": {
+        "es": "2. Revisa los permisos",
+        "en": "2. Check the permits"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Las reglas para pedir taxis por app cambian según el país, el estado y la ciudad. Pregunta en tu autoridad de transporte antes de firmar con nadie.",
+        "en": "The rules for requesting taxis through an app change by country, state and city. Ask your transport authority before you sign with anyone."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "decide-las-reglas",
+      "text": {
+        "es": "3. Decide las reglas",
+        "en": "3. Decide the rules"
+      }
+    },
+    {
+      "type": "list",
+      "style": "bullet",
+      "items": {
+        "es": [
+          "Tarifas: por kilómetro y minuto, por zona o fijas.",
+          "Reparto de viajes: al más cercano, por turno o a mano.",
+          "Cobro: efectivo, transferencia o tarjeta.",
+          "Conductores: cuota fija, comisión o nada."
+        ],
+        "en": [
+          "Fares: per kilometer and minute, by zone or fixed.",
+          "Trip assignment: to the nearest driver, by turn or by hand.",
+          "Payment: cash, bank transfer or card.",
+          "Drivers: a fixed fee, a commission or nothing."
+        ]
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "elige-la-app",
+      "text": {
+        "es": "4. Elige la app",
+        "en": "4. Choose the app"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Pide una demo y haz un viaje de principio a fin con tu propio teléfono. Compara el costo del primer año: en CabGo (https://www.cabgo.app/es/precios), con Android y hasta 300 viajes al mes con mapas estándar (50 con los de alta precisión de Google), son 604 USD, contando los 25 USD de la cuenta de Google Play (consultado el 22 de diciembre de 2026).",
+        "en": "Ask for a demo and take a trip from start to finish with your own phone. Compare the first-year cost: with CabGo (https://www.cabgo.app/es/precios), with Android and up to 300 trips a month on standard maps (50 on Google's high-precision maps), it is 604 USD, including the 25 USD for the Google Play account (checked on December 22, 2026)."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "grupo-pequeno",
+      "text": {
+        "es": "5. Empieza con un grupo pequeño",
+        "en": "5. Start with a small group"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Elige conductores que lleguen puntuales y manejen bien el teléfono. Siéntate con ellos y hagan varios viajes de prueba. Apunta cada duda: será la guía para los demás.",
+        "en": "Choose drivers who arrive on time and are comfortable with their phone. Sit down with them and do several test trips together. Write down every question: it will be the guide for everyone else."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "clientes-de-siempre",
+      "text": {
+        "es": "6. Pasa a tus clientes de siempre",
+        "en": "6. Move on to your regular customers"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Quien te llama cada semana es quien más gana con la app. Mándale el enlace al terminar una llamada y ofrécele ayuda para el primer viaje. Sigue atendiendo a quien prefiera llamar.",
+        "en": "The people who call you every week are the ones who gain most from the app. Send them the link at the end of a call and offer help with the first trip. Keep serving anyone who would rather call."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "llamadas-y-app-juntas",
+      "text": {
+        "es": "7. Junta las llamadas y la app",
+        "en": "7. Bring the calls and the app together"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Registra también los viajes por teléfono en el mismo panel. Así todos los conductores ven la misma cola y no se cruzan dos servicios.",
+        "en": "Log the phone trips in the same dashboard too. That way all the drivers see the same queue and two services do not collide."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "mide-cada-semana",
+      "text": {
+        "es": "8. Mide cada semana",
+        "en": "8. Measure every week"
+      }
+    },
+    {
+      "type": "list",
+      "style": "bullet",
+      "items": {
+        "es": [
+          "Viajes pedidos y completados: saber si atiendes la demanda.",
+          "Viajes sin conductor: ver en qué horas o zonas faltan autos.",
+          "Parte de los viajes que entra por la app: saber si tus clientes la usan.",
+          "Clientes que repiten: saber si vuelven."
+        ],
+        "en": [
+          "Trips requested and completed: know whether you are meeting demand.",
+          "Trips without a driver: see which hours or areas are short of cars.",
+          "Share of trips that come in through the app: know whether your customers use it.",
+          "Repeat customers: know whether they come back."
+        ]
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "cuando-no-hace-falta",
+      "text": {
+        "es": "Cuándo no hace falta una app",
+        "en": "When you do not need an app"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Si atiendes pocos viajes al día y ninguno se te escapa, el teléfono te basta. Vuelve a pensarlo cuando empieces a perder llamadas.",
+        "en": "If you handle a few trips a day and never miss one, the phone is enough. Think about it again when you start losing calls."
+      }
+    }
+  ],
+  "cta": {
+    "heading": {
+      "es": "Prueba un viaje de principio a fin",
+      "en": "Try a trip from start to finish"
+    },
+    "body": {
+      "es": "Crea la demo de tu app en CabGo y haz un viaje de prueba con tu propio teléfono.",
+      "en": "Create the demo of your app in CabGo and take a test trip with your own phone."
+    },
+    "buttonLabel": {
+      "es": "Comenzar con CabGo",
+      "en": "Get started with CabGo"
+    },
+    "buttonHref": "/empezar"
+  },
+  "seo": {
+    "metaTitle": {
+      "es": "Cómo poner una app en tu base de taxis, paso a paso | CabGo",
+      "en": "How to add an app to your taxi base, step by step | CabGo"
+    },
+    "metaDescription": {
+      "es": "Guía para una base o central que trabaja con radio, teléfono o WhatsApp: qué preparar, cómo empezar y qué medir.",
+      "en": "A guide for a taxi base or dispatch center that works by radio, phone or WhatsApp: what to prepare, how to start and what to measure."
+    }
+  },
+  "author": {
+    "name": "Equipo CabGo",
+    "role": {
+      "es": "Plataforma de movilidad",
+      "en": "Mobility platform"
+    }
+  }
+}
