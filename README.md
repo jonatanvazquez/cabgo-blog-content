@@ -86,7 +86,8 @@ Follow this skeleton unless the piece demands a different shape:
    in paragraph 2. No clichés, no rhetorical questions.
 2. **5-7 H2 sections**: each with 1-3 substantive paragraphs and optionally
    a bullet list (max 7 items). Max one `callout` across the whole post.
-3. **One `quote`** with attribution — real or stylized operator voice.
+3. **No invented quotes.** Never write a `quote` attributed to a customer or operator unless there is a real person with
+   written permission (Legal u8564, 2026-12-22). Without that, leave the block out.
 4. **Closing section** (2 paragraphs) tying thesis to behavior change.
 5. **CTA** — let the Next.js layout render it from `post.cta`.
 
