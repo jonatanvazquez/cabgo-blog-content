@@ -2,14 +2,14 @@
   "slug": "por-que-lanzar-con-plataforma",
   "category": "strategy",
   "title": {
-    "es": "Por qué lanzar tu app de taxis con una plataforma en vez de desarrollarla desde cero",
-    "en": "Why launch your taxi app on a platform instead of building it from scratch",
-    "pt": "Por que lançar seu app de táxi com uma plataforma em vez de desenvolvê-lo do zero"
+    "es": "App de taxi: ¿marca blanca o desarrollo a medida?",
+    "en": "Taxi app: white label or custom development?",
+    "pt": "App de táxi: marca branca ou desenvolvimento sob medida?"
   },
   "excerpt": {
-    "es": "Construir desde cero dejó de ser un proyecto ambicioso — hoy es un proyecto que retrasa tu negocio. La diferenciación ganadora ya no vive en el código, vive en la operación.",
-    "en": "Building from scratch stopped being ambitious — today it just delays your business. Winning differentiation no longer lives in code, it lives in operations.",
-    "pt": "Construir do zero deixou de ser um projeto ambicioso — hoje é um projeto que atrasa seu negócio. A diferenciação vencedora não vive mais no código, vive na operação."
+    "es": "Qué cambia en costo, tiempo, propiedad del código y mantenimiento. Y en qué casos conviene cada opción.",
+    "en": "What changes in cost, time, code ownership and maintenance. And when each option makes sense.",
+    "pt": "O que muda em custo, tempo, propriedade do código e manutenção. E em quais casos convém cada opção."
   },
   "heroImage": "https://raw.githubusercontent.com/jonatanvazquez/cabgo-blog-content/main/images/por-que-lanzar-con-plataforma.jpg",
   "heroImageAlt": {
@@ -18,7 +18,7 @@
     "pt": "Ilustração isométrica de uma plataforma de mobilidade com dashboards e mapas sobre um fundo índigo"
   },
   "publishedAt": "2026-04-17",
-  "readingMinutes": 9,
+  "readingMinutes": 3,
   "keywords": {
     "es": [
       "plataforma app taxi",
@@ -45,284 +45,450 @@
       "desenvolvimento de app de mobilidade"
     ]
   },
-  "author": {
-    "name": "Equipo Cabgo",
-    "role": {
-      "es": "Plataforma de movilidad",
-      "en": "Mobility platform",
-      "pt": "Plataforma de mobilidade"
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "**Respuesta corta:** la marca blanca conviene si tu forma de trabajar se parece a la de otras empresas de taxi o reparto y quieres empezar con poco dinero. El desarrollo a medida conviene si tu negocio necesita algo que ninguna plataforma hace y puedes pagar un equipo durante años.",
+        "en": "**Short answer:** white label makes sense if the way you work is similar to other taxi or delivery companies and you want to start with little money. Custom development makes sense if your business needs something no platform does and you can pay a team for years.",
+        "pt": "**Resposta curta:** a marca branca convém se a sua forma de trabalhar se parece com a de outras empresas de táxi ou entregas e você quer começar com pouco dinheiro. O desenvolvimento sob medida convém se o seu negócio precisa de algo que nenhuma plataforma faz e você pode pagar uma equipe durante anos."
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "CabGo es una plataforma de marca blanca y es nuestra. Tenlo en cuenta al leer.",
+        "en": "CabGo is a white-label platform, and it is ours. Keep that in mind as you read.",
+        "pt": "A CabGo é uma plataforma de marca branca e é nossa. Leve isso em conta ao ler."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "que-es-cada-una",
+      "text": {
+        "es": "Qué es cada una",
+        "en": "What each one is",
+        "pt": "O que é cada uma"
+      }
+    },
+    {
+      "type": "list",
+      "style": "bullet",
+      "items": {
+        "es": [
+          "**Marca blanca:** una plataforma ya hecha que se publica con tu nombre, tu logo y tus tarifas. Pagas por usarla.",
+          "**Desarrollo a medida:** un equipo programa la app para ti. Pagas el proyecto y después su mantenimiento."
+        ],
+        "en": [
+          "**White label:** a ready-made platform published with your name, your logo and your rates. You pay to use it.",
+          "**Custom development:** a team programs the app for you. You pay for the project and then for its maintenance."
+        ],
+        "pt": [
+          "**Marca branca:** uma plataforma já pronta que é publicada com o seu nome, o seu logo e as suas tarifas. Você paga para usá-la.",
+          "**Desenvolvimento sob medida:** uma equipe programa o app para você. Você paga o projeto e depois a manutenção dele."
+        ]
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "comparacion",
+      "text": {
+        "es": "Comparación",
+        "en": "Comparison",
+        "pt": "Comparação"
+      }
+    },
+    {
+      "type": "table",
+      "headers": {
+        "es": [
+          "",
+          "Marca blanca",
+          "A medida"
+        ],
+        "en": [
+          "",
+          "White label",
+          "Custom"
+        ],
+        "pt": [
+          "",
+          "Marca branca",
+          "Sob medida"
+        ]
+      },
+      "rows": {
+        "es": [
+          [
+            "Pago inicial",
+            "De [399 USD en CabGo](https://www.cabgo.app/es/precios) a [4.500 o más en Onde](https://onde.app/pricing)",
+            "Según [Purrweb](https://www.purrweb.com/blog/taxi-app-development-cost/), menos para una app sencilla, de 80.000 a 120.000 USD en un nivel intermedio y más de 300.000 a 500.000 USD para una tipo Uber completa; desde 150.000 según [Onde](https://onde.app/blog/uber-like-app-development-in-2026)"
+          ],
+          [
+            "Pago mensual",
+            "Sí, fijo, por vehículo o por viaje",
+            "Servidores, arreglos y cambios"
+          ],
+          [
+            "Código",
+            "Normalmente no es tuyo",
+            "Tuyo, si el contrato lo dice"
+          ],
+          [
+            "Cambios propios",
+            "Sólo los que la plataforma permite",
+            "Los que pagues"
+          ],
+          [
+            "Mantenerla al día con Android y iPhone",
+            "Lo hace el proveedor",
+            "Lo pagas tú"
+          ],
+          [
+            "Riesgo principal",
+            "Depender del proveedor",
+            "Que se acabe el dinero antes de terminar"
+          ]
+        ],
+        "en": [
+          [
+            "Upfront payment",
+            "From [399 USD at CabGo](https://www.cabgo.app/en/pricing) to [4,500 or more at Onde](https://onde.app/pricing)",
+            "According to [Purrweb](https://www.purrweb.com/blog/taxi-app-development-cost/), less for a simple app, from 80,000 to 120,000 USD at a mid level and more than 300,000 to 500,000 USD for a full Uber-like app; from 150,000 according to [Onde](https://onde.app/blog/uber-like-app-development-in-2026)"
+          ],
+          [
+            "Monthly payment",
+            "Yes, fixed, per vehicle or per trip",
+            "Servers, fixes and changes"
+          ],
+          [
+            "Code",
+            "Usually not yours",
+            "Yours, if the contract says so"
+          ],
+          [
+            "Your own changes",
+            "Only those the platform allows",
+            "Those you pay for"
+          ],
+          [
+            "Keeping it up to date with Android and iPhone",
+            "The provider does it",
+            "You pay for it"
+          ],
+          [
+            "Main risk",
+            "Depending on the provider",
+            "Running out of money before finishing"
+          ]
+        ],
+        "pt": [
+          [
+            "Pagamento inicial",
+            "De [399 USD na CabGo](https://www.cabgo.app/pt/precos) a [4.500 ou mais na Onde](https://onde.app/pricing)",
+            "Segundo a [Purrweb](https://www.purrweb.com/blog/taxi-app-development-cost/), menos para um app simples, de 80.000 a 120.000 USD em um nível intermediário e mais de 300.000 a 500.000 USD para um app completo tipo Uber; a partir de 150.000 segundo a [Onde](https://onde.app/blog/uber-like-app-development-in-2026)"
+          ],
+          [
+            "Pagamento mensal",
+            "Sim, fixo, por veículo ou por corrida",
+            "Servidores, correções e mudanças"
+          ],
+          [
+            "Código",
+            "Normalmente não é seu",
+            "Seu, se o contrato disser"
+          ],
+          [
+            "Mudanças próprias",
+            "Só as que a plataforma permite",
+            "As que você pagar"
+          ],
+          [
+            "Mantê-lo em dia com Android e iPhone",
+            "O fornecedor faz",
+            "Você paga"
+          ],
+          [
+            "Risco principal",
+            "Depender do fornecedor",
+            "Que o dinheiro acabe antes de terminar"
+          ]
+        ]
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Las cifras a medida son estimaciones de empresas que venden desarrollo o marca blanca. Precios consultados el 22 de diciembre de 2026.",
+        "en": "The custom figures are estimates from companies that sell development or white label. Prices checked on December 22, 2026.",
+        "pt": "Os valores sob medida são estimativas de empresas que vendem desenvolvimento ou marca branca. Preços consultados em 22 de dezembro de 2026."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "lo-que-cuesta-cabgo-cada-mes",
+      "text": {
+        "es": "Lo que cuesta CabGo cada mes",
+        "en": "What CabGo costs each month",
+        "pt": "O que a CabGo custa por mês"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "**Los viajes incluidos en CabGo dependen del mapa que uses:**",
+        "en": "**The trips included in CabGo depend on the map you use:**",
+        "pt": "**As corridas incluídas na CabGo dependem do mapa que você usa:**"
+      }
+    },
+    {
+      "type": "table",
+      "headers": {
+        "es": [
+          "Plan",
+          "Al mes",
+          "Mapas estándar o tu propia llave de Google",
+          "Mapas de alta precisión de Google, con nuestra cuota"
+        ],
+        "en": [
+          "Plan",
+          "Per month",
+          "Standard maps or your own Google key",
+          "Google high-precision maps, with our quota"
+        ],
+        "pt": [
+          "Plano",
+          "Por mês",
+          "Mapas padrão ou a sua própria chave do Google",
+          "Mapas de alta precisão do Google, com a nossa cota"
+        ]
+      },
+      "rows": {
+        "es": [
+          [
+            "Básico",
+            "15 USD",
+            "300 viajes; extra a 0,05 USD",
+            "50 viajes; extra a 0,30 USD"
+          ],
+          [
+            "Profesional",
+            "30 USD",
+            "1.000 viajes; extra a 0,03 USD",
+            "166 viajes; extra a 0,18 USD"
+          ],
+          [
+            "Empresarial",
+            "70 USD",
+            "3.500 viajes; extra a 0,02 USD",
+            "583 viajes; extra a 0,12 USD"
+          ]
+        ],
+        "en": [
+          [
+            "Basic",
+            "15 USD",
+            "300 trips; extra at 0.05 USD",
+            "50 trips; extra at 0.30 USD"
+          ],
+          [
+            "Professional",
+            "30 USD",
+            "1,000 trips; extra at 0.03 USD",
+            "166 trips; extra at 0.18 USD"
+          ],
+          [
+            "Enterprise",
+            "70 USD",
+            "3,500 trips; extra at 0.02 USD",
+            "583 trips; extra at 0.12 USD"
+          ]
+        ],
+        "pt": [
+          [
+            "Básico",
+            "15 USD",
+            "300 corridas; extra a 0,05 USD",
+            "50 corridas; extra a 0,30 USD"
+          ],
+          [
+            "Profissional",
+            "30 USD",
+            "1.000 corridas; extra a 0,03 USD",
+            "166 corridas; extra a 0,18 USD"
+          ],
+          [
+            "Empresarial",
+            "70 USD",
+            "3.500 corridas; extra a 0,02 USD",
+            "583 corridas; extra a 0,12 USD"
+          ]
+        ]
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Cuenta como viaje cada servicio completado, también una entrega.",
+        "en": "Every completed service counts as a trip, including a delivery.",
+        "pt": "Conta como corrida cada serviço concluído, também uma entrega."
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "En México, el plan de app, la primera cuota y las mensualidades tienen precio fijo en pesos. [Precios de CabGo](https://www.cabgo.app/es/precios), consultados el 22 de diciembre de 2026.",
+        "en": "In Mexico, the app plan, the first installment and the monthly fees have a fixed price in pesos. [CabGo prices](https://www.cabgo.app/en/pricing), checked on December 22, 2026.",
+        "pt": "No México, o plano do app, a primeira parcela e as mensalidades têm preço fixo em pesos. [Preços da CabGo](https://www.cabgo.app/pt/precos), consultados em 22 de dezembro de 2026."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "que-te-llevas-de-cabgo-y-que-no",
+      "text": {
+        "es": "Qué te llevas de CabGo, y qué no",
+        "en": "What you take with you from CabGo, and what you don't",
+        "pt": "O que você leva da CabGo, e o que não"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Hoy ningún plan que puedas contratar incluye el código de la app. **El servidor y el panel no se entregan en ningún plan.** Si necesitas ser dueño de todo el sistema, la marca blanca de CabGo no es para ti.",
+        "en": "Today, no plan you can sign up for includes the app's code. **The server and the dashboard are not handed over in any plan.** If you need to own the whole system, CabGo's white label is not for you.",
+        "pt": "Hoje nenhum plano que você possa contratar inclui o código do app. **O servidor e o painel não são entregues em nenhum plano.** Se você precisa ser dono de todo o sistema, a marca branca da CabGo não é para você."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "elige-marca-blanca-si",
+      "text": {
+        "es": "Elige marca blanca si",
+        "en": "Choose white label if",
+        "pt": "Escolha marca branca se"
+      }
+    },
+    {
+      "type": "list",
+      "style": "bullet",
+      "items": {
+        "es": [
+          "Tienes vehículos o repartidores y quieres probar la app antes de invertir más.",
+          "Te sirven las funciones habituales: pedir, asignar, cobrar y ver en el mapa.",
+          "No tienes equipo técnico."
+        ],
+        "en": [
+          "You have vehicles or couriers and want to try the app before investing more.",
+          "The usual features work for you: request, assign, charge and see on the map.",
+          "You don't have a technical team."
+        ],
+        "pt": [
+          "Você tem veículos ou entregadores e quer testar o app antes de investir mais.",
+          "As funções habituais servem para você: pedir, atribuir, cobrar e ver no mapa.",
+          "Você não tem equipe técnica."
+        ]
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "elige-desarrollo-a-medida-si",
+      "text": {
+        "es": "Elige desarrollo a medida si",
+        "en": "Choose custom development if",
+        "pt": "Escolha desenvolvimento sob medida se"
+      }
+    },
+    {
+      "type": "list",
+      "style": "bullet",
+      "items": {
+        "es": [
+          "Tu servicio funciona de una manera que ninguna plataforma cubre, y lo comprobaste con una demo.",
+          "Necesitas ser dueño de todo el código por contrato o por ley.",
+          "Tienes presupuesto para mantenerla, no sólo para construirla."
+        ],
+        "en": [
+          "Your service works in a way no platform covers, and you confirmed it with a demo.",
+          "You need to own all the code by contract or by law.",
+          "You have a budget to maintain it, not just to build it."
+        ],
+        "pt": [
+          "O seu serviço funciona de uma maneira que nenhuma plataforma cobre, e você comprovou isso com uma demo.",
+          "Você precisa ser dono de todo o código por contrato ou por lei.",
+          "Você tem orçamento para mantê-lo, não só para construí-lo."
+        ]
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "antes-de-decidir",
+      "text": {
+        "es": "Antes de decidir",
+        "en": "Before you decide",
+        "pt": "Antes de decidir"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Escribe las tres cosas que tu app tiene que hacer sin falta. Pide una demo y pruébalas. Si una no sale, pregunta por escrito cuándo estará y cuánto cuesta.",
+        "en": "Write down the three things your app must do without fail. Ask for a demo and try them. If one doesn't work, ask in writing when it will be ready and how much it costs.",
+        "pt": "Escreva as três coisas que o seu app tem que fazer sem falta. Peça uma demo e teste-as. Se uma não funcionar, pergunte por escrito quando estará pronta e quanto custa."
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Precios consultados el 22 de diciembre de 2026. Los repasamos cada 30 días. Si trabajas en uno de estos proveedores y ves un error, escríbenos: lo corregimos en 2 días hábiles.",
+        "en": "Prices checked on December 22, 2026. We review them every 30 days. If you work at one of these providers and see an error, write to us: we correct it within 2 business days.",
+        "pt": "Preços consultados em 22 de dezembro de 2026. Nós os revisamos a cada 30 dias. Se você trabalha em um desses fornecedores e vê um erro, escreva para nós: corrigimos em 2 dias úteis."
+      }
     }
-  },
+  ],
   "cta": {
     "heading": {
-      "es": "¿Listo para lanzar tu propia app de movilidad?",
-      "en": "Ready to launch your own mobility app?",
-      "pt": "Pronto para lançar seu próprio app de mobilidade?"
+      "es": "Prueba un viaje de principio a fin",
+      "en": "Try a trip from start to finish",
+      "pt": "Teste uma corrida do início ao fim"
     },
     "body": {
-      "es": "Con Cabgo tienes una app con tu marca para pasajeros y conductores, y un panel donde defines tus tarifas y tus servicios. Cabgo te entrega la plataforma, tú te quedas con la operación y la marca.",
-      "en": "With Cabgo, you get an app with your brand for passengers and drivers, and a dashboard where you set your rates and services. Cabgo ships the platform — you keep the operation and the brand.",
-      "pt": "Com a Cabgo, você tem um app com a sua marca para passageiros e motoristas, e um painel onde define suas tarifas e seus serviços. O Cabgo entrega a plataforma, você fica com a operação e a marca."
+      "es": "Crea la demo de tu app en CabGo y haz un viaje de prueba con tu propio teléfono.",
+      "en": "Create the demo of your app in CabGo and take a test trip with your own phone.",
+      "pt": "Crie a demo do seu app na CabGo e faça uma corrida de teste com o seu próprio celular."
     },
     "buttonLabel": {
-      "es": "Empezar ahora",
-      "en": "Get started",
-      "pt": "Começar agora"
+      "es": "Comenzar con CabGo",
+      "en": "Get started with CabGo",
+      "pt": "Começar com a CabGo"
     },
     "buttonHref": "/empezar"
   },
   "seo": {
     "metaTitle": {
-      "es": "Construir o usar plataforma para tu app de taxis — análisis real | Cabgo",
-      "en": "Build vs platform for your taxi app — a real analysis | Cabgo",
-      "pt": "Construir ou usar plataforma para seu app de táxi — análise real | Cabgo"
+      "es": "App de taxi: ¿marca blanca o desarrollo a medida?",
+      "en": "Taxi app: white label or custom development?",
+      "pt": "App de táxi: marca branca ou desenvolvimento sob medida?"
     },
     "metaDescription": {
-      "es": "Lo que realmente cuesta construir una app de ride-hailing desde cero en 2026 y por qué la diferenciación ya no vive en el código. Equipo, mantenimiento y decisiones.",
-      "en": "What it really costs to build a ride-hailing app from scratch in 2026 and why differentiation no longer lives in code. Team, maintenance and decisions.",
-      "pt": "O que realmente custa construir um app de ride-hailing do zero em 2026 e por que a diferenciação não vive mais no código. Equipe, manutenção e decisões."
+      "es": "Qué cambia en costo, tiempo, propiedad del código y mantenimiento. Y en qué casos conviene cada opción.",
+      "en": "What changes in cost, time, code ownership and maintenance. And when each option makes sense.",
+      "pt": "O que muda em custo, tempo, propriedade do código e manutenção. E em quais casos convém cada opção."
     }
   },
-  "blocks": [
-    {
-      "type": "paragraph",
-      "text": {
-        "es": "La pregunta llega con cualquier proyecto de movilidad en 2026: ¿construimos nuestra propia app o partimos de una plataforma? La respuesta honesta rara vez es la romántica. Este artículo desarma el cálculo real — tiempo, dinero y, sobre todo, dónde vive tu ventaja competitiva.",
-        "en": "The question comes with every mobility project in 2026: do we build our own app or start from a platform? The honest answer is rarely the romantic one. This article unpacks the real math — time, money, and above all, where your competitive advantage actually lives.",
-        "pt": "A pergunta aparece em qualquer projeto de mobilidade em 2026: construímos nosso próprio app ou partimos de uma plataforma? A resposta honesta raramente é a romântica. Este artigo desmonta a conta real — tempo, dinheiro e, acima de tudo, onde vive a sua vantagem competitiva."
-      }
-    },
-    {
-      "type": "paragraph",
-      "text": {
-        "es": "Durante la última década, construir una app de taxis desde cero pasó de ser un proyecto ambicioso a uno temerario. No porque la tecnología sea más difícil — es más accesible que nunca — sino porque la ventana de diferenciación se desplazó. Ganar en este mercado dejó de depender de quién tiene la app más pulida y pasó a depender de quién sabe operar mejor en una ciudad concreta.",
-        "en": "Over the last decade, building a taxi app from scratch went from being ambitious to being reckless. Not because the tech got harder — it has never been more accessible — but because the window of differentiation moved. Winning in this market stopped being about who has the slickest app and became about who knows how to operate better in a specific city.",
-        "pt": "Ao longo da última década, construir um app de táxi do zero passou de projeto ambicioso a projeto temerário. Não porque a tecnologia ficou mais difícil — está mais acessível do que nunca — mas porque a janela de diferenciação se deslocou. Vencer nesse mercado deixou de depender de quem tem o app mais polido e passou a depender de quem sabe operar melhor em uma cidade específica."
-      }
-    },
-    {
-      "type": "heading",
-      "level": 2,
-      "id": "costo-real",
-      "text": {
-        "es": "Lo que realmente cuesta construir desde cero",
-        "en": "What it really costs to build from scratch",
-        "pt": "O que realmente custa construir do zero"
-      }
-    },
-    {
-      "type": "paragraph",
-      "text": {
-        "es": "Un equipo mínimo viable para lanzar una app de ride-hailing tiene cinco roles obligatorios: backend, móvil iOS, móvil Android, dashboard web y DevOps. Son cinco sueldos que pagar cada mes, desde el primer día y hasta mucho después de tener una v1 que no se caiga.",
-        "en": "A minimum viable team to launch a ride-hailing app needs five mandatory roles: backend, iOS mobile, Android mobile, web dashboard and DevOps. That's five salaries to pay every month, from day one until long after you have a v1 that doesn't collapse.",
-        "pt": "Uma equipe mínima viável para lançar um app de ride-hailing tem cinco papéis obrigatórios: backend, mobile iOS, mobile Android, dashboard web e DevOps. São cinco salários para pagar todo mês, desde o primeiro dia e até muito depois de ter uma v1 que não caia."
-      }
-    },
-    {
-      "type": "paragraph",
-      "text": {
-        "es": "A ese monto se suma infraestructura (Google Maps, Firebase, AWS), assets de marca, licencias y el costo de oportunidad — cada día sin producto en la calle es un día sin validar mercado. Mientras construyes, los competidores no están esperando.",
-        "en": "On top of that: infrastructure (Google Maps, Firebase, AWS), brand assets, licenses, and opportunity cost — every day without a product on the street is a day without market validation. Competitors don't wait while you build.",
-        "pt": "A esse valor somam-se infraestrutura (Google Maps, Firebase, AWS), assets de marca, licenças e o custo de oportunidade — cada dia sem produto na rua é um dia sem validar mercado. Enquanto você constrói, os concorrentes não estão esperando."
-      }
-    },
-    {
-      "type": "heading",
-      "level": 2,
-      "id": "anatomia-stack",
-      "text": {
-        "es": "Anatomía de un stack de ride-hailing",
-        "en": "Anatomy of a ride-hailing stack",
-        "pt": "Anatomia de um stack de ride-hailing"
-      }
-    },
-    {
-      "type": "paragraph",
-      "text": {
-        "es": "Lo que la gente ve como \"una app\" son en realidad siete productos: app de cliente, app de conductor, app de repartidor, panel de administración, portal B2B, backend de trips y despacho, y backend de pagos. Cada uno con sus actualizaciones de sistema operativo, cambios de API de mapas, cumplimiento regulatorio. Mantener el stack al día es trabajo de tiempo completo — independientemente de si estás creciendo o no.",
-        "en": "What people see as \"one app\" is actually seven products: rider app, driver app, courier app, admin dashboard, B2B portal, trip-and-dispatch backend, and payments backend. Each with its own OS updates, maps API changes, regulatory compliance. Keeping the stack current is full-time work — regardless of whether you're growing or not.",
-        "pt": "O que as pessoas veem como \"um app\" são, na verdade, sete produtos: app do passageiro, app do motorista, app do entregador, painel de administração, portal B2B, backend de corridas e despacho, e backend de pagamentos. Cada um com suas atualizações de sistema operacional, mudanças de API de mapas, conformidade regulatória. Manter o stack em dia é trabalho de tempo integral — independentemente de você estar crescendo ou não."
-      }
-    },
-    {
-      "type": "list",
-      "style": "bullet",
-      "intro": {
-        "es": "Componentes que toda operación necesita construir o adoptar:",
-        "en": "Components every operation needs to build or adopt:",
-        "pt": "Componentes que toda operação precisa construir ou adotar:"
-      },
-      "items": {
-        "es": [
-          "Matching de trips y algoritmo de dispatch por zona",
-          "Tracking en tiempo real con resolución sub-segundo",
-          "Procesamiento de pagos y gestión de comisiones",
-          "Compliance de documentos del conductor",
-          "Sistema de tarifas por zona, hora y tipo de servicio",
-          "Firebase Cloud Messaging y notificaciones push iOS/Android",
-          "Sistema de soporte multicanal con SLAs medibles"
-        ],
-        "en": [
-          "Trip matching and per-zone dispatch algorithm",
-          "Real-time tracking with sub-second resolution",
-          "Payment processing and commission management",
-          "Driver document compliance",
-          "Fare system by zone, hour and service type",
-          "Firebase Cloud Messaging and iOS/Android push notifications",
-          "Multichannel support system with measurable SLAs"
-        ],
-        "pt": [
-          "Matching de corridas e algoritmo de dispatch por zona",
-          "Tracking em tempo real com resolução sub-segundo",
-          "Processamento de pagamentos e gestão de comissões",
-          "Compliance de documentos do motorista",
-          "Sistema de tarifas por zona, horário e tipo de serviço",
-          "Firebase Cloud Messaging e notificações push iOS/Android",
-          "Sistema de suporte multicanal com SLAs mensuráveis"
-        ]
-      }
-    },
-    {
-      "type": "heading",
-      "level": 2,
-      "id": "mantenimiento",
-      "text": {
-        "es": "El impuesto silencioso: mantenimiento",
-        "en": "The silent tax: maintenance",
-        "pt": "O imposto silencioso: manutenção"
-      }
-    },
-    {
-      "type": "paragraph",
-      "text": {
-        "es": "La parte que los presupuestos iniciales omiten es el mantenimiento. Apple y Google cambian reglas cada año — requerimientos de privacidad, APIs obsoletas, nuevos formatos de distribución. Flutter, React Native o nativo: cualquier stack obliga a actualizaciones forzadas. Una app que no se actualiza en nueve meses empieza a ser rechazada en la tienda.",
-        "en": "The part that initial budgets leave out is maintenance. Apple and Google change rules every year — privacy requirements, deprecated APIs, new distribution formats. Flutter, React Native or native: every stack forces updates. An app that hasn't shipped in nine months starts getting rejected at the store.",
-        "pt": "A parte que os orçamentos iniciais deixam de fora é a manutenção. Apple e Google mudam as regras todo ano — requisitos de privacidade, APIs obsoletas, novos formatos de distribuição. Flutter, React Native ou nativo: qualquer stack obriga a atualizações forçadas. Um app que não é atualizado em nove meses começa a ser rejeitado na loja."
-      }
-    },
-    {
-      "type": "paragraph",
-      "text": {
-        "es": "A esto se suma la deuda de features. Mientras tu equipo arregla bugs, Didi o inDrive lanzan una función nueva. Alcanzar paridad se vuelve un trabajo en sí mismo.",
-        "en": "On top of that, feature debt. While your team fixes bugs, Didi or inDrive ships a new feature. Reaching parity becomes a job in itself.",
-        "pt": "A isso soma-se a dívida de features. Enquanto sua equipe corrige bugs, a DiDi ou a inDrive lançam uma função nova. Alcançar a paridade vira um trabalho em si."
-      }
-    },
-    {
-      "type": "heading",
-      "level": 2,
-      "id": "ventaja-real",
-      "text": {
-        "es": "Dónde nace realmente tu ventaja competitiva",
-        "en": "Where your competitive advantage actually comes from",
-        "pt": "De onde realmente nasce a sua vantagem competitiva"
-      }
-    },
-    {
-      "type": "paragraph",
-      "text": {
-        "es": "Este es el punto que cuesta aceptar. Si tu plan de diferenciación es \"nuestra app se ve mejor\" o \"nuestra UX es más moderna\", estás apuntando a la capa equivocada. En una industria donde todos usan variantes del mismo patrón de UI, la diferencia ya no está ahí. El cliente promedio abre la app, pide el trip, paga y cierra. No distingue entre una app y otra.",
-        "en": "This is the hard part to accept. If your differentiation plan is \"our app looks better\" or \"our UX is more modern,\" you're aiming at the wrong layer. In an industry where everyone uses variants of the same UI pattern, the difference is no longer there. The average customer opens the app, books the trip, pays and closes. They can't tell one app from another.",
-        "pt": "Este é o ponto difícil de aceitar. Se o seu plano de diferenciação é \"nosso app é mais bonito\" ou \"nossa UX é mais moderna\", você está mirando na camada errada. Em um setor onde todos usam variantes do mesmo padrão de UI, a diferença não está mais aí. O cliente médio abre o app, pede a corrida, paga e fecha. Não distingue um app do outro."
-      }
-    },
-    {
-      "type": "paragraph",
-      "text": {
-        "es": "Tu ventaja real nace en: las relaciones con los conductores, la cobertura en cada zona, la velocidad con que resuelves una queja, los acuerdos corporativos que firmaste, el pricing que es único de tu ciudad. Nada de eso se construye en código — se construye en operación. Y si el código se come tu tiempo, la operación queda huérfana.",
-        "en": "Your real advantage comes from: relationships with drivers, real coverage in each zone, how fast you resolve a complaint, the corporate accounts you signed, pricing that's unique to your city. None of that gets built in code — it gets built in operations. And if code eats your time, operations stay orphaned.",
-        "pt": "A sua vantagem real nasce em: os relacionamentos com os motoristas, a cobertura em cada zona, a velocidade com que você resolve uma reclamação, os acordos corporativos que você fechou, o pricing que é único da sua cidade. Nada disso se constrói em código — se constrói na operação. E se o código consome o seu tempo, a operação fica órfã."
-      }
-    },
-    {
-      "type": "heading",
-      "level": 2,
-      "id": "que-buscar",
-      "text": {
-        "es": "Qué buscar en una plataforma",
-        "en": "What to look for in a platform",
-        "pt": "O que procurar em uma plataforma"
-      }
-    },
-    {
-      "type": "list",
-      "style": "bullet",
-      "intro": {
-        "es": "Lo que conviene revisar y preguntar a cualquier proveedor:",
-        "en": "What to check and ask any provider:",
-        "pt": "O que vale revisar e perguntar a qualquer fornecedor:"
-      },
-      "items": {
-        "es": [
-          "White-label completo: tu marca, tu dominio, tu identidad visual",
-          "Multi-tenant con aislamiento real de datos entre clientes",
-          "API abierta para integraciones con ERPs, facturación local y flotas B2B",
-          "¿Las actualizaciones tienen un cargo aparte?",
-          "¿Qué pasa con tus datos y tu app si algún día quieres salir?",
-          "Soporte con SLAs medibles, no \"plazo razonable\""
-        ],
-        "en": [
-          "Full white-label: your brand, your domain, your visual identity",
-          "Multi-tenant with real data isolation between clients",
-          "Open API for integrations with ERPs, local billing and B2B fleets",
-          "Do updates carry a separate charge?",
-          "What happens to your data and your app if you ever want to leave?",
-          "Support with measurable SLAs, not \"reasonable timeframe\""
-        ],
-        "pt": [
-          "White-label completo: sua marca, seu domínio, sua identidade visual",
-          "Multi-tenant com isolamento real de dados entre clientes",
-          "API aberta para integrações com ERPs, faturamento local e frotas B2B",
-          "As atualizações têm um custo à parte?",
-          "O que acontece com os seus dados e o seu app se um dia você quiser sair?",
-          "Suporte com SLAs mensuráveis, não \"prazo razoável\""
-        ]
-      }
-    },
-    {
-      "type": "heading",
-      "level": 2,
-      "id": "validar-mercado",
-      "text": {
-        "es": "Cómo validar tu mercado antes de invertir",
-        "en": "How to validate your market before you invest",
-        "pt": "Como validar seu mercado antes de investir"
-      }
-    },
-    {
-      "type": "paragraph",
-      "text": {
-        "es": "El error de la mayoría de operadores no es decidir entre construir o usar una plataforma — es no validar el mercado antes de tomar la decisión. Con una plataforma configurable puedes tener conductores reales operando en una ciudad real, con clientes reales, sin invertir seis cifras. Los datos de esos primeros viajes cambian por completo la conversación sobre cuánto invertir en diferenciación.",
-        "en": "The mistake most operators make isn't choosing between building or using a platform — it's failing to validate the market before deciding. With a configurable platform, you can have real drivers running in a real city with real customers, without spending six figures. The data from those first trips completely changes the conversation about how much to invest in differentiation.",
-        "pt": "O erro da maioria dos operadores não é decidir entre construir ou usar uma plataforma — é não validar o mercado antes de tomar a decisão. Com uma plataforma configurável, você pode ter motoristas reais operando em uma cidade real, com clientes reais, sem investir seis dígitos. Os dados dessas primeiras corridas mudam por completo a conversa sobre quanto investir em diferenciação."
-      }
-    },
-    {
-      "type": "heading",
-      "level": 2,
-      "id": "conclusion",
-      "text": {
-        "es": "Conclusión",
-        "en": "Conclusion",
-        "pt": "Conclusão"
-      }
-    },
-    {
-      "type": "paragraph",
-      "text": {
-        "es": "Construir tu propia app tiene sentido en exactamente un escenario: si tu diferenciación es técnica y defendible — algoritmos propios, integración con hardware específico, patentes. Si tu diferenciación es operativa — y casi siempre lo es — la plataforma es un acelerador, no una concesión.",
-        "en": "Building your own app makes sense in exactly one scenario: if your differentiation is technical and defensible — proprietary algorithms, specific hardware integration, patents. If your differentiation is operational — and it almost always is — the platform is an accelerator, not a concession.",
-        "pt": "Construir seu próprio app faz sentido em exatamente um cenário: se a sua diferenciação é técnica e defensável — algoritmos próprios, integração com hardware específico, patentes. Se a sua diferenciação é operacional — e quase sempre é — a plataforma é um acelerador, não uma concessão."
-      }
-    },
-    {
-      "type": "paragraph",
-      "text": {
-        "es": "Los próximos tres años del mercado van a premiar a quien sepa operar mejor, no a quien tenga la app más bonita. Asignar tu energía donde efectivamente cambia el resultado es lo que distingue a las operaciones que duran de las que cierran en su primer año.",
-        "en": "The next three years of this market will reward whoever operates best, not whoever has the nicest app. Allocating your energy where it actually moves the result is what separates operations that last from the ones that close in their first year.",
-        "pt": "Os próximos três anos do mercado vão premiar quem souber operar melhor, não quem tiver o app mais bonito. Alocar a sua energia onde ela efetivamente muda o resultado é o que distingue as operações que duram das que fecham no primeiro ano."
-      }
+  "author": {
+    "name": "Jonatan Vazquez Piña",
+    "role": {
+      "es": "Fundador y CEO de Cabgo",
+      "en": "Founder and CEO of Cabgo",
+      "pt": "Fundador e CEO da Cabgo"
     }
-  ],
-  "heroImagePrompt": "Hero illustration about choosing a mobility platform instead of building from scratch. Show a split composition: on the left, a messy tangle of wires, modular blocks and a half-built structure representing custom development. On the right, a clean, finished isometric platform with ready dashboards, a mobile app phone mockup and a rocket icon starting to launch. A subtle arrow or bridge connects the two sides to imply transition."
+  },
+  "updatedAt": "2026-12-23"
 }

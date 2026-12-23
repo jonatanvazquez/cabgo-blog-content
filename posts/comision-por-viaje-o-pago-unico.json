@@ -1,0 +1,392 @@
+{
+  "slug": "comision-por-viaje-o-pago-unico",
+  "category": "strategy",
+  "title": {
+    "es": "Comisión por viaje o pago único: ¿qué conviene?",
+    "en": "Commission per trip or one-time payment: which is better?"
+  },
+  "excerpt": {
+    "es": "Cuánto cuesta cada modelo según tus viajes al mes, con la cuenta hecha y las fuentes. Y cuándo conviene pagar comisión.",
+    "en": "What each model costs depending on your trips per month, with the math done and the sources. And when paying commission makes sense."
+  },
+  "heroImage": "https://raw.githubusercontent.com/jonatanvazquez/cabgo-blog-content/main/images/comision-por-viaje-o-pago-unico.jpg",
+  "heroImageAlt": {
+    "es": "Ilustración isométrica de una balanza con monedas en un plato y una tarjeta en el otro, junto a un taxi y un celular con un mapa",
+    "en": "Isometric illustration of a scale with coins on one side and a card on the other, next to a taxi and a phone with a map"
+  },
+  "publishedAt": "2026-12-23",
+  "readingMinutes": 3,
+  "keywords": {
+    "es": [
+      "comisión por viaje",
+      "app de taxi pago único",
+      "comisión app de taxi"
+    ],
+    "en": [
+      "commission per trip",
+      "one-time payment taxi app",
+      "taxi app commission"
+    ]
+  },
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "**Respuesta corta:** con pocos viajes, la comisión arriesga menos, porque sólo pagas si trabajas. Con muchos viajes sale más barato un pago único con mensualidad. En nuestro ejemplo, la mensualidad se paga sola con unos 20 viajes al mes.",
+        "en": "**Short answer:** with few trips, commission is less risky, because you only pay if you work. With many trips, a one-time payment with a monthly fee is cheaper. In our example, the monthly fee pays for itself with about 20 trips a month."
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "CabGo es nuestro y cobra pago único más mensualidad. Aquí está la cuenta completa para que la repitas con tus números.",
+        "en": "CabGo is ours and charges a one-time payment plus a monthly fee. Here is the full calculation so you can repeat it with your own numbers."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "los-dos-modelos",
+      "text": {
+        "es": "Los dos modelos",
+        "en": "The two models"
+      }
+    },
+    {
+      "type": "list",
+      "style": "bullet",
+      "items": {
+        "es": [
+          "**Comisión por viaje:** la plataforma se queda con una parte de cada viaje.",
+          "**Pago único más mensualidad:** pagas la app una vez y una cuota al mes por usarla."
+        ],
+        "en": [
+          "**Commission per trip:** the platform keeps a share of each trip.",
+          "**One-time payment plus monthly fee:** you pay for the app once and a fee each month to use it."
+        ]
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "cuanto-cobran-las-apps-grandes",
+      "text": {
+        "es": "Cuánto cobran las apps grandes",
+        "en": "How much the big apps charge"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "En México, inDrive cobra entre 9,9 % y 12 % por viaje, Uber entre 15 % y 30 % y DiDi entre 10 % y 30 %. Son **estimaciones** de la empresa Floty, que financia vehículos, publicadas por [Expansión](https://expansion.mx/tecnologia/2026/02/26/indrive-reporta-ingresos-30-mayores-para-conductores) el 26 de febrero de 2026. No son cifras oficiales de esas apps.",
+        "en": "In Mexico, inDrive charges between 9.9% and 12% per trip, Uber between 15% and 30% and DiDi between 10% and 30%. These are **estimates** from the company Floty, which finances vehicles, published by [Expansión](https://expansion.mx/tecnologia/2026/02/26/indrive-reporta-ingresos-30-mayores-para-conductores) on February 26, 2026. They are not official figures from those apps."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "la-cuenta",
+      "text": {
+        "es": "La cuenta",
+        "en": "The calculation"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Suponemos un viaje de 5 USD y una comisión del 15 %. **Son supuestos: cámbialos por los tuyos.**",
+        "en": "We assume a 5 USD trip and a 15% commission. **These are assumptions: replace them with your own.**"
+      }
+    },
+    {
+      "type": "table",
+      "headers": {
+        "es": [
+          "Viajes al mes",
+          "Comisión del 15 %",
+          "[CabGo](https://www.cabgo.app/es/precios), mapas estándar",
+          "CabGo, mapas de alta precisión de Google"
+        ],
+        "en": [
+          "Trips per month",
+          "15% commission",
+          "[CabGo](https://www.cabgo.app/en/pricing), standard maps",
+          "CabGo, Google high-precision maps"
+        ]
+      },
+      "rows": {
+        "es": [
+          [
+            "20",
+            "15 USD",
+            "15 USD",
+            "15 USD"
+          ],
+          [
+            "300",
+            "225 USD",
+            "15 USD",
+            "54 USD"
+          ],
+          [
+            "1.000",
+            "750 USD",
+            "30 USD",
+            "120 USD"
+          ],
+          [
+            "3.500",
+            "2.625 USD",
+            "70 USD",
+            "420 USD"
+          ],
+          [
+            "10.000",
+            "7.500 USD",
+            "200 USD",
+            "1.200 USD"
+          ]
+        ],
+        "en": [
+          [
+            "20",
+            "15 USD",
+            "15 USD",
+            "15 USD"
+          ],
+          [
+            "300",
+            "225 USD",
+            "15 USD",
+            "54 USD"
+          ],
+          [
+            "1,000",
+            "750 USD",
+            "30 USD",
+            "120 USD"
+          ],
+          [
+            "3,500",
+            "2,625 USD",
+            "70 USD",
+            "420 USD"
+          ],
+          [
+            "10,000",
+            "7,500 USD",
+            "200 USD",
+            "1,200 USD"
+          ]
+        ]
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Cada fila usa el plan más barato de CabGo para esos viajes, con los viajes extra ya sumados y redondeado al dólar.",
+        "en": "Each row uses the cheapest CabGo plan for those trips, with the extra trips already added and rounded to the dollar."
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "**Los viajes incluidos en CabGo dependen del mapa que uses:**",
+        "en": "**The trips included in CabGo depend on the map you use:**"
+      }
+    },
+    {
+      "type": "table",
+      "headers": {
+        "es": [
+          "Plan",
+          "Al mes",
+          "Mapas estándar o tu propia llave de Google",
+          "Mapas de alta precisión de Google, con nuestra cuota"
+        ],
+        "en": [
+          "Plan",
+          "Per month",
+          "Standard maps or your own Google key",
+          "Google high-precision maps, with our quota"
+        ]
+      },
+      "rows": {
+        "es": [
+          [
+            "Básico",
+            "15 USD",
+            "300 viajes; extra a 0,05 USD",
+            "50 viajes; extra a 0,30 USD"
+          ],
+          [
+            "Profesional",
+            "30 USD",
+            "1.000 viajes; extra a 0,03 USD",
+            "166 viajes; extra a 0,18 USD"
+          ],
+          [
+            "Empresarial",
+            "70 USD",
+            "3.500 viajes; extra a 0,02 USD",
+            "583 viajes; extra a 0,12 USD"
+          ]
+        ],
+        "en": [
+          [
+            "Basic",
+            "15 USD",
+            "300 trips; extra at 0.05 USD",
+            "50 trips; extra at 0.30 USD"
+          ],
+          [
+            "Professional",
+            "30 USD",
+            "1,000 trips; extra at 0.03 USD",
+            "166 trips; extra at 0.18 USD"
+          ],
+          [
+            "Enterprise",
+            "70 USD",
+            "3,500 trips; extra at 0.02 USD",
+            "583 trips; extra at 0.12 USD"
+          ]
+        ]
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Cuenta como viaje cada servicio completado, también una entrega.",
+        "en": "Every completed service counts as a trip, including a delivery."
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "En México, el plan de app, la primera cuota y las mensualidades tienen precio fijo en pesos. [Precios de CabGo](https://www.cabgo.app/es/precios), consultados el 22 de diciembre de 2026.",
+        "en": "In Mexico, the app plan, the first installment and the monthly fees have a fixed price in pesos. [CabGo prices](https://www.cabgo.app/en/pricing), checked on December 22, 2026."
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Falta el pago único: 399 USD para Android, o 699 con iPhone. Con esos supuestos, equivalen a la comisión de 532 y 932 viajes.",
+        "en": "The one-time payment is still missing: 399 USD for Android, or 699 with iPhone. With those assumptions, they equal the commission on 532 and 932 trips."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "sin-comision-no-quiere-decir-sin-costo-por-viaje",
+      "text": {
+        "es": "«Sin comisión» no quiere decir «sin costo por viaje»",
+        "en": "\"No commission\" does not mean \"no cost per trip\""
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "CabGo no cobra un porcentaje. Pero si pasas los viajes de tu plan, cada viaje extra cuesta de 0,02 a 0,05 USD con mapas estándar, y de 0,12 a 0,30 USD con los de alta precisión de Google. Otros proveedores combinan todo: [Onde](https://onde.app/pricing) cobra pago inicial, mensualidad y una parte de cada viaje, con un mínimo de 0,10 USD.",
+        "en": "CabGo does not charge a percentage. But if you go over the trips in your plan, each extra trip costs from 0.02 to 0.05 USD with standard maps, and from 0.12 to 0.30 USD with Google's high-precision ones. Other providers combine everything: [Onde](https://onde.app/pricing) charges an upfront payment, a monthly fee and a share of each trip, with a minimum of 0.10 USD."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "cuando-conviene-pagar-comision",
+      "text": {
+        "es": "Cuándo conviene pagar comisión",
+        "en": "When paying commission makes sense"
+      }
+    },
+    {
+      "type": "list",
+      "style": "bullet",
+      "items": {
+        "es": [
+          "**Todavía no tienes pasajeros.** Una app grande te los trae; una app propia, no.",
+          "**Trabajas solo**, sin otros conductores.",
+          "**No sabes si seguirás** dentro de seis meses."
+        ],
+        "en": [
+          "**You don't have passengers yet.** A big app brings them to you; your own app doesn't.",
+          "**You work alone**, with no other drivers.",
+          "**You don't know if you'll still be doing this** in six months."
+        ]
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "cuando-conviene-la-app-propia",
+      "text": {
+        "es": "Cuándo conviene la app propia",
+        "en": "When your own app makes sense"
+      }
+    },
+    {
+      "type": "list",
+      "style": "bullet",
+      "items": {
+        "es": [
+          "Ya tienes clientes que te llaman o te escriben.",
+          "Varios conductores trabajan contigo.",
+          "Quieres fijar tus tarifas y conservar a tus clientes."
+        ],
+        "en": [
+          "You already have customers who call or write to you.",
+          "Several drivers work with you.",
+          "You want to set your own rates and keep your customers."
+        ]
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "También puedes usar las dos: la app grande para llenar horas vacías y la propia para tus clientes de siempre.",
+        "en": "You can also use both: the big app to fill empty hours and your own for your regular customers."
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Precios consultados el 22 de diciembre de 2026. Los repasamos cada 30 días. Si trabajas en uno de estos proveedores y ves un error, escríbenos: lo corregimos en 2 días hábiles.",
+        "en": "Prices checked on December 22, 2026. We review them every 30 days. If you work at one of these providers and see an error, write to us: we correct it within 2 business days."
+      }
+    }
+  ],
+  "cta": {
+    "heading": {
+      "es": "Prueba un viaje de principio a fin",
+      "en": "Try a trip from start to finish"
+    },
+    "body": {
+      "es": "Crea la demo de tu app en CabGo y haz un viaje de prueba con tu propio teléfono.",
+      "en": "Create the demo of your app in CabGo and take a test trip with your own phone."
+    },
+    "buttonLabel": {
+      "es": "Comenzar con CabGo",
+      "en": "Get started with CabGo"
+    },
+    "buttonHref": "/empezar"
+  },
+  "seo": {
+    "metaTitle": {
+      "es": "Comisión por viaje o pago único: qué conviene",
+      "en": "Commission per trip or one-time payment: which is better"
+    },
+    "metaDescription": {
+      "es": "Cuánto cuesta cada modelo según tus viajes al mes, con la cuenta hecha y las fuentes. Y cuándo conviene pagar comisión.",
+      "en": "What each model costs depending on your trips per month, with the math done and the sources. And when paying commission makes sense."
+    }
+  },
+  "author": {
+    "name": "Jonatan Vazquez Piña",
+    "role": {
+      "es": "Fundador y CEO de Cabgo",
+      "en": "Founder and CEO of Cabgo"
+    }
+  },
+  "heroImagePrompt": "Isometric scene: a balance scale; on one plate many small slices of plain coins, on the other plate a single plain payment card; a taxi parked beside the scale and a smartphone with a simple map behind it. No readable text, no numbers, no logos, no brand names, no people."
+}
