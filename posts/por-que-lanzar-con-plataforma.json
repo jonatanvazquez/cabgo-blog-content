@@ -78,9 +78,9 @@
       "pt": "Construir ou usar plataforma para seu app de táxi — análise real | Cabgo"
     },
     "metaDescription": {
-      "es": "Lo que realmente cuesta construir una app de ride-hailing desde cero en 2026 y por qué la diferenciación ya no vive en el código. Números, tiempos y decisiones.",
-      "en": "What it really costs to build a ride-hailing app from scratch in 2026 and why differentiation no longer lives in code. Numbers, timelines and decisions.",
-      "pt": "O que realmente custa construir um app de ride-hailing do zero em 2026 e por que a diferenciação não vive mais no código. Números, prazos e decisões."
+      "es": "Lo que realmente cuesta construir una app de ride-hailing desde cero en 2026 y por qué la diferenciación ya no vive en el código. Equipo, mantenimiento y decisiones.",
+      "en": "What it really costs to build a ride-hailing app from scratch in 2026 and why differentiation no longer lives in code. Team, maintenance and decisions.",
+      "pt": "O que realmente custa construir um app de ride-hailing do zero em 2026 e por que a diferenciação não vive mais no código. Equipe, manutenção e decisões."
     }
   },
   "blocks": [
@@ -113,17 +113,17 @@
     {
       "type": "paragraph",
       "text": {
-        "es": "Un equipo mínimo viable para lanzar una app de ride-hailing tiene cinco roles obligatorios: backend, móvil iOS, móvil Android, dashboard web y DevOps. Salarios realistas en LATAM hoy: $2.500 a $4.500 USD por mes por perfil. Seis meses, que es el mínimo razonable para una v1 que no se caiga, son entre $75.000 y $135.000 USD solo en talento. Y ese es el mejor escenario.",
-        "en": "A minimum viable team to launch a ride-hailing app needs five mandatory roles: backend, iOS mobile, Android mobile, web dashboard and DevOps. Realistic LATAM salaries today: $2,500 to $4,500 USD per month per profile. Six months — the reasonable minimum for a v1 that doesn't collapse — is $75,000 to $135,000 USD in talent alone. And that's the best case.",
-        "pt": "Uma equipe mínima viável para lançar um app de ride-hailing tem cinco papéis obrigatórios: backend, mobile iOS, mobile Android, dashboard web e DevOps. Salários realistas na América Latina hoje: US$ 2.500 a US$ 4.500 por mês por perfil. Seis meses, que é o mínimo razoável para uma v1 que não caia, custam entre US$ 75.000 e US$ 135.000 só em talento. E esse é o melhor cenário."
+        "es": "Un equipo mínimo viable para lanzar una app de ride-hailing tiene cinco roles obligatorios: backend, móvil iOS, móvil Android, dashboard web y DevOps. Son cinco sueldos que pagar cada mes, desde el primer día y hasta mucho después de tener una v1 que no se caiga.",
+        "en": "A minimum viable team to launch a ride-hailing app needs five mandatory roles: backend, iOS mobile, Android mobile, web dashboard and DevOps. That's five salaries to pay every month, from day one until long after you have a v1 that doesn't collapse.",
+        "pt": "Uma equipe mínima viável para lançar um app de ride-hailing tem cinco papéis obrigatórios: backend, mobile iOS, mobile Android, dashboard web e DevOps. São cinco salários para pagar todo mês, desde o primeiro dia e até muito depois de ter uma v1 que não caia."
       }
     },
     {
       "type": "paragraph",
       "text": {
-        "es": "A ese monto se suma infraestructura (Google Maps, Firebase, AWS), assets de marca, licencias y el costo de oportunidad — cada día sin producto en la calle es un día sin validar mercado. Un operador regional serio tarda entre 10 y 18 meses hasta lanzar con estabilidad. Durante esos meses, los competidores no están esperando.",
-        "en": "On top of that: infrastructure (Google Maps, Firebase, AWS), brand assets, licenses, and opportunity cost — every day without a product on the street is a day without market validation. A serious regional operator takes 10 to 18 months to reach a stable launch. Competitors don't wait during those months.",
-        "pt": "A esse valor somam-se infraestrutura (Google Maps, Firebase, AWS), assets de marca, licenças e o custo de oportunidade — cada dia sem produto na rua é um dia sem validar mercado. Um operador regional sério leva entre 10 e 18 meses até lançar com estabilidade. Durante esses meses, os concorrentes não estão esperando."
+        "es": "A ese monto se suma infraestructura (Google Maps, Firebase, AWS), assets de marca, licencias y el costo de oportunidad — cada día sin producto en la calle es un día sin validar mercado. Mientras construyes, los competidores no están esperando.",
+        "en": "On top of that: infrastructure (Google Maps, Firebase, AWS), brand assets, licenses, and opportunity cost — every day without a product on the street is a day without market validation. Competitors don't wait while you build.",
+        "pt": "A esse valor somam-se infraestrutura (Google Maps, Firebase, AWS), assets de marca, licenças e o custo de oportunidade — cada dia sem produto na rua é um dia sem validar mercado. Enquanto você constrói, os concorrentes não estão esperando."
       }
     },
     {
@@ -229,9 +229,9 @@
     {
       "type": "paragraph",
       "text": {
-        "es": "Tu ventaja real nace en: las relaciones con los conductores, la cobertura en cada zona, la velocidad con que resuelves una queja, los acuerdos corporativos que firmaste, el pricing que es único de tu ciudad. Nada de eso se construye en código — se construye en operación. Y si tu código se come el 80% de tu tiempo, la operación queda huérfana.",
-        "en": "Your real advantage comes from: relationships with drivers, real coverage in each zone, how fast you resolve a complaint, the corporate accounts you signed, pricing that's unique to your city. None of that gets built in code — it gets built in operations. And if code eats 80% of your time, operations stay orphaned.",
-        "pt": "A sua vantagem real nasce em: os relacionamentos com os motoristas, a cobertura em cada zona, a velocidade com que você resolve uma reclamação, os acordos corporativos que você fechou, o pricing que é único da sua cidade. Nada disso se constrói em código — se constrói na operação. E se o seu código consome 80% do seu tempo, a operação fica órfã."
+        "es": "Tu ventaja real nace en: las relaciones con los conductores, la cobertura en cada zona, la velocidad con que resuelves una queja, los acuerdos corporativos que firmaste, el pricing que es único de tu ciudad. Nada de eso se construye en código — se construye en operación. Y si el código se come tu tiempo, la operación queda huérfana.",
+        "en": "Your real advantage comes from: relationships with drivers, real coverage in each zone, how fast you resolve a complaint, the corporate accounts you signed, pricing that's unique to your city. None of that gets built in code — it gets built in operations. And if code eats your time, operations stay orphaned.",
+        "pt": "A sua vantagem real nasce em: os relacionamentos com os motoristas, a cobertura em cada zona, a velocidade com que você resolve uma reclamação, os acordos corporativos que você fechou, o pricing que é único da sua cidade. Nada disso se constrói em código — se constrói na operação. E se o código consome o seu tempo, a operação fica órfã."
       }
     },
     {
@@ -248,33 +248,33 @@
       "type": "list",
       "style": "bullet",
       "intro": {
-        "es": "Criterios no negociables al evaluar una plataforma:",
-        "en": "Non-negotiable criteria when evaluating a platform:",
-        "pt": "Critérios inegociáveis ao avaliar uma plataforma:"
+        "es": "Lo que conviene revisar y preguntar a cualquier proveedor:",
+        "en": "What to check and ask any provider:",
+        "pt": "O que vale revisar e perguntar a qualquer fornecedor:"
       },
       "items": {
         "es": [
           "White-label completo: tu marca, tu dominio, tu identidad visual",
           "Multi-tenant con aislamiento real de datos entre clientes",
           "API abierta para integraciones con ERPs, facturación local y flotas B2B",
-          "Actualizaciones continuas sin cargo adicional",
-          "Camino de migración documentado si algún día quieres salir",
+          "¿Las actualizaciones tienen un cargo aparte?",
+          "¿Qué pasa con tus datos y tu app si algún día quieres salir?",
           "Soporte con SLAs medibles, no \"plazo razonable\""
         ],
         "en": [
           "Full white-label: your brand, your domain, your visual identity",
           "Multi-tenant with real data isolation between clients",
           "Open API for integrations with ERPs, local billing and B2B fleets",
-          "Continuous updates at no extra cost",
-          "A documented migration path if you ever want out",
+          "Do updates carry a separate charge?",
+          "What happens to your data and your app if you ever want to leave?",
           "Support with measurable SLAs, not \"reasonable timeframe\""
         ],
         "pt": [
           "White-label completo: sua marca, seu domínio, sua identidade visual",
           "Multi-tenant com isolamento real de dados entre clientes",
           "API aberta para integrações com ERPs, faturamento local e frotas B2B",
-          "Atualizações contínuas sem custo adicional",
-          "Caminho de migração documentado se um dia você quiser sair",
+          "As atualizações têm um custo à parte?",
+          "O que acontece com os seus dados e o seu app se um dia você quiser sair?",
           "Suporte com SLAs mensuráveis, não \"prazo razoável\""
         ]
       }

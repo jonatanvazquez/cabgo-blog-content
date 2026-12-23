@@ -95,6 +95,14 @@
     {
       "type": "paragraph",
       "text": {
+        "es": "Las cifras de este artículo son orientativas. Compruébalas con los datos de tu operación.",
+        "en": "The figures in this article are guidelines. Check them against your own data.",
+        "pt": "Os números deste artigo são orientativos. Confira com os dados da sua operação."
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
         "es": "El peligro de la tercera capa — el default silencioso del token — es que se activa sin señal visible. En una operación de una sola vertical eso no importa porque siempre hay un tenant correcto. En una operación bi-vertical, el default puede hacer que una consulta de delivery apunte al tenant de taxi sin que el agente lo indique: devuelve datos con el formato esperado, pero del negocio equivocado. Ese tipo de error es más difícil de detectar que uno explícito porque el output parece correcto en su forma. La auditoría semanal del historial de `cabgo_my_mcp_usage` es el único lugar donde ese patrón se hace visible: si el 90% de las llamadas de la semana fueron al tenant de taxi cuando el operador recuerda haber trabajado con delivery varios días, el desequilibrio señala el problema.",
         "en": "The danger of the third layer — the token's silent default — is that it activates without a visible signal. In a single-vertical operation that doesn't matter because there's always one correct tenant. In a bi-vertical operation, the default can point a delivery query at the taxi tenant without the agent flagging it: it returns data in the expected format, but from the wrong business. That type of error is harder to catch than an explicit one because the output looks correct in form. The weekly audit of `cabgo_my_mcp_usage` history is the only place where that pattern becomes visible: if 90% of the week's calls went to the taxi tenant when the operator remembers working with delivery for several days, the imbalance points to the problem.",
         "pt": "O perigo da terceira camada — o default silencioso do token — é que ele se ativa sem sinal visível. Em uma operação de um único vertical isso não importa porque sempre há um tenant correto. Em uma operação bi-vertical, o default pode fazer com que uma consulta de delivery aponte para o tenant de táxi sem que o agente o indique: retorna dados no formato esperado, mas do negócio errado. Esse tipo de erro é mais difícil de detectar do que um explícito porque o output parece correto na forma. A auditoria semanal do histórico de `cabgo_my_mcp_usage` é o único lugar onde esse padrão fica visível: se 90% das chamadas da semana foram ao tenant de táxi quando o operador se lembra de ter trabalhado com delivery vários dias, o desequilíbrio aponta o problema."

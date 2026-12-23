@@ -69,6 +69,14 @@
     {
       "type": "paragraph",
       "text": {
+        "es": "Las cifras de este artículo son orientativas. Compruébalas con los datos de tu operación.",
+        "en": "The figures in this article are guidelines. Check them against your own data.",
+        "pt": "Os números deste artigo são orientativos. Confira com os dados da sua operação."
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
         "es": "La tesis de este artículo es que el skill de Cabgo instalado con el contexto adecuado en las instrucciones del sistema actúa como primera línea para la mayoría de las consultas operativas que de otro modo se convierten en tickets. No porque reemplace al equipo de plataforma — hay categorías de problema donde escalar es la única respuesta correcta — sino porque entre el 60 y el 70% de los tickets que llegan a soporte son preguntas sobre el estado de la operación, el comportamiento de una función conocida o la interpretación de una métrica inesperada: exactamente el tipo de pregunta que el agente puede responder con una llamada al servidor MCP en menos de un minuto. Este artículo es para el operador que ya tiene el agente funcionando y quiere convertir ese chat en el primer punto de consulta, no en el último.",
         "en": "The thesis of this article is that Cabgo's skill, installed with the right context in the system instructions, acts as first-line support for most operational queries that would otherwise become tickets. Not because it replaces the platform team — there are problem categories where escalating is the only right answer — but because 60–70% of tickets that reach support are questions about operation state, unexpected function behavior, or metric interpretation: exactly the kind of question the agent can answer with an MCP server call in under a minute. This article is for operators who already have the agent running and want to make that chat the first place they look, not the last.",
         "pt": "A tese deste artigo é que o skill da Cabgo, instalado com o contexto certo nas instruções do sistema, atua como primeira linha para a maioria das consultas operacionais que de outra forma viram chamados. Não porque substitua a equipe de plataforma — há categorias de problema em que escalar é a única resposta correta — mas porque entre 60% e 70% dos chamados que chegam ao suporte são perguntas sobre o estado da operação, o comportamento de uma função conhecida ou a interpretação de uma métrica inesperada: exatamente o tipo de pergunta que o agente consegue responder com uma chamada ao servidor MCP em menos de um minuto. Este artigo é para o operador que já tem o agente funcionando e quer transformar esse chat no primeiro ponto de consulta, não no último."

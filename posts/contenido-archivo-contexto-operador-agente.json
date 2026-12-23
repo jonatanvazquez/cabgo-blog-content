@@ -95,6 +95,14 @@
     {
       "type": "paragraph",
       "text": {
+        "es": "Las cifras de este artículo son orientativas. Compruébalas con los datos de tu operación.",
+        "en": "The figures in this article are guidelines. Check them against your own data.",
+        "pt": "Os números deste artigo são orientativos. Confira com os dados da sua operação."
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
         "es": "La diferencia práctica entre un agente con un archivo de contexto bien construido y uno sin él no es de velocidad ni de acceso a datos — es de especificidad. Con el archivo, el agente puede responder: «la zona norte está a doce conductores activos, un 30% por debajo del umbral mínimo para las tardes de martes en temporada alta; la última vez que cayó a ese nivel en condiciones similares el patrón que funcionó fue reubicar dos conductores desde zona centro antes de las 18:30». Sin el archivo, el agente da la misma respuesta a cualquier operación con doce conductores en una zona: describe el número y deja la interpretación al coordinador. Esa es la diferencia entre una herramienta que amplifica el criterio del coordinador y una que devuelve datos sin referencia.",
         "en": "The practical difference between an agent with a well-built context file and one without is not speed or data access — it's specificity. With the file, the agent can respond: \"northern zone is at twelve active drivers, 30% below the minimum threshold for Tuesday afternoons in peak season; the last time it dropped to that level under similar conditions, the pattern that worked was repositioning two drivers from the central zone before 6:30 p.m.\" Without the file, the agent gives the same response to any operation with twelve drivers in a zone: it describes the number and leaves interpretation to the coordinator. That's the difference between a tool that amplifies the coordinator's judgment and one that returns raw data without reference.",
         "pt": "A diferença prática entre um agente com um arquivo de contexto bem construído e um sem ele não é de velocidade nem de acesso a dados — é de especificidade. Com o arquivo, o agente pode responder: \"a zona norte está com doze motoristas ativos, 30% abaixo do limite mínimo para as tardes de terça-feira na alta temporada; da última vez que caiu para esse nível em condições semelhantes, o padrão que funcionou foi realocar dois motoristas da zona centro antes das 18h30\". Sem o arquivo, o agente dá a mesma resposta para qualquer operação com doze motoristas em uma zona: descreve o número e deixa a interpretação para o coordenador. Essa é a diferença entre uma ferramenta que amplifica o critério do coordenador e uma que devolve dados sem referência."
