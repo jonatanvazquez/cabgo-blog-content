@@ -270,19 +270,6 @@
       }
     },
     {
-      "type": "quote",
-      "text": {
-        "es": "La primera semana que revisé el historial, vi que el agente había reintentado la tarjeta de confirmación tres veces antes de que yo cerrara la conversación. Eso me dijo que el skill no estaba cargado correctamente — estaba tratando el Tier-4 como un error del servidor. Diez minutos de revisión me dieron más claridad que dos semanas de prompts de prueba y error.",
-        "en": "The first week I reviewed the history, I saw the agent had retried the confirmation card three times before I closed the conversation. That told me the skill wasn't loaded correctly — it was treating Tier-4 as a server error. Ten minutes of review gave me more clarity than two weeks of trial-and-error prompts.",
-        "pt": "Na primeira semana em que revisei o histórico, vi que o agente tinha tentado o cartão de confirmação três vezes antes de eu fechar a conversa. Isso me disse que o skill não estava carregado corretamente — ele estava tratando o Tier-4 como um erro do servidor. Dez minutos de revisão me deram mais clareza do que duas semanas de prompts na tentativa e erro."
-      },
-      "attribution": {
-        "es": "Operador con 65 conductores activos y dos apps en ciudades del estado de Jalisco",
-        "en": "Operator with 65 active drivers and two apps across cities in Jalisco state",
-        "pt": "Operador com 65 motoristas ativos e dois apps em cidades do estado de Jalisco"
-      }
-    },
-    {
       "type": "paragraph",
       "text": {
         "es": "El agente conectado al MCP de Cabgo no es invisible para quien sabe dónde mirar. El historial de `cabgo_my_mcp_usage` registra cada decisión de herramienta, cada tenantId resuelto, cada retry, cada confirmación pendiente. Eso convierte la revisión semanal de 10 minutos en el único control de calidad que corre a un nivel más profundo que los prompts: no solo verifica que el agente respondió, sino que respondió de la manera correcta, con las herramientas correctas, sin patrones que indiquen que se están perdiendo convenciones clave en la ejecución diaria.",

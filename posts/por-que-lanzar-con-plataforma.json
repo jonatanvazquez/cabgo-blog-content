@@ -2,9 +2,9 @@
   "slug": "por-que-lanzar-con-plataforma",
   "category": "strategy",
   "title": {
-    "es": "Por qué lanzar tu app de taxis con una plataforma te ahorra 18 meses de desarrollo",
-    "en": "Why launching your taxi app on a platform saves you 18 months of development",
-    "pt": "Por que lançar seu app de táxi com uma plataforma economiza 18 meses de desenvolvimento"
+    "es": "Por qué lanzar tu app de taxis con una plataforma en vez de desarrollarla desde cero",
+    "en": "Why launch your taxi app on a platform instead of building it from scratch",
+    "pt": "Por que lançar seu app de táxi com uma plataforma em vez de desenvolvê-lo do zero"
   },
   "excerpt": {
     "es": "Construir desde cero dejó de ser un proyecto ambicioso — hoy es un proyecto que retrasa tu negocio. La diferenciación ganadora ya no vive en el código, vive en la operación.",
@@ -60,9 +60,9 @@
       "pt": "Pronto para lançar seu próprio app de mobilidade?"
     },
     "body": {
-      "es": "Configura tu marca, tus tarifas y tus servicios en semanas, no en meses. Cabgo te entrega la plataforma, tú te quedas con la operación y la marca.",
-      "en": "Set up your brand, pricing and services in weeks, not months. Cabgo ships the platform — you keep the operation and the brand.",
-      "pt": "Configure sua marca, suas tarifas e seus serviços em semanas, não em meses. O Cabgo entrega a plataforma, você fica com a operação e a marca."
+      "es": "Con Cabgo tienes una app con tu marca para pasajeros y conductores, y un panel donde defines tus tarifas y tus servicios. Cabgo te entrega la plataforma, tú te quedas con la operación y la marca.",
+      "en": "With Cabgo, you get an app with your brand for passengers and drivers, and a dashboard where you set your rates and services. Cabgo ships the platform — you keep the operation and the brand.",
+      "pt": "Com a Cabgo, você tem um app com a sua marca para passageiros e motoristas, e um painel onde define suas tarifas e seus serviços. O Cabgo entrega a plataforma, você fica com a operação e a marca."
     },
     "buttonLabel": {
       "es": "Empezar ahora",
@@ -203,18 +203,9 @@
     {
       "type": "paragraph",
       "text": {
-        "es": "A esto se suma la deuda de features. Mientras tu equipo arregla bugs, Didi o inDrive lanzan una función nueva. Alcanzar paridad se vuelve un trabajo en sí mismo. En operaciones reales que hemos analizado, el 60-70% del tiempo de ingeniería post-lanzamiento se va en mantener el statu quo, no en avanzar.",
-        "en": "On top of that, feature debt. While your team fixes bugs, Didi or inDrive ships a new feature. Reaching parity becomes a job in itself. In real operations we've analyzed, 60-70% of post-launch engineering time goes into maintaining the status quo, not moving forward.",
-        "pt": "A isso soma-se a dívida de features. Enquanto sua equipe corrige bugs, a DiDi ou a inDrive lançam uma função nova. Alcançar a paridade vira um trabalho em si. Em operações reais que analisamos, 60-70% do tempo de engenharia pós-lançamento vai para manter o status quo, não para avançar."
-      }
-    },
-    {
-      "type": "callout",
-      "variant": "warning",
-      "text": {
-        "es": "Varias plataformas de movilidad regionales cerraron en los últimos 24 meses no por falta de clientes — cerraron por falta de capacidad de mantenimiento. El equipo original se fue, la app dejó de actualizarse, las tiendas la sacaron del catálogo. Fin.",
-        "en": "Several regional mobility platforms shut down in the last 24 months not for lack of customers — they shut down for lack of maintenance capacity. The original team left, the app stopped shipping updates, the stores pulled it. End of story.",
-        "pt": "Várias plataformas de mobilidade regionais fecharam nos últimos 24 meses não por falta de clientes — fecharam por falta de capacidade de manutenção. A equipe original saiu, o app deixou de ser atualizado, as lojas o tiraram do catálogo. Fim."
+        "es": "A esto se suma la deuda de features. Mientras tu equipo arregla bugs, Didi o inDrive lanzan una función nueva. Alcanzar paridad se vuelve un trabajo en sí mismo.",
+        "en": "On top of that, feature debt. While your team fixes bugs, Didi or inDrive ships a new feature. Reaching parity becomes a job in itself.",
+        "pt": "A isso soma-se a dívida de features. Enquanto sua equipe corrige bugs, a DiDi ou a inDrive lançam uma função nova. Alcançar a paridade vira um trabalho em si."
       }
     },
     {
@@ -267,7 +258,7 @@
           "Multi-tenant con aislamiento real de datos entre clientes",
           "API abierta para integraciones con ERPs, facturación local y flotas B2B",
           "Actualizaciones continuas sin cargo adicional",
-          "Código exportable o camino de migración documentado si algún día quieres salir",
+          "Camino de migración documentado si algún día quieres salir",
           "Soporte con SLAs medibles, no \"plazo razonable\""
         ],
         "en": [
@@ -275,7 +266,7 @@
           "Multi-tenant with real data isolation between clients",
           "Open API for integrations with ERPs, local billing and B2B fleets",
           "Continuous updates at no extra cost",
-          "Exportable code or a documented migration path if you ever want out",
+          "A documented migration path if you ever want out",
           "Support with measurable SLAs, not \"reasonable timeframe\""
         ],
         "pt": [
@@ -283,7 +274,7 @@
           "Multi-tenant com isolamento real de dados entre clientes",
           "API aberta para integrações com ERPs, faturamento local e frotas B2B",
           "Atualizações contínuas sem custo adicional",
-          "Código exportável ou caminho de migração documentado se um dia você quiser sair",
+          "Caminho de migração documentado se um dia você quiser sair",
           "Suporte com SLAs mensuráveis, não \"prazo razoável\""
         ]
       }
@@ -291,40 +282,19 @@
     {
       "type": "heading",
       "level": 2,
-      "id": "validar-30-dias",
+      "id": "validar-mercado",
       "text": {
-        "es": "Cómo validar tu mercado en 30 días",
-        "en": "How to validate your market in 30 days",
-        "pt": "Como validar seu mercado em 30 dias"
+        "es": "Cómo validar tu mercado antes de invertir",
+        "en": "How to validate your market before you invest",
+        "pt": "Como validar seu mercado antes de investir"
       }
     },
     {
       "type": "paragraph",
       "text": {
-        "es": "El error de la mayoría de operadores no es decidir entre construir o usar una plataforma — es no validar el mercado antes de tomar la decisión. En 30 días, con una plataforma configurable, puedes tener conductores reales operando en una ciudad real, con clientes reales, sin invertir seis cifras. Los datos de ese primer mes cambian por completo la conversación sobre cuánto invertir en diferenciación.",
-        "en": "The mistake most operators make isn't choosing between building or using a platform — it's failing to validate the market before deciding. In 30 days, with a configurable platform, you can have real drivers running in a real city with real customers, without spending six figures. The data from that first month completely changes the conversation about how much to invest in differentiation.",
-        "pt": "O erro da maioria dos operadores não é decidir entre construir ou usar uma plataforma — é não validar o mercado antes de tomar a decisão. Em 30 dias, com uma plataforma configurável, você pode ter motoristas reais operando em uma cidade real, com clientes reais, sem investir seis dígitos. Os dados desse primeiro mês mudam por completo a conversa sobre quanto investir em diferenciação."
-      }
-    },
-    {
-      "type": "paragraph",
-      "text": {
-        "es": "Operadores que lanzaron con plataformas como Cabgo reportan ciclos de validación de 3 a 6 semanas entre configuración inicial y primer trip cobrado. En ese mismo plazo, un equipo construyendo desde cero está terminando su diagrama de arquitectura.",
-        "en": "Operators who launched on platforms like Cabgo report validation cycles of 3 to 6 weeks between initial setup and first paid trip. In that same window, a team building from scratch is finishing their architecture diagram.",
-        "pt": "Operadores que lançaram com plataformas como o Cabgo relatam ciclos de validação de 3 a 6 semanas entre a configuração inicial e a primeira corrida cobrada. Nesse mesmo prazo, uma equipe construindo do zero está terminando o seu diagrama de arquitetura."
-      }
-    },
-    {
-      "type": "quote",
-      "text": {
-        "es": "El costo más alto que pagué al construir mi primera app de movilidad no fue el dinero — fueron los 14 meses que podría haber usado para firmar acuerdos con empresas y crecer mi flota.",
-        "en": "The highest cost I paid building my first mobility app wasn't the money — it was the 14 months I could have used to sign corporate deals and grow my fleet.",
-        "pt": "O custo mais alto que paguei ao construir meu primeiro app de mobilidade não foi o dinheiro — foram os 14 meses que eu poderia ter usado para fechar acordos com empresas e ampliar minha frota."
-      },
-      "attribution": {
-        "es": "Fundador de operadora regional en Sudamérica",
-        "en": "Regional operator founder, South America",
-        "pt": "Fundador de operadora regional na América do Sul"
+        "es": "El error de la mayoría de operadores no es decidir entre construir o usar una plataforma — es no validar el mercado antes de tomar la decisión. Con una plataforma configurable puedes tener conductores reales operando en una ciudad real, con clientes reales, sin invertir seis cifras. Los datos de esos primeros viajes cambian por completo la conversación sobre cuánto invertir en diferenciación.",
+        "en": "The mistake most operators make isn't choosing between building or using a platform — it's failing to validate the market before deciding. With a configurable platform, you can have real drivers running in a real city with real customers, without spending six figures. The data from those first trips completely changes the conversation about how much to invest in differentiation.",
+        "pt": "O erro da maioria dos operadores não é decidir entre construir ou usar uma plataforma — é não validar o mercado antes de tomar a decisão. Com uma plataforma configurável, você pode ter motoristas reais operando em uma cidade real, com clientes reais, sem investir seis dígitos. Os dados dessas primeiras corridas mudam por completo a conversa sobre quanto investir em diferenciação."
       }
     },
     {
@@ -340,9 +310,9 @@
     {
       "type": "paragraph",
       "text": {
-        "es": "Construir tu propia app tiene sentido en exactamente un escenario: si tu diferenciación es técnica y defendible — algoritmos propios, integración con hardware específico, patentes. Si tu diferenciación es operativa — y en el 95% de los casos lo es — la plataforma es un acelerador, no una concesión.",
-        "en": "Building your own app makes sense in exactly one scenario: if your differentiation is technical and defensible — proprietary algorithms, specific hardware integration, patents. If your differentiation is operational — and in 95% of cases it is — the platform is an accelerator, not a concession.",
-        "pt": "Construir seu próprio app faz sentido em exatamente um cenário: se a sua diferenciação é técnica e defensável — algoritmos próprios, integração com hardware específico, patentes. Se a sua diferenciação é operacional — e em 95% dos casos é — a plataforma é um acelerador, não uma concessão."
+        "es": "Construir tu propia app tiene sentido en exactamente un escenario: si tu diferenciación es técnica y defendible — algoritmos propios, integración con hardware específico, patentes. Si tu diferenciación es operativa — y casi siempre lo es — la plataforma es un acelerador, no una concesión.",
+        "en": "Building your own app makes sense in exactly one scenario: if your differentiation is technical and defensible — proprietary algorithms, specific hardware integration, patents. If your differentiation is operational — and it almost always is — the platform is an accelerator, not a concession.",
+        "pt": "Construir seu próprio app faz sentido em exatamente um cenário: se a sua diferenciação é técnica e defensável — algoritmos próprios, integração com hardware específico, patentes. Se a sua diferenciação é operacional — e quase sempre é — a plataforma é um acelerador, não uma concessão."
       }
     },
     {

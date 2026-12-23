@@ -266,19 +266,6 @@
       }
     },
     {
-      "type": "quote",
-      "text": {
-        "es": "Hice el análisis de canales por primera vez después de cuatro meses con el agente activo. El resultado me sorprendió: el 38% de las llamadas venían desde el ChatGPT de mi coordinadora, sin las instrucciones del sistema que yo tenía configuradas en mi Claude Desktop. Ella no sabía que su acceso estaba sin contexto — solo notaba que a veces los datos no cuadraban con lo que veía en la app. Cuando lo revisamos juntos y sincronizamos su configuración, ese 38% de llamadas sin tenant desapareció en una semana.",
-        "en": "I ran the channel analysis for the first time after four months of having the agent active. The result surprised me: 38% of the calls were coming from my coordinator's ChatGPT, without the system instructions I had configured in my Claude Desktop. She didn't know her access was context-free — she just noticed that sometimes the data didn't match what she saw in the app. When we reviewed it together and synced her configuration, that 38% of tenant-less calls disappeared within a week.",
-        "pt": "Fiz a análise de canais pela primeira vez depois de quatro meses com o agente ativo. O resultado me surpreendeu: 38% das chamadas vinham do ChatGPT da minha coordenadora, sem as instruções do sistema que eu tinha configuradas no meu Claude Desktop. Ela não sabia que o acesso dela estava sem contexto — só notava que às vezes os dados não batiam com o que via no app. Quando revisamos juntos e sincronizamos a configuração dela, esses 38% de chamadas sem tenant desapareceram em uma semana."
-      },
-      "attribution": {
-        "es": "Operador con 85 conductores activos en una ciudad del norte de México",
-        "en": "Operator with 85 active drivers in a city in northern Mexico",
-        "pt": "Operador com 85 motoristas ativos em uma cidade do norte do México"
-      }
-    },
-    {
       "type": "paragraph",
       "text": {
         "es": "La distribución de canales en `cabgo_my_mcp_usage` no es un dato técnico de backend — es el estado real de cómo el equipo accede al agente. Un equipo donde todos los clientes activos tienen el mismo contexto cargado produce resultados consistentes independientemente del canal que cada miembro prefiera. Un equipo donde la configuración se replicó solo en el cliente del operador principal tiene una fuente de errores silenciosos en los canales secundarios que nadie conecta con el canal hasta que aparece en la distribución mensual o en un ticket de soporte con síntomas que no se pueden replicar.",
