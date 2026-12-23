@@ -1,0 +1,328 @@
+{
+  "slug": "taxi-por-whatsapp-grupo-cuando-pasar-a-app",
+  "category": "strategy",
+  "title": {
+    "es": "Taxi por WhatsApp: cómo ordenar tu grupo y cuándo pasar a una app",
+    "en": "Taxi orders on WhatsApp: how to organize your group and when to move to an app"
+  },
+  "excerpt": {
+    "es": "Repartir viajes de taxi en un grupo de WhatsApp funciona hasta que se pierden pedidos. Reglas para ordenarlo, cuidar los datos del cliente y saber cuándo cambiar.",
+    "en": "Handing out taxi trips in a WhatsApp group works until orders get lost. Rules to organize it, protect customer data and know when it is time to change."
+  },
+  "heroImage": "https://raw.githubusercontent.com/jonatanvazquez/cabgo-blog-content/main/images/taxi-por-whatsapp-grupo-cuando-pasar-a-app.jpg",
+  "heroImageAlt": {
+    "es": "Ilustración isométrica de un teléfono lleno de globos de mensaje que se ordenan en una lista de viajes junto a tres taxis",
+    "en": "Isometric illustration of a phone full of message bubbles turning into an ordered trip list next to three taxis"
+  },
+  "heroImagePrompt": "Isometric scene: on the left, a large smartphone with a messy pile of blank chat bubbles spilling out of its screen; in the center, the bubbles line up into a neat ordered board of trip cards; on the right, three taxis parked in a row, each with a glowing map location pin above it. No text, no logos.",
+  "publishedAt": "2026-12-23",
+  "readingMinutes": 8,
+  "keywords": {
+    "es": [
+      "taxi por whatsapp",
+      "grupo de whatsapp para taxis",
+      "pedir taxi por whatsapp",
+      "base de taxis whatsapp",
+      "asignar viajes de taxi",
+      "pasar de whatsapp a app de taxi",
+      "coordinar flota de taxi"
+    ],
+    "en": [
+      "taxi whatsapp group",
+      "order taxi on whatsapp",
+      "whatsapp taxi dispatch",
+      "assign taxi trips",
+      "move from whatsapp to taxi app",
+      "coordinate taxi fleet",
+      "small taxi company"
+    ]
+  },
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Muchas bases de taxi ya trabajan con pedidos a distancia sin haber instalado nada: tienen un grupo de WhatsApp. El cliente escribe, alguien reenvía el mensaje, un conductor contesta «voy» y el viaje sale. Es barato, todo el mundo sabe usarlo y funciona bien hasta que un día deja de funcionar, casi siempre en la hora con más pedidos.",
+        "en": "Many taxi companies already take remote orders without having installed anything: they have a WhatsApp group. The customer writes, someone forwards the message, a driver replies \"on my way\" and the trip happens. It is cheap, everyone knows how to use it, and it works well until one day it stops working, almost always at the hour with the most orders."
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Este artículo es para dueños de flotas pequeñas y coordinadores de base que hoy reparten viajes por WhatsApp. La tesis es que el grupo no es un error que haya que esconder: es una buena primera etapa si tiene reglas, y también es la mejor prueba de que tu ciudad quiere pedir taxi desde el teléfono. Aquí verás cómo ordenarlo esta misma semana y qué señales indican que ya se quedó chico.",
+        "en": "This article is for owners of small fleets and dispatch coordinators who hand out trips over WhatsApp today. The thesis is that the group is not a mistake to hide: it is a good first stage if it has rules, and it is also the best proof that your city wants to order taxis from a phone. Here is how to put it in order this week, and which signs tell you it has become too small."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "por-que-funciona-el-grupo",
+      "text": {
+        "es": "Por qué el grupo funciona, y hasta dónde",
+        "en": "Why the group works, and how far it goes"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "El grupo resuelve tres cosas de golpe. El cliente no tiene que instalar nada ni aprender nada. El conductor recibe el pedido en la misma pantalla que usa para hablar con su familia. Y tú no pagas por empezar. Para una flota de cinco o diez autos que atiende a clientes conocidos, es difícil encontrar algo más sencillo.",
+        "en": "The group solves three things at once. The customer does not have to install or learn anything. The driver gets the order on the same screen used to talk to family. And you pay nothing to start. For a fleet of five or ten cars serving customers it already knows, it is hard to find anything simpler."
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "El límite está en que una conversación no es una lista de viajes. Un chat ordena los mensajes por la hora en que llegaron, no por lo que falta atender. Nadie ve de un vistazo qué pedido sigue sin auto, qué conductor está libre ni a quién se le prometieron diez minutos hace veinte. Toda esa información vive en la cabeza de la persona que coordina, y esa persona también come, duerme y se enferma.",
+        "en": "The limit is that a conversation is not a list of trips. A chat sorts messages by the time they arrived, not by what still needs attention. Nobody can see at a glance which order still has no car, which driver is free, or who was promised ten minutes twenty minutes ago. All of that lives in the head of the person coordinating, and that person also eats, sleeps and gets sick."
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Haz la cuenta con tu propia operación. Si cada viaje necesita unos ocho mensajes entre el cliente, la base y el conductor, cuarenta viajes al día son más de trescientos mensajes. A ese volumen no falla la gente, falla el método: basta con que dos pedidos lleguen al mismo tiempo para que uno quede enterrado.",
+        "en": "Do the math with your own operation. If each trip takes about eight messages between the customer, dispatch and the driver, forty trips a day means more than three hundred messages. At that volume people are not what fails, the method is: two orders arriving at the same time are enough for one of them to get buried."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "separa-clientes-y-conductores",
+      "text": {
+        "es": "Separa a los clientes de los conductores",
+        "en": "Keep customers and drivers apart"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "El primer arreglo no cuesta nada: deja de mezclar a todos en el mismo grupo. Los clientes escriben a un número de la base, en una conversación individual. Los conductores están en otro grupo, donde sólo se reparten viajes. La persona que coordina es el puente entre los dos. Así el cliente no lee las discusiones de los conductores, y ningún conductor le escribe por su cuenta a un pasajero que no le tocó.",
+        "en": "The first fix costs nothing: stop mixing everyone in the same group. Customers write to a company number, in a one-to-one conversation. Drivers are in a separate group, used only to hand out trips. The person coordinating is the bridge between the two. That way customers do not read drivers' arguments, and no driver messages a passenger whose trip went to someone else."
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Ese número tiene que ser de la empresa, no el teléfono personal de quien contesta. Si mañana esa persona se va, los clientes se quedan contigo. Usa WhatsApp Business: te deja poner horario, un mensaje automático de bienvenida, respuestas rápidas para lo que repites cincuenta veces al día y etiquetas para distinguir un pedido pendiente de uno terminado.",
+        "en": "That number has to belong to the company, not be the personal phone of whoever answers. If that person leaves tomorrow, the customers stay with you. Use WhatsApp Business: it lets you set opening hours, an automatic welcome message, quick replies for what you repeat fifty times a day, and labels to tell a pending order from a finished one."
+      }
+    },
+    {
+      "type": "list",
+      "style": "bullet",
+      "intro": {
+        "es": "Guarda como respuesta rápida un solo mensaje que pida todo lo necesario de una vez:",
+        "en": "Save as a quick reply one single message that asks for everything you need at once:"
+      },
+      "items": {
+        "es": [
+          "Dónde lo recogemos: la ubicación enviada desde el mapa y una referencia visible, como el color de la puerta.",
+          "A dónde va, aunque sea sólo la colonia, para calcular la tarifa antes de salir.",
+          "Para cuándo: ahora mismo o a una hora concreta.",
+          "Cuántas personas viajan y si llevan maletas, mascota o silla de ruedas.",
+          "Cómo va a pagar y, si es en efectivo, con qué billete."
+        ],
+        "en": [
+          "Where to pick them up: the location sent from the map plus a visible landmark, such as the color of the door.",
+          "Where they are going, even if it is just the neighborhood, so you can work out the fare before leaving.",
+          "When: right now or at a specific time.",
+          "How many people are traveling, and whether they have luggage, a pet or a wheelchair.",
+          "How they will pay and, if it is cash, with what bill."
+        ]
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "quien-se-queda-el-viaje",
+      "text": {
+        "es": "Quién se queda el viaje: la regla que evita pleitos",
+        "en": "Who gets the trip: the rule that prevents fights"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "La mayoría de los conflictos en estos grupos nacen de una pregunta sin respuesta escrita: ¿de quién es el viaje? Si gana el primero que contesta, ganan los que tienen mejor señal y los que escriben manejando, que es justo lo que no quieres. Además, el conductor que contesta más rápido no siempre está cerca, y el pasajero termina esperando el doble.",
+        "en": "Most conflicts in these groups come from a question with no written answer: whose trip is it? If the first to reply wins, the winners are those with the best signal and those who type while driving, which is exactly what you do not want. Besides, the fastest driver to reply is not always the closest one, and the passenger ends up waiting twice as long."
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Funciona mejor que la base asigne. El coordinador publica la zona, los conductores libres y cercanos contestan con una sola palabra cuando están detenidos, y la base nombra a uno. Desde ese momento el viaje tiene dueño y nadie más escribe sobre él. Si varios están a la misma distancia, le toca a quien lleva más tiempo sin viaje. Escribe la regla en la descripción del grupo, para que no dependa del humor del día.",
+        "en": "It works better when dispatch assigns. The coordinator posts the area, drivers who are free and nearby reply with a single word once they are stopped, and dispatch names one. From that moment the trip has an owner and nobody else writes about it. If several are at the same distance, it goes to whoever has waited longest without a trip. Write the rule in the group description, so it does not depend on the mood of the day."
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Dos hábitos completan el orden. El conductor avisa tres momentos y ninguno más: llegué, inicié y terminé. Y el grupo de viajes no se usa para otra cosa: los saludos, las cadenas y las quejas tienen su propio grupo. Un grupo con doscientos mensajes de conversación es un grupo que los conductores silencian, y un grupo silenciado no reparte viajes.",
+        "en": "Two habits complete the order. The driver reports three moments and no more: arrived, started, finished. And the trips group is not used for anything else: greetings, chain messages and complaints get their own group. A group with two hundred chatty messages is a group drivers mute, and a muted group does not hand out trips."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "direcciones-y-telefonos-a-la-vista",
+      "text": {
+        "es": "Las direcciones de tus clientes no son para todo el grupo",
+        "en": "Your customers' addresses are not for the whole group"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Este es el riesgo que casi nadie ve. Cuando reenvías un pedido completo al grupo, veinte personas reciben el nombre, el teléfono y el domicilio de alguien que quizá vive sola. Los mensajes se quedan guardados en cada teléfono, incluso en el del conductor que dejó de trabajar contigo hace tres meses. En muchos países, además, la ley te hace responsable de cuidar esos datos.",
+        "en": "This is the risk almost nobody sees. When you forward a complete order to the group, twenty people receive the name, phone number and home address of someone who may live alone. The messages stay stored on every phone, including that of the driver who stopped working with you three months ago. In many countries, the law also makes you responsible for looking after that data."
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "La solución es partir el mensaje en dos. En el grupo sólo va la zona: «Colonia Centro, ahora, dos personas». La dirección exacta y el nombre van en privado al conductor asignado. Pídele que borre esa conversación al terminar el turno, y saca del grupo, el mismo día, a quien deje la flota. Si un cliente pide que borres sus datos, hazlo y confírmaselo.",
+        "en": "The solution is to split the message in two. Only the area goes to the group: \"Downtown, now, two people\". The exact address and the name go privately to the assigned driver. Ask them to delete that conversation at the end of the shift, and remove anyone who leaves the fleet from the group that same day. If a customer asks you to delete their data, do it and confirm it to them."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "senales-de-que-ya-no-alcanza",
+      "text": {
+        "es": "Señales de que el grupo ya se quedó chico",
+        "en": "Signs the group has become too small"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "No hay un número mágico de autos. Una flota de ocho con pedidos concentrados en dos horas puede saturarse antes que una de veinte con viajes repartidos. Lo que decide es cuántos viajes pierdes por falta de orden, así que durante una semana anota en una hoja cada pedido que entra y cómo termina: atendido, cancelado por espera o nunca contestado.",
+        "en": "There is no magic number of cars. A fleet of eight with orders packed into two hours can be overwhelmed sooner than one of twenty with trips spread out. What decides it is how many trips you lose for lack of order, so for one week write down every order that comes in and how it ends: served, cancelled because of the wait, or never answered."
+      }
+    },
+    {
+      "type": "list",
+      "style": "bullet",
+      "intro": {
+        "es": "Si al revisar esa hoja reconoces tres o más de estas señales, el método ya te cuesta dinero:",
+        "en": "If you recognize three or more of these signs when you review that sheet, the method is already costing you money:"
+      },
+      "items": {
+        "es": [
+          "Hay pedidos que nadie contestó, y te enteras porque el cliente reclama.",
+          "Los clientes preguntan «¿ya viene?» y la base tiene que llamar al conductor para saberlo.",
+          "Dos conductores llegan al mismo domicilio, o no llega ninguno.",
+          "Sólo una persona sabe coordinar, y cuando descansa bajan los viajes.",
+          "Al final de la semana no puedes decir cuántos viajes hizo cada conductor sin contar mensajes.",
+          "Cada quien cobra distinto por la misma ruta."
+        ],
+        "en": [
+          "There are orders nobody answered, and you find out because the customer complains.",
+          "Customers ask \"is it coming?\" and dispatch has to call the driver to find out.",
+          "Two drivers arrive at the same address, or none does.",
+          "Only one person knows how to coordinate, and trips drop when they take a day off.",
+          "At the end of the week you cannot say how many trips each driver made without counting messages.",
+          "Everyone charges something different for the same route."
+        ]
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Contratar a otra persona para contestar ayuda unas semanas, pero no cambia el fondo. Dos coordinadores en el mismo teléfono se pisan, y en dos teléfonos se contradicen. Antes de sumar un sueldo, compara ese costo mensual con el de una herramienta que muestre los viajes, los conductores y las tarifas en una sola pantalla.",
+        "en": "Hiring another person to answer helps for a few weeks, but it does not change the underlying problem. Two coordinators on the same phone get in each other's way, and on two phones they contradict each other. Before adding a salary, compare that monthly cost with the cost of a tool that shows trips, drivers and fares on a single screen."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "como-hacer-el-cambio",
+      "text": {
+        "es": "Cómo pasar del grupo a la app sin perder clientes",
+        "en": "How to move from the group to an app without losing customers"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "El error más común es anunciar un lunes que ya no se atiende por WhatsApp. El cliente que lleva dos años escribiendo no instala nada ese día: llama a otra base. Haz el cambio primero por dentro. Durante las primeras semanas, el cliente sigue escribiendo igual, y es la base la que captura cada pedido en el panel. El conductor lo recibe en su app con la dirección y la tarifa, y el grupo deja de repartir viajes.",
+        "en": "The most common mistake is to announce one Monday that you no longer take orders on WhatsApp. The customer who has been writing for two years does not install anything that day: they call another company. Make the change on the inside first. For the first few weeks customers keep writing as always, and it is dispatch that enters each order in the dashboard. The driver receives it in the app with the address and the fare, and the group stops handing out trips."
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Cuando los conductores ya se mueven con soltura, invita a los clientes uno por uno, empezando por los que más viajan. Manda el enlace justo después de un viaje que salió bien, con una razón concreta: verás el auto en el mapa y sabrás el precio antes de subir. Quien prefiera seguir escribiendo, que siga. El número de la base se queda como puerta de entrada para personas mayores, para quien no tiene espacio en el teléfono y para resolver problemas.",
+        "en": "Once drivers are comfortable, invite customers one by one, starting with those who travel most. Send the link right after a trip that went well, with a concrete reason: you will see the car on the map and know the price before getting in. Anyone who prefers to keep writing should keep writing. The company number stays as a way in for older people, for those with no space left on their phone, and for solving problems."
+      }
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "text": {
+        "es": "Elige una fecha para apagar el grupo de viajes, avísala a los conductores y cúmplela. Mientras convivan dos formas de repartir, los más antiguos usarán el grupo, los nuevos usarán la app y nadie sabrá qué pedido ya tiene auto.",
+        "en": "Pick a date to switch off the trips group, tell the drivers and stick to it. As long as two ways of handing out trips coexist, veterans will use the group, newcomers will use the app, and nobody will know which orders already have a car."
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Mide el cambio con la misma hoja de aquella primera semana. Compara pedidos sin contestar, tiempo entre el mensaje y la asignación, y viajes por conductor. Si los tres mejoran en un mes, vas bien. Si no mejoran, revisa primero si los conductores mantienen la app abierta y su estado al día, porque ahí suele estar la causa.",
+        "en": "Measure the change with the same sheet from that first week. Compare unanswered orders, time between the message and the assignment, and trips per driver. If all three improve within a month, you are on track. If they do not, first check whether drivers keep the app open and their status up to date, because that is usually where the cause is."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "lo-que-ya-construiste",
+      "text": {
+        "es": "Lo que tu grupo ya demostró",
+        "en": "What your group has already proved"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Un grupo de WhatsApp activo vale más de lo que parece. Quien empieza de cero con una app tiene que convencer a la ciudad de pedir taxi de otra manera; tú ya tienes clientes que lo hacen cada día, conductores acostumbrados a recibir viajes en el teléfono y una idea clara de qué colonias piden y a qué hora. Esa parte, la más lenta, ya está hecha.",
+        "en": "An active WhatsApp group is worth more than it seems. Anyone starting an app from scratch has to convince the city to order taxis in a new way; you already have customers who do it every day, drivers used to getting trips on their phone, and a clear idea of which neighborhoods order and when. That part, the slowest one, is already done."
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Empieza por lo que puedes hacer hoy: separar a clientes y conductores, escribir quién se queda el viaje y dejar de publicar domicilios. Después anota una semana completa de pedidos y mira cuántos se perdieron. Con ese número delante, la decisión de seguir con el grupo o cambiar de herramienta deja de ser una corazonada y se convierte en una cuenta.",
+        "en": "Start with what you can do today: separate customers and drivers, write down who gets the trip, and stop posting home addresses. Then record a full week of orders and see how many were lost. With that number in front of you, the decision to stay with the group or change tools stops being a hunch and becomes a calculation."
+      }
+    }
+  ],
+  "cta": {
+    "heading": {
+      "es": "Pasa del grupo a tu propia app de taxi",
+      "en": "Move from the group to your own taxi app"
+    },
+    "body": {
+      "es": "Con Cabgo tienes una app con tu marca para pasajeros y conductores, y un panel donde la base registra pedidos, asigna viajes y define las tarifas.",
+      "en": "With Cabgo you get an app with your brand for passengers and drivers, and a dashboard where dispatch enters orders, assigns trips and sets the fares."
+    },
+    "buttonLabel": {
+      "es": "Comenzar con Cabgo",
+      "en": "Get started with Cabgo"
+    },
+    "buttonHref": "/empezar"
+  },
+  "seo": {
+    "metaTitle": {
+      "es": "Taxi por WhatsApp: ordena tu grupo o pasa a app | Cabgo",
+      "en": "Taxi orders on WhatsApp: when to move to an app | Cabgo"
+    },
+    "metaDescription": {
+      "es": "Cómo repartir viajes de taxi por WhatsApp sin perder pedidos ni exponer domicilios, y qué señales indican que tu base ya necesita una app.",
+      "en": "How to hand out taxi trips on WhatsApp without losing orders or exposing addresses, and the signs that your company already needs an app."
+    }
+  },
+  "author": {
+    "name": "Equipo Cabgo",
+    "role": {
+      "es": "Plataforma de movilidad",
+      "en": "Mobility platform"
+    }
+  }
+}
