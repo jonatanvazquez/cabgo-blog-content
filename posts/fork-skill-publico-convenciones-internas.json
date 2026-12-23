@@ -250,19 +250,6 @@
       }
     },
     {
-      "type": "quote",
-      "text": {
-        "es": "La primera vez que salió una actualización del skill sobreescribí los archivos y perdí las instrucciones para mis zonas. Tardé un día en reconstruirlas de memoria. La segunda actualización ya la apliqué con el archivo del operador separado — diez minutos, sin conflictos, y mis convenciones quedaron intactas.",
-        "en": "The first time a skill update came out I overwrote the files and lost all the instructions I'd added for my zones. It took me a day to reconstruct them from memory. The second update I applied with the operator file already separate — ten minutes, no conflicts, and my conventions were untouched.",
-        "pt": "Na primeira vez que saiu uma atualização do skill, sobrescrevi os arquivos e perdi as instruções para as minhas zonas. Levei um dia para reconstruí-las de memória. A segunda atualização eu já apliquei com o arquivo do operador separado — dez minutos, sem conflitos, e minhas convenções ficaram intactas."
-      },
-      "attribution": {
-        "es": "Operador con 70 conductores activos en dos ciudades del Bajío",
-        "en": "Operator with 70 active drivers across two cities in the Bajío region",
-        "pt": "Operador com 70 motoristas ativos em duas cidades do Bajío"
-      }
-    },
-    {
       "type": "paragraph",
       "text": {
         "es": "El patrón de capas no es una práctica avanzada de desarrollo — es una decisión sobre dónde guarda el operador el conocimiento de su operación. El skill público de la plataforma resuelve la interfaz con el servidor MCP: qué herramientas existen, cómo se invocan, qué devuelven. El archivo de convenciones del operador resuelve el contexto de la operación específica: qué significan los datos que el skill devuelve en términos de esa ciudad, ese equipo y esos umbrales propios. Las dos capas responden preguntas distintas y, cuando viven en archivos distintos, se pueden actualizar de forma independiente sin que una afecte a la otra.",

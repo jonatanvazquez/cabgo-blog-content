@@ -282,19 +282,6 @@
       }
     },
     {
-      "type": "quote",
-      "text": {
-        "es": "El primer año revisaba el dashboard como un velocímetro: para saber si la operación estaba viva. Al año y medio lo simplifiqué a cuatro métricas con alertas automáticas. No reduje los datos disponibles — los mismos reportes siguen ahí. Pero dejé de revisar el panel completo cada mañana y empecé a recibir una notificación cuando algo específico salía del rango normal. En los tres meses siguientes, el tiempo de espera promedio bajó de 7.2 a 5.8 minutos porque las intervenciones llegaban a tiempo, no dos horas después del pico.",
-        "en": "In the first year I checked the dashboard like a speedometer: to know if the operation was alive. A year and a half in I simplified it to four metrics with automatic alerts. I didn't reduce the available data — the same reports are still there. But I stopped reviewing the full panel every morning and started receiving a notification when something specific left the normal range. In the following three months, average wait time dropped from 7.2 to 5.8 minutes because interventions arrived on time, not two hours after the peak.",
-        "pt": "No primeiro ano eu revisava o dashboard como um velocímetro: para saber se a operação estava viva. Com um ano e meio simplifiquei para quatro métricas com alertas automáticos. Não reduzi os dados disponíveis — os mesmos relatórios continuam ali. Mas deixei de revisar o painel completo toda manhã e passei a receber uma notificação quando algo específico saía da faixa normal. Nos três meses seguintes, o tempo de espera médio caiu de 7.2 para 5.8 minutos porque as intervenções chegavam a tempo, não duas horas depois do pico."
-      },
-      "attribution": {
-        "es": "Operador de plataforma de movilidad con cuatro ciudades activas en el norte de México",
-        "en": "Mobility platform operator with four active cities in northern Mexico",
-        "pt": "Operador de plataforma de mobilidade com quatro cidades ativas no norte do México"
-      }
-    },
-    {
       "type": "paragraph",
       "text": {
         "es": "El dashboard más útil en una operación de ride-hailing regional no es el que más métricas muestra — es el que ha eliminado todo lo que no produce una decisión diferente cuando cambia. Ese proceso de eliminación no ocurre automáticamente ni con la configuración por defecto de ninguna plataforma: requiere identificar, durante las primeras semanas con datos reales, qué números revisaste antes de actuar y cuáles consultaste después del hecho para confirmar lo que ya había pasado. La primera categoría merece estar al frente del dashboard. La segunda merece ir a un reporte mensual que el equipo revisa en junta, no en el momento en que el coordinador toma una decisión de operación.",

@@ -263,19 +263,6 @@
       }
     },
     {
-      "type": "quote",
-      "text": {
-        "es": "Usamos Google Maps para todo durante el primer año. Al llegar a 450 viajes diarios la factura de mapas era $1,100 dólares mensuales. Evaluamos tres meses si valía migrar a HERE solo para la app del conductor, dejando Google para el pasajero. La migración técnica tomó seis semanas pero redujo el costo total a $490 dólares al mes. Lo que no anticipamos fue una ventana de dos semanas donde los conductores reportaban que el GPS no seguía las calles correctas en dos colonias periféricas donde HERE tenía datos con menos detalle que Google. Se resolvió solo pero si hubiéramos lanzado la migración en diciembre, en la temporada alta, habría sido un problema más serio. Ahora hacemos las migraciones de proveedor en enero o febrero.",
-        "en": "We used Google Maps for everything through the first year. By the time we reached 450 daily trips, the maps bill was $1,100 a month. We spent three months evaluating whether to migrate to HERE just for the driver app, keeping Google for the passenger side. The technical migration took six weeks but brought total cost down to $490 per month. What we didn't anticipate was a two-week window where drivers reported GPS not snapping to the right streets in two peripheral neighborhoods where HERE's data had less detail than Google's. It resolved on its own as HERE updated coverage, but if we had launched the migration in December during peak season it would have been a more serious problem. Now we schedule all provider migrations for January or February.",
-        "pt": "Usamos o Google Maps para tudo durante o primeiro ano. Ao chegar a 450 corridas diárias a fatura de mapas era $1,100 dólares mensais. Avaliamos por três meses se valia migrar para o HERE só para o app do motorista, deixando o Google para o passageiro. A migração técnica levou seis semanas mas reduziu o custo total para $490 dólares por mês. O que não antecipamos foi uma janela de duas semanas em que os motoristas reportavam que o GPS não seguia as ruas corretas em dois bairros periféricos onde o HERE tinha dados com menos detalhe que o Google. Se resolveu sozinho, mas se tivéssemos lançado a migração em dezembro, na alta temporada, teria sido um problema mais sério. Agora fazemos as migrações de provedor em janeiro ou fevereiro."
-      },
-      "attribution": {
-        "es": "Operador de ride-hailing con más de 500 conductores activos en tres ciudades del centro de México",
-        "en": "Ride-hailing operator with more than 500 active drivers across three cities in central Mexico",
-        "pt": "Operador de ride-hailing com mais de 500 motoristas ativos em três cidades do centro do México"
-      }
-    },
-    {
       "type": "paragraph",
       "text": {
         "es": "La elección del proveedor de mapas no es una decisión técnica de arquitectura que el equipo de producto toma al inicio del proyecto y no vuelve a revisar. Es una decisión con consecuencias operativas directas: en la tasa de cancelaciones por ETA incorrecto, en el porcentaje de viajes fallidos por geocodificación inexacta en colonias periféricas, y en los costos de plataforma que a 400 viajes diarios pueden representar entre $200 y $700 USD de diferencia mensual dependiendo del proveedor y del mix de APIs. El operador que revisa esa decisión cuando ya tiene volumen real tiene los datos para tomarla correctamente; el que la optimiza en el mes uno con estimaciones de lo que espera que ocurra toma la decisión con información incompleta sobre el comportamiento real de los conductores y los pasajeros en sus ciudades específicas.",

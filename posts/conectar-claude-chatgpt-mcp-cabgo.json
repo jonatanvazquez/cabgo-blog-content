@@ -247,19 +247,6 @@
       }
     },
     {
-      "type": "quote",
-      "text": {
-        "es": "La primera conexión me tomó veinte minutos. El problema no fue el token ni el archivo de configuración — fue que las primeras respuestas del agente eran correctas pero genéricas: me daba datos del servidor que no reconocía como míos porque no tenía el tenantId cargado en las instrucciones del sistema. Cuando lo agregué, la siguiente consulta devolvió exactamente lo que esperaba ver.",
-        "en": "The first connection took me twenty minutes. The problem wasn't the token or the configuration file — it was that the agent's first responses were correct but generic: it gave me server data I didn't recognize as my own because I hadn't loaded the tenantId into the system instructions. When I added it, the next query returned exactly what I expected to see.",
-        "pt": "A primeira conexão me levou vinte minutos. O problema não foi o token nem o arquivo de configuração — foi que as primeiras respostas do agente eram corretas, mas genéricas: ele me dava dados do servidor que eu não reconhecia como meus porque não tinha o tenantId carregado nas instruções do sistema. Quando o adicionei, a consulta seguinte devolveu exatamente o que eu esperava ver."
-      },
-      "attribution": {
-        "es": "Operador con 60 conductores activos en dos ciudades del centro de México",
-        "en": "Operator with 60 active drivers across two cities in central Mexico",
-        "pt": "Operador com 60 motoristas ativos em duas cidades do centro do México"
-      }
-    },
-    {
       "type": "paragraph",
       "text": {
         "es": "La conexión entre el cliente de agente y el servidor MCP de Cabgo no es el paso que determina si el agente será útil en la operación diaria — es la condición mínima para llegar a ese punto. Lo que determina si el agente produce resultados que el equipo usa de verdad es el contexto que se carga en las instrucciones del sistema en esa misma tarde de instalación. Un canal técnicamente activo sin contexto de operación es acceso a datos sin el marco que les da sentido: el agente responde, el servidor responde, pero las respuestas no se anclan a la realidad específica de esa operación, con esas zonas, esos conductores y esos parámetros de normalidad propios. Los cuatro elementos descritos — tenantId, zonas, umbrales de normalidad, criterio de escalación — son suficientes para que la primera semana de trabajo ya produzca diagnósticos específicos, no respuestas que cualquier asistente sin acceso a los datos reales podría dar sobre cualquier operación de movilidad.",

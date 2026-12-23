@@ -256,19 +256,6 @@
       }
     },
     {
-      "type": "quote",
-      "text": {
-        "es": "Llevaba dos meses con un chat para taxi y otro para delivery porque asumía que el agente se iba a confundir si mezclaba las dos apps en la misma conversación. Cuando entendí cómo funciona el tenantId, consolidé todo en una sola sesión fija en Claude Desktop. Lo único que cambié fue agregar el nombre de la app y el tenant al inicio de cada bloque de prompts. Ahora tardo menos tiempo revisando el estado de las dos verticales que lo que tardaba antes en cambiar entre ventanas.",
-        "en": "I spent two months with one chat for taxi and another for delivery because I assumed the agent would get confused if I mixed both apps in the same conversation. Once I understood how the tenantId works, I consolidated everything into a single fixed session in Claude Desktop. The only thing I changed was adding the app name and tenant at the start of each prompt block. Now I spend less time reviewing both verticals' status than I used to spend switching between windows.",
-        "pt": "Passei dois meses com um chat para táxi e outro para delivery porque presumia que o agente iria se confundir se eu misturasse os dois apps na mesma conversa. Quando entendi como o tenantId funciona, consolidei tudo em uma única sessão fixa no Claude Desktop. A única coisa que mudei foi adicionar o nome do app e o tenant no início de cada bloco de prompts. Agora levo menos tempo revisando o status dos dois verticais do que levava antes para trocar entre janelas."
-      },
-      "attribution": {
-        "es": "Operadora con taxi y delivery activos en dos ciudades del noroeste de México",
-        "en": "Operator running taxi and delivery across two cities in northwest Mexico",
-        "pt": "Operadora com táxi e delivery ativos em duas cidades do noroeste do México"
-      }
-    },
-    {
       "type": "heading",
       "level": 2,
       "id": "resumen-diario-multi-tenant",

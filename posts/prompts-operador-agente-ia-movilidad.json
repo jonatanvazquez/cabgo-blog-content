@@ -381,19 +381,6 @@
       }
     },
     {
-      "type": "quote",
-      "text": {
-        "es": "Antes perdía 20 minutos cada mañana preguntándole cosas al agente y ajustando el formato de la respuesta para poder mandarla al equipo. Cuando guardé el prompt de resumen de turno en las instrucciones de Claude Desktop, ese tiempo bajó a 3 minutos. El agente ahora sabe exactamente qué quiero sin que yo tenga que explicarlo de nuevo cada día.",
-        "en": "I used to lose 20 minutes every morning asking the agent things and adjusting the response format so I could send it to the team. When I saved the shift summary prompt to Claude Desktop's instructions, that time dropped to 3 minutes. The agent now knows exactly what I want without me having to explain it again every day.",
-        "pt": "Antes eu perdia 20 minutos toda manhã perguntando coisas ao agente e ajustando o formato da resposta para poder mandá-la à equipe. Quando guardei o prompt de resumo de turno nas instruções do Claude Desktop, esse tempo caiu para 3 minutos. O agente agora sabe exatamente o que eu quero sem que eu precise explicar de novo todo dia."
-      },
-      "attribution": {
-        "es": "Operador con 88 conductores activos en dos ciudades del norte de México",
-        "en": "Operator with 88 active drivers across two cities in northern Mexico",
-        "pt": "Operador com 88 motoristas ativos em duas cidades do norte do México"
-      }
-    },
-    {
       "type": "paragraph",
       "text": {
         "es": "La diferencia entre un agente que el operador usa todos los días y uno que abre cuando recuerda que existe no está en el agente — está en si el operador tiene una rutina construida alrededor de él. Esa rutina empieza con un conjunto pequeño de prompts que producen output consistente: el suficiente para que la revisión diaria tome 5 minutos en lugar de 30, y para que el cierre semanal no sea una tarea que se pospone indefinidamente. Los cinco prompts de este artículo cubren los casos de uso más frecuentes en operaciones de tamaño mediano. Cuatro semanas de uso constante son suficientes para que el operador sepa cuáles adaptar y cuáles nuevos agregar a su biblioteca.",

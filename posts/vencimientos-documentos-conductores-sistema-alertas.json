@@ -215,17 +215,6 @@
       }
     },
     {
-      "type": "quote",
-      "text": {
-        "es": "Durante siete meses, uno de mis conductores más activos — el que tenía la calificación más alta de la flota — operó con la licencia vencida. Ni él ni yo lo sabíamos. Lo descubrimos cuando una patrulla lo paró durante un viaje con pasajero. El conductor perdió el vehículo por tres días, el pasajero nunca volvió a usar la plataforma y yo tuve que explicarle a la aseguradora por qué no tenía un proceso de verificación. Desde ese mes tengo la hoja de vencimientos. Son cuatro horas de carga inicial. En dos años de tenerla no he vuelto a tener ese problema, y tres veces evité que un conductor con seguro próximo a vencer siguiera operando sin saberlo.",
-        "en": "For seven months, one of my most active drivers — the one with the highest rating in the fleet — operated with an expired license. Neither of us knew. We found out when a patrol stopped him during a trip with a passenger. The driver lost the vehicle for three days, the passenger never used the platform again, and I had to explain to the insurer why I had no verification process. Since that month I've had the expiry spreadsheet. It's four hours of initial setup. In two years of having it I've never had that problem again, and three times I prevented a driver with an insurance expiry coming up from continuing to operate without knowing it."
-      },
-      "attribution": {
-        "es": "Operador con 38 meses de operación en una ciudad de 190,000 habitantes en Veracruz, México",
-        "en": "Operator with 38 months of operation in a city of 190,000 in Veracruz, Mexico"
-      }
-    },
-    {
       "type": "paragraph",
       "text": {
         "es": "El seguimiento de vencimientos de documentos no es el proceso operativo más urgente en el día a día de una operación de ride-hailing regional — y esa es exactamente la razón por la que la mayoría de los operadores no lo construye hasta que el primer vencimiento ignorado produce consecuencias. El costo de construirlo es bajo: 3 a 5 horas de carga inicial y 5 minutos semanales de revisión. El costo de no tenerlo es asimétrico: cero en el 95% de los meses en que ningún documento vence en mal momento, y muy alto en el 5% en que vence exactamente cuando peor conviene. La estructura del problema hace que el sistema sea siempre mejor que la memoria personal del coordinador — no porque el coordinador sea descuidado, sino porque ninguna memoria humana fue diseñada para manejar 200 fechas de vencimiento en cinco categorías de documento con actualizaciones asíncronas.",

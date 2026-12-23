@@ -265,19 +265,6 @@
       }
     },
     {
-      "type": "quote",
-      "text": {
-        "es": "Cuando empecé a revisar el percentil 90 del tiempo de espera en lugar del promedio, encontré un corredor con esperas de veinte minutos los viernes por la tarde que el promedio semanal dejaba completamente invisible. Eso explicaba por qué los pasajeros que viajaban conmigo de lunes a jueves seguían usando la plataforma, pero los del viernes tarde no volvían. Era un problema de un corredor en un horario, no de toda la operación. Esa lectura cambió cómo distribuyo los conductores antes de ese pico.",
-        "en": "When I started checking the 90th percentile wait time instead of the average, I found a corridor with twenty-minute waits on Friday afternoons that the weekly average hid completely. That explained why passengers riding with me Monday through Thursday kept using the platform, but Friday evening riders didn't come back. It was a single-corridor, single-time-slot problem, not an operation-wide one. That reading changed how I position drivers before that peak.",
-        "pt": "Quando comecei a revisar o percentil 90 do tempo de espera em vez da média, encontrei um corredor com esperas de vinte minutos nas sextas à tarde que a média semanal deixava completamente invisível. Isso explicava por que os passageiros que viajavam comigo de segunda a quinta continuavam usando a plataforma, mas os de sexta à tarde não voltavam. Era um problema de um corredor em um horário, não de toda a operação. Essa leitura mudou como eu distribuo os motoristas antes desse pico."
-      },
-      "attribution": {
-        "es": "Operador con dos años y medio de operación en el centro de México",
-        "en": "Operator with two and a half years of operation in central Mexico",
-        "pt": "Operador com dois anos e meio de operação no centro do México"
-      }
-    },
-    {
       "type": "paragraph",
       "text": {
         "es": "El tiempo de espera solo describe la experiencia real de la demanda cuando se lee como distribución con foco en los percentiles altos y en las franjas de mayor uso — no como el número de resumen que aparece en el panel. El operador que mide la espera por franja horaria y por corredor tiene acceso a un diagnóstico que explica caídas de recurrencia que ningún otro indicador individual puede atribuir a una causa concreta: no fue una mala calificación, no fue una cancelación del conductor — fue esperar quince minutos el viernes a las siete de la tarde cuando la semana anterior habían esperado cuatro. Esa diferencia, invisible en el promedio, es visible en el percentil 90 del corredor correcto.",

@@ -285,19 +285,6 @@
       }
     },
     {
-      "type": "quote",
-      "text": {
-        "es": "Cuando lanzamos en nuestra ciudad, la red cae los viernes en la tarde porque la demanda de datos en las colonias donde operamos es muy alta en ese horario. Teníamos entre tres y cinco viajes por hora que el conductor aceptaba pero el sistema no registraba — el conductor insistía en que lo había tomado, el pasajero decía que nunca llegó nadie. Lo resolvimos con un retry de tres intentos en la confirmación de aceptación y un mensaje claro de 'confirmando viaje' que le da al conductor certeza de que el sistema recibió su respuesta. Los viajes con estado inconsistente bajaron de cinco por turno a menos de uno por semana. El cambio no fue hacer la app offline — fue hacer ese punto específico del flujo más resiliente.",
-        "en": "When we launched in our city, the network drops every Friday afternoon because data demand in the neighborhoods where we operate is very high at that hour. We were losing three to five trips per hour where the driver had accepted but the system never recorded it — the driver insisting they had taken it, the passenger saying no one ever arrived. We fixed it with a three-attempt retry on the acceptance confirmation and a clear 'confirming trip' message that gives the driver certainty the system received their response. Trips with inconsistent state dropped from five per shift to under one per week. The change wasn't making the app offline — it was making that specific point in the flow more resilient.",
-        "pt": "Quando lançamos na nossa cidade, a rede cai nas sextas à tarde porque a demanda de dados nos bairros onde operamos é muito alta nesse horário. Tínhamos entre três e cinco corridas por hora que o motorista aceitava, mas o sistema não registrava — o motorista insistia que tinha pegado, o passageiro dizia que nunca chegou ninguém. Resolvemos com um retry de três tentativas na confirmação de aceitação e uma mensagem clara de 'confirmando corrida' que dá ao motorista a certeza de que o sistema recebeu sua resposta. As corridas com estado inconsistente caíram de cinco por turno para menos de uma por semana. A mudança não foi tornar o app offline — foi tornar aquele ponto específico do fluxo mais resiliente."
-      },
-      "attribution": {
-        "es": "Operador de plataforma de movilidad con 120 conductores activos en una ciudad media de Oaxaca",
-        "en": "Mobility platform operator with 120 active drivers in a mid-size city in Oaxaca",
-        "pt": "Operador de plataforma de mobilidade com 120 motoristas ativos em uma cidade média de Oaxaca"
-      }
-    },
-    {
       "type": "paragraph",
       "text": {
         "es": "La resiliencia de conectividad en ride-hailing es un problema concreto con soluciones concretas. Las plataformas que lo resuelven bien no construyen un sistema offline universal — identifican los tres momentos del flujo donde una pérdida de conexión produce un viaje perdido, un trayecto incompleto o un cierre fallido, y construyen las capas de retry, buffer y confirmación diferida exactamente en esos puntos. Lo demás puede fallar de forma degradada sin que ningún viaje activo se pierda. Esa distinción — resiliencia selectiva en los puntos críticos, no offline-first para todo — es lo que convierte la promesa técnica en una operación que funciona cuando el conductor baja al estacionamiento subterráneo a recoger a un pasajero en una colonia con señal inconsistente.",

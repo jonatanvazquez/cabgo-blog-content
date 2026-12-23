@@ -92,8 +92,7 @@ Follow this skeleton unless the piece demands a different shape:
 5. **CTA** — let the Next.js layout render it from `post.cta`.
 
 **Length**: 1500-2000 words per locale, parallel not literal.
-**Tone**: professional, opinionated, data-backed with plausible ranges
-("$2,500-4,500 USD/mes", "12-18 months"). Spanish uses "tú", not "usted".
+**Tone**: professional, opinionated. Spanish uses "tú", not "usted".
 
 **Brand name**: "Cabgo" (lowercase after C in prose). Never "CabGoAI" or
 "CabGo". In competitor comparisons, refer to Cabgo as "the platform" — the
@@ -102,7 +101,10 @@ explicit brand mention is for the CTA.
 **Anti-patterns to avoid**:
 
 - Buzzwords: "revolucionario", "disruptivo", "ecosistema completo".
-- Invented stats. If a number appears, use plausible defensible ranges.
+- Invented stats. A figure about results, operators or the market needs a source you can link. No source, no figure
+  (Legal u10822, 2026-12-23). Worked examples are fine if the text says they are examples.
+- Saying how long setup or publishing takes ("in weeks", "in 30 days"), offering the source code, "0% commission" or
+  "you keep the revenue" (Legal u10758, 2026-12-23).
 - H2s like "Introducción" / "Problema" / "Solución". Each H2 earns its
   title by promising something concrete.
 - Closing with "¿Listo para empezar?" — the CTA component handles that.

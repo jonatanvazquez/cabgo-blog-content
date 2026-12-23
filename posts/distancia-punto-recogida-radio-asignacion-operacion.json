@@ -189,19 +189,6 @@
       }
     },
     {
-      "type": "quote",
-      "text": {
-        "es": "Tenía el radio configurado en 6 kilómetros desde el lanzamiento. Pensé que así garantizaba disponibilidad. El agente me mostró que el percentil 75 de distancia de recogida en la zona sur entre las 10:00 y las 16:00 era de 5.8 kilómetros, y que el 24% de las solicitudes de esa franja tenían al menos un rechazo. Reduje el radio de primera oferta a 3.5 kilómetros en esa zona y franja. La tasa de rechazo bajó al 9% en dos semanas y el tiempo de espera mediano pasó de 11 a 6 minutos. El volumen de solicitudes sin conductor disponible no aumentó porque había suficientes conductores dentro del radio reducido —simplemente no eran los que el sistema estaba encontrando antes.",
-        "en": "I had the radius set at 6 kilometers since launch. I thought that guaranteed availability. The agent showed me that the 75th percentile pickup distance in the southern zone between 10:00 a.m. and 4:00 p.m. was 5.8 kilometers, and that 24% of requests in that slot had at least one rejection. I reduced the first-offer radius to 3.5 kilometers in that zone and slot. The rejection rate dropped to 9% in two weeks and median wait time went from 11 to 6 minutes. The volume of requests with no available driver didn't increase because there were enough drivers within the reduced radius — they just weren't the ones the system was finding before.",
-        "pt": "Eu tinha o raio configurado em 6 quilômetros desde o lançamento. Achei que isso garantia disponibilidade. O agente me mostrou que o percentil 75 de distância de embarque na zona sul entre 10h e 16h era de 5,8 quilômetros, e que 24% das solicitações dessa faixa tinham ao menos uma rejeição. Reduzi o raio de primeira oferta para 3,5 quilômetros nessa zona e faixa. A taxa de rejeição caiu para 9% em duas semanas e o tempo de espera mediano passou de 11 para 6 minutos. O volume de solicitações sem motorista disponível não aumentou porque havia motoristas suficientes dentro do raio reduzido —simplesmente não eram os que o sistema estava encontrando antes."
-      },
-      "attribution": {
-        "es": "Operador con dos años de operación en una ciudad de 280,000 habitantes en Querétaro, México",
-        "en": "Operator with two years of operation in a city of 280,000 in Querétaro, Mexico",
-        "pt": "Operador com dois anos de operação em uma cidade de 280.000 habitantes em Querétaro, México"
-      }
-    },
-    {
       "type": "heading",
       "level": 2,
       "id": "implementar-cambio-radio-sin-degradar-cobertura",

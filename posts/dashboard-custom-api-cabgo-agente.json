@@ -244,19 +244,6 @@
       }
     },
     {
-      "type": "quote",
-      "text": {
-        "es": "Lo que me sorprendió no fue que el agente generara el código — era lo que esperaba. Lo que no esperaba era que lo depurara con los datos reales de mi operación en la misma sesión. Me señaló que el endpoint de viajes paginaba en grupos de cincuenta y que mi primera versión solo mostraba la primera página. Lo corregí en diez minutos.",
-        "en": "What surprised me wasn't that the agent generated the code — I expected that. What I didn't expect was that it would debug it against my operation's real data in the same session. It flagged that the trips endpoint paginated in groups of fifty and my first version only showed the first page. I fixed it in ten minutes.",
-        "pt": "O que me surpreendeu não foi o agente gerar o código — era o que eu esperava. O que eu não esperava era que ele o depurasse com os dados reais da minha operação na mesma sessão. Ele me apontou que o endpoint de corridas paginava em grupos de cinquenta e que minha primeira versão só mostrava a primeira página. Corrigi em dez minutos."
-      },
-      "attribution": {
-        "es": "Integrador que construyó un panel de métricas de conductores para una operación de 120 unidades en el sureste de México",
-        "en": "Integrator who built a driver metrics panel for a 120-unit operation in southeastern Mexico",
-        "pt": "Integrador que construiu um painel de métricas de motoristas para uma operação de 120 unidades no sudeste do México"
-      }
-    },
-    {
       "type": "paragraph",
       "text": {
         "es": "Un dashboard custom sobre la API de Cabgo no requiere un sprint de desarrollo — requiere una tarde con un agente bien configurado y un formato de output definido antes de empezar. La parte que el agente no reemplaza es la más importante: decidir qué vista le falta al equipo y cuánto daño operativo produce no tenerla. Ese diagnóstico siempre viene del operador que conoce su turno, no del integrador que conoce la API. Cuando las dos piezas se juntan — el operador que sabe qué necesita ver y el integrador que sabe cómo pedírselo a la API — el agente convierte esa conversación en código ejecutable en el mismo tiempo en que antes se habría redactado el brief.",
