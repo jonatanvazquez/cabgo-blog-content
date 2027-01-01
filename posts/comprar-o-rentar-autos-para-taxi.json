@@ -1,0 +1,324 @@
+{
+  "slug": "comprar-o-rentar-autos-para-taxi",
+  "category": "strategy",
+  "title": {
+    "es": "Comprar o rentar autos para taxi: la cuenta que te dice cuál conviene",
+    "en": "Buying or renting cars for taxi work: the math that tells you which one fits"
+  },
+  "excerpt": {
+    "es": "Contado, crédito o renta: cómo comparar los tres caminos por los días que el coche debe trabajar, qué revisar en un usado y qué leer en el contrato.",
+    "en": "Cash, credit or rental: how to compare the three routes by the days the car must work, what to check in a used car and what to read in the contract."
+  },
+  "heroImage": "https://raw.githubusercontent.com/jonatanvazquez/cabgo-blog-content/main/images/comprar-o-rentar-autos-para-taxi.jpg",
+  "heroImageAlt": {
+    "es": "Ilustración isométrica de una balanza con un taxi y una llave en un plato y otro auto con un calendario en el otro, junto a una mesa con calculadora y monedas",
+    "en": "Isometric illustration of a scale with a taxi and a key on one pan and another car with a calendar on the other, next to a table with a calculator and coins"
+  },
+  "heroImagePrompt": "Isometric scene: a large balance scale in the center; on the left pan, a sedan with a plain blank roof light and a big key beside it; on the right pan, an identical sedan next to a plain blank calendar grid; in front, a small desk with a calculator with blank buttons and two neat stacks of coins. All signs, plates, screens and pages are blank. No people, no text, no letters, no numbers, no logos.",
+  "publishedAt": "2027-01-01",
+  "readingMinutes": 8,
+  "keywords": {
+    "es": [
+      "comprar o rentar autos para taxi",
+      "renta de autos para taxi",
+      "comprar un taxi a crédito",
+      "auto usado para taxi qué revisar",
+      "cuánto cuesta un taxi propio",
+      "contrato de renta de auto para taxi",
+      "flota de taxis propia"
+    ],
+    "en": [
+      "buying or renting cars for taxi",
+      "taxi car rental",
+      "buy a taxi on credit",
+      "used car for taxi checklist",
+      "cost of owning a taxi",
+      "taxi rental contract",
+      "own taxi fleet"
+    ]
+  },
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Comprar o rentar autos para taxi parece una pregunta sobre el precio del coche, pero la respuesta depende de otra cosa: cuántos días al mes va a trabajar. Un vehículo que sale a la calle casi todos los días aguanta un crédito. El mismo vehículo, con una semana parado por falta de chofer o por una visita al taller, convierte la mensualidad en una deuda que pagas de tu bolsillo.",
+        "en": "Buying or renting cars for taxi work looks like a question about the price of the car, but the answer depends on something else: how many days a month it will work. A vehicle that goes out almost every day can carry a loan. The same vehicle, idle for a week because there is no driver or because it is in the shop, turns the monthly payment into a debt you cover out of your own pocket."
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Esta guía es para el dueño de una base o de una flota pequeña que ya decidió poner uno o varios coches propios a trabajar y no sabe cómo conseguirlos. Compara tres caminos, pagar de contado, comprar a crédito y rentar, con una misma cuenta para los tres. También explica qué revisar en un auto usado y qué leer en un contrato de renta antes de firmarlo.",
+        "en": "This guide is for the owner of a taxi base or a small fleet who has already decided to put one or more of their own cars to work and is unsure how to get them. It compares three routes, paying cash, buying on credit and renting, with the same math for all three. It also explains what to check in a used car and what to read in a rental contract before signing it."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "viajes-antes-que-coche",
+      "text": {
+        "es": "Primero comprueba que el coche tendrá trabajo y chofer",
+        "en": "First make sure the car will have work and a driver"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Un coche más no trae clientes. Sólo sirve si hoy pierdes viajes por no tener quién los atienda. Revisa tu registro de las últimas cuatro semanas y marca las solicitudes que rechazaste o que se cancelaron por la espera. Si se concentran en un horario, quizá te baste con que un conductor cambie su turno. Si aparecen repartidas durante el día, y además tienes gente pidiendo entrar a trabajar, el coche tiene sentido.",
+        "en": "One more car does not bring customers. It only helps if today you are losing trips because nobody is free to take them. Go through your records for the last four weeks and mark the requests you turned down or that were canceled because of the wait. If they cluster around one time of day, having a driver change shifts may be enough. If they are spread across the day, and you also have people asking to join, the car makes sense."
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "El segundo requisito es la persona. Antes de hablar con una agencia, ten el nombre de quien lo va a manejar y el de un suplente. Muchas flotas pequeñas compran primero y buscan chofer después, y durante esas semanas el auto no produce nada, aunque el seguro y la mensualidad sí corren. Pregunta también en tu oficina de transporte qué modelo, antigüedad y permiso se exigen para dar servicio, porque un coche barato que no cumple no es una ganga.",
+        "en": "The second requirement is the person. Before talking to a dealer, have the name of whoever will drive it and the name of a substitute. Many small fleets buy first and look for a driver later, and during those weeks the car earns nothing, although the insurance and the loan payment keep running. Also ask your transport office which model, age and permit are required to provide service, because a cheap car that does not qualify is no bargain."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "tres-caminos",
+      "text": {
+        "es": "Contado, crédito o renta: qué ganas y qué arriesgas",
+        "en": "Cash, credit or rental: what you gain and what you risk"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Pagar de contado es el camino más barato en total y el que mejor soporta un mes malo, porque nadie te cobra si el coche se queda parado. Su riesgo es quedarte sin reserva. Si gastas todos tus ahorros en el vehículo y a los dos meses falla la transmisión, tendrás un activo que no puedes reparar. Una regla prudente es no comprar de contado si después de pagar no te queda dinero para una reparación grande y dos meses de gastos.",
+        "en": "Paying cash is the cheapest route overall and the one that best survives a bad month, because nobody bills you if the car sits idle. Its risk is running out of reserves. If you spend all your savings on the vehicle and the transmission fails two months later, you will have an asset you cannot repair. A prudent rule is not to pay cash if, after paying, you have no money left for one major repair and two months of expenses."
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "El crédito te deja empezar con menos dinero, a cambio de un pago fijo que no pregunta cómo te fue. Pide siempre la suma completa de lo que vas a pagar, con enganche, intereses, comisiones y seguros obligatorios, y no sólo la mensualidad. Confirma además que el financiamiento permite usar el auto como taxi: hay contratos y pólizas que lo limitan al uso particular, y descubrirlo después de un choque sale carísimo.",
+        "en": "Credit lets you start with less money, in exchange for a fixed payment that does not ask how your month went. Always request the full sum you will pay, including down payment, interest, fees and mandatory insurance, and not just the monthly figure. Confirm as well that the financing allows the car to be used as a taxi: some contracts and policies restrict it to private use, and finding that out after a crash is extremely expensive."
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Rentar cuesta más por mes que usar un coche ya pagado, pero traslada parte del riesgo a otro. Puedes probar un turno nuevo o una zona nueva y devolver el vehículo si no funciona. Lo que entregas a cambio es el valor final: después de años de renta no te queda nada que vender. Por eso suele servir como prueba o como refuerzo de temporada, y pierde atractivo cuando el trabajo ya es estable.",
+        "en": "Renting costs more per month than running a car that is already paid for, but it shifts part of the risk to someone else. You can test a new shift or a new area and return the vehicle if it does not work out. What you give up in exchange is the final value: after years of renting you have nothing left to sell. That is why it tends to work as a trial or as seasonal reinforcement, and loses its appeal once the work is stable."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "la-cuenta-por-dia",
+      "text": {
+        "es": "La cuenta que decide: cuántos días debe salir el coche",
+        "en": "The math that decides: how many days the car must go out"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Compara los tres caminos con una pregunta: ¿cuántos días de trabajo necesito para pagar este coche cada mes? Un ejemplo con números inventados. El auto cuesta 200,000 pesos y esperas venderlo en 80,000 dentro de cuatro años. El seguro y el mantenimiento suman 2,700 al mes. El chofer paga la gasolina y te entrega 350 pesos por cada día que trabaja.",
+        "en": "Compare the three routes with one question: how many working days do I need to pay for this car each month? Here is an example with made-up figures. The car costs 200,000 pesos and you expect to sell it for 80,000 in four years. Insurance and maintenance add up to 2,700 a month. The driver pays for fuel and hands you 350 pesos for each day worked."
+      }
+    },
+    {
+      "type": "list",
+      "style": "bullet",
+      "intro": {
+        "es": "Con esos datos inventados, cada mes queda así:",
+        "en": "With those made-up figures, each month looks like this:"
+      },
+      "items": {
+        "es": [
+          "Contado: 2,700 de gastos más 2,500 que el coche pierde de valor, 5,200 pesos. Se cubre con 15 días.",
+          "Crédito, con 50,000 de enganche y 48 pagos de 5,200: más los 2,700 de gastos, salen 7,900. Se cubre con 23 días.",
+          "Renta de 6,500 con seguro y mantenimiento incluidos: se cubre con 19 días."
+        ],
+        "en": [
+          "Cash: 2,700 in expenses plus 2,500 the car loses in value, 5,200 pesos. Covered with 15 days.",
+          "Credit, with 50,000 down and 48 payments of 5,200: plus the 2,700 in expenses, 7,900 goes out. Covered with 23 days.",
+          "Rental at 6,500 with insurance and maintenance included: covered with 19 days."
+        ]
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Las tres cifras no miden exactamente lo mismo. En el contado se reparte lo que el coche se devalúa, aunque ese dinero no salga cada mes; en el crédito y la renta se cuenta lo que pagas de verdad mes a mes, sin el enganche. Sirven para saber cuánta presión pone cada camino sobre tu caja, que es lo que suele hundir a una flota pequeña.",
+        "en": "The three figures do not measure exactly the same thing. For cash, the car's loss of value is spread out, even though that money does not leave each month; for credit and rental, it counts what you truly pay month by month, without the down payment. They show how much pressure each route puts on your cash, which is what usually sinks a small fleet."
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Ahora supón que el coche trabaja 21 días porque estuvo unos en el taller y el chofer faltó otros. Entran 7,350 pesos. De contado te sobran 2,150, con la renta 850, y con el crédito te faltan 550 que tendrás que poner tú. Con 26 días, en cambio, entran 9,100 y los tres caminos dejan algo. El crédito no es malo: es el que menos perdona los días parados mientras dura.",
+        "en": "Now suppose the car works 21 days because it spent a few in the shop and the driver missed others. 7,350 pesos come in. With cash you have 2,150 left over, with the rental 850, and with credit you are 550 short, which you will have to cover. With 26 days, on the other hand, 9,100 come in and all three routes leave something. Credit is not bad: it is the one that least forgives idle days while it lasts."
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Mira también el final de la historia. En el ejemplo, a los cuatro años quien compró a crédito pagó 299,600 pesos entre enganche y mensualidades, y conserva un coche que todavía vale algo. Quien rentó no tiene coche, aunque tampoco puso enganche ni cargó con las reparaciones. Repite la cuenta con cotizaciones reales de tu ciudad y usa los días que tus coches trabajaron de verdad el mes pasado, no los que te gustaría.",
+        "en": "Look at the end of the story too. In the example, after four years whoever bought on credit has paid 299,600 pesos between the down payment and the installments, and keeps a car that is still worth something. Whoever rented has no car, although they never made a down payment or carried the repairs. Run the math again with real quotes from your city, and use the days your cars truly worked last month, not the ones you would like."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "nuevo-o-usado",
+      "text": {
+        "es": "Nuevo o usado: compra el coche más fácil de reparar",
+        "en": "New or used: buy the car that is easiest to repair"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "En un taxi importa menos la marca que la rapidez con que vuelve a la calle. Antes de escoger modelo, habla con tu mecánico y con dos refaccionarias: pregunta cuánto cuestan el embrague, los amortiguadores y las balatas, y si los tienen en existencia o hay que pedirlos. Un coche común en tu ciudad se arregla el mismo día con más facilidad que uno bonito cuya pieza viene de lejos. Repetir modelo en toda la flota ayuda, porque aprendes sus fallas y puedes guardar las piezas que más se gastan.",
+        "en": "In a taxi the brand matters less than how quickly it gets back on the road. Before choosing a model, talk to your mechanic and two parts stores: ask what the clutch, the shock absorbers and the brake pads cost, and whether they are in stock or must be ordered. A car that is common in your city is easier to fix the same day than a pretty one whose part comes from far away. Sticking to one model across the fleet helps, because you learn its weak points and can keep the parts that wear out most."
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "El auto nuevo trae garantía, aunque conviene leer si la conserva cuando se usa para transporte de pasajeros. El usado cuesta menos y ya perdió buena parte de su valor, pero traslada a tus manos lo que el dueño anterior no cuenta. Si vas por el usado, nunca cierres el trato el mismo día ni de noche, y llévalo a un mecánico que no conozca al vendedor.",
+        "en": "A new car comes with a warranty, although it is worth reading whether it still applies when the car is used to carry passengers. A used one costs less and has already lost much of its value, but it puts in your hands whatever the previous owner does not mention. If you go for used, never close the deal the same day or at night, and take it to a mechanic who does not know the seller."
+      }
+    },
+    {
+      "type": "list",
+      "style": "bullet",
+      "intro": {
+        "es": "Antes de pagar un coche usado, comprueba:",
+        "en": "Before paying for a used car, check:"
+      },
+      "items": {
+        "es": [
+          "Que el número de serie coincida en el auto, la factura y los papeles de circulación.",
+          "Que no tenga adeudos, multas, reporte de robo ni un crédito pendiente.",
+          "Arranque en frío, humo del escape, fugas y temperatura después de media hora de manejo.",
+          "Señales de choque: pintura de distinto tono, puertas que no cierran parejo, soldaduras.",
+          "Cinturones y bolsas de aire completos, también en el asiento trasero.",
+          "Cajuela y espacio trasero suficientes para los pasajeros que sueles llevar."
+        ],
+        "en": [
+          "That the serial number matches on the car, the invoice and the registration papers.",
+          "That it has no unpaid taxes, fines, theft report or outstanding loan.",
+          "Cold start, exhaust smoke, leaks and temperature after half an hour of driving.",
+          "Signs of a crash: paint in different shades, doors that do not close evenly, weld marks.",
+          "Seat belts and airbags all in place, including in the back seat.",
+          "A trunk and back seat large enough for the passengers you usually carry."
+        ]
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "contrato-de-renta",
+      "text": {
+        "es": "Qué leer en el contrato de renta antes de firmar",
+        "en": "What to read in the rental contract before signing"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "El precio mensual es la parte más visible del contrato y la que menos problemas causa. Los problemas vienen de lo demás. Busca por escrito si se permite el servicio de taxi, quiénes pueden manejar, cuántos kilómetros incluye y cuánto cuesta cada uno de más. Un taxi recorre en un mes lo que un particular en varios, así que un límite de kilómetros pensado para una familia puede duplicarte la cuenta.",
+        "en": "The monthly price is the most visible part of the contract and the one that causes the fewest problems. The problems come from everything else. Look for it in writing: whether taxi service is allowed, who may drive, how many kilometers are included and what each extra one costs. A taxi covers in one month what a private driver covers in several, so a mileage limit designed for a family can double your bill."
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Pregunta después qué ocurre cuando el coche no anda. ¿Te prestan otro? ¿Sigues pagando mientras está en el taller? ¿Quién paga el deducible en un choque y cuánto es? ¿Con cuánta anticipación puedes devolverlo y qué penalización hay? Si el arrendador contesta de palabra, pídele que lo agregue al contrato. El día que lo recibas, toma fotos de cada lado, del interior y del tablero con el kilometraje, y haz lo mismo al entregarlo.",
+        "en": "Then ask what happens when the car is not running. Do they lend you another one? Do you keep paying while it is in the shop? Who pays the deductible after a crash and how much is it? How much notice must you give to return it and what is the penalty? If the rental company answers verbally, ask for it to be added to the contract. On the day you receive the car, take photos of each side, the interior and the dashboard with the mileage, and do the same when you return it."
+      }
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "text": {
+        "es": "Ten cuidado con la «renta con opción a compra» que se acuerda de palabra. Si los pagos van a terminar en que el coche sea tuyo, el contrato debe decir el precio final, cuánto de cada pago se abona y quién es el dueño mientras tanto. Que lo revise un abogado de tu localidad.",
+        "en": "Be careful with a \"rent to own\" deal agreed verbally. If the payments are meant to end with the car being yours, the contract must state the final price, how much of each payment counts toward it and who owns the car in the meantime. Have a local lawyer review it."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "crecer-de-uno-en-uno",
+      "text": {
+        "es": "Crece de uno en uno, con una reserva por coche",
+        "en": "Grow one at a time, with a reserve for each car"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Comprar tres coches juntos puede darte un mejor precio y también tres problemas el mismo mes. Pon el primero a trabajar y espera a que complete un ciclo entero: un servicio mayor, un cambio de llantas, una ausencia del chofer. Entonces sabrás cuánto deja de verdad. Si después de eso cubre su costo y todavía rechazas viajes, el segundo coche se decide con datos.",
+        "en": "Buying three cars together may get you a better price, and also three problems in the same month. Put the first one to work and wait until it has been through a full cycle: a major service, a set of tires, a driver's absence. Then you will know what it really leaves. If after that it covers its cost and you are still turning down trips, the second car is decided with data."
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Aparta una cantidad fija por cada día que el auto salga y guárdala en una cuenta distinta. En el ejemplo, 40 pesos diarios durante 24 días son 960 al mes, que en un año suman 11,520. Ese dinero paga el deducible o la reparación que de otro modo te obligaría a pedir prestado. Anota en una hoja por vehículo los días trabajados, lo que entró, lo que gastó y los días parados con su motivo. Con esa hoja decidirás también cuándo venderlo.",
+        "en": "Set aside a fixed amount for each day the car goes out and keep it in a separate account. In the example, 40 pesos a day over 24 days is 960 a month, which adds up to 11,520 in a year. That money pays for the deductible or the repair that would otherwise force you to borrow. On one sheet per vehicle, write down the days worked, what came in, what it spent and the idle days with their reason. That sheet will also tell you when to sell it."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "decidir-esta-semana",
+      "text": {
+        "es": "Decide por los días de trabajo, no por la mensualidad",
+        "en": "Decide by working days, not by the monthly payment"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Una mensualidad baja tranquiliza, pero no dice nada sobre el negocio. Lo que dice algo es la distancia entre los días que el coche debe salir para pagarse y los días que sale de verdad. Si esa distancia es amplia, compra, de contado si te queda reserva y a crédito si no. Si es estrecha o todavía no la conoces, renta por un plazo corto y mídela antes de comprometerte por años.",
+        "en": "A low monthly payment is reassuring, but it says nothing about the business. What does say something is the distance between the days the car must go out to pay for itself and the days it really goes out. If that distance is wide, buy, with cash if you keep a reserve and on credit if not. If it is narrow or you do not know it yet, rent for a short term and measure it before committing for years."
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Esta semana puedes pedir tres cotizaciones, una por cada camino, para el mismo modelo. Divide el costo mensual de cada una entre lo que un chofer te entrega por día y escribe los tres resultados junto a los días que trabajaron tus coches el mes pasado. La decisión que parecía complicada suele quedar a la vista en esa hoja.",
+        "en": "This week you can ask for three quotes, one for each route, for the same model. Divide the monthly cost of each by what a driver hands you per day and write the three results next to the days your cars worked last month. The decision that seemed complicated is usually in plain sight on that sheet."
+      }
+    }
+  ],
+  "cta": {
+    "heading": {
+      "es": "Organiza los viajes de tu flota en una app",
+      "en": "Run your fleet's trips from one app"
+    },
+    "body": {
+      "es": "Con Cabgo tienes una app con tu marca para pasajeros y conductores, y un panel donde la base registra pedidos, asigna viajes y define las tarifas.",
+      "en": "With Cabgo you get an app with your brand for passengers and drivers, and a dashboard where the base logs requests, assigns trips and sets the fares."
+    },
+    "buttonLabel": {
+      "es": "Comenzar con Cabgo",
+      "en": "Get started with Cabgo"
+    },
+    "buttonHref": "/empezar"
+  },
+  "seo": {
+    "metaTitle": {
+      "es": "Comprar o rentar autos para taxi: qué conviene | Cabgo",
+      "en": "Buy or rent cars for taxi work: how to decide | Cabgo"
+    },
+    "metaDescription": {
+      "es": "Compara comprar de contado, a crédito o rentar autos para taxi según los días que trabajan, qué revisar en un usado y qué leer en el contrato de renta.",
+      "en": "Compare paying cash, credit or renting cars for taxi work by days worked, what to check in a used car and what to read in the rental contract."
+    }
+  },
+  "author": {
+    "name": "Equipo Cabgo",
+    "role": {
+      "es": "Plataforma de movilidad",
+      "en": "Mobility platform"
+    }
+  }
+}
